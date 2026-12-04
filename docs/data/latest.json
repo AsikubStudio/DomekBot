@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:04:41.186385+00:00",
+  "generated_at": "2026-12-04T09:32:50.119428+00:00",
   "count": 100,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-03T17:04:41.186385+00:00",
+      "last_updated": "2026-12-04T09:32:50.119428+00:00",
       "interval_hours": 3
     }
   },
@@ -938,7 +938,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-im-3-obergeschoss-zu-vermieten-500-wunschgutschein-inklusive-/3471855237-203-23949",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1a3e025a-aab2-42e4-bd0a-bb3db9ddce12?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91da8a81-da02-4bbb-808e-1789132c582b?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e4ae046-59c7-40b9-871a-4b6b6cadd36f?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/882127f3-7f8f-40b8-9aad-49bea75577ee?rule=$_59.AUTO",
@@ -971,7 +971,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1a34e395-ad23-44d9-bff5-7c64626735ca?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d26acd95-7d77-41e6-9235-5ac6d49d9dc1?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1004,7 +1004,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/hier-zieht-dein-leben-ein-du-kommst-einfach-hinterher-/3501361886-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/32d8d87d-c94a-4949-abdd-e291b097924f?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c91525f6-65af-4ce4-a9a5-05e6be9e2d56?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/243754e4-d669-4e51-b6f1-2e045639ef97?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/566b5398-07ed-4be1-93f3-39ef8220215a?rule=$_59.AUTO",
@@ -1091,39 +1091,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Vollständig sanierte 47qm 2-Zimmer-Wohnung in Voerde",
-      "Cena (€)": 410.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 47.0,
-      "Lokalizacja": "46562 Voerde (Niederrhein)",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 37,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/vollstaendig-sanierte-47qm-2-zimmer-wohnung-in-voerde/3581350440-203-1384",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2ecfe57-d77c-4b93-9a60-899ccf0add78?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2ecfe57-d77c-4b93-9a60-899ccf0add78?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/642638fc-b178-46ee-bf38-c26a8236ae85?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/184f3a66-c79a-4746-bb10-b5fce8b3ab27?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f901eeed-d95e-4bb7-a36e-d5ac98f37df2?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/de67191b-8b07-40c6-894f-bd41a41a5803?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f31f394-385e-4916-bf59-29f74132a182?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e95025c-3b13-4fc2-9689-db747c667f44?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/405e59d8-3ad0-46ee-b9c0-c32c0a1c98ce?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2ecfe57-d77c-4b93-9a60-899ccf0add78?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/642638fc-b178-46ee-bf38-c26a8236ae85?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/184f3a66-c79a-4746-bb10-b5fce8b3ab27?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f901eeed-d95e-4bb7-a36e-d5ac98f37df2?rule=$_1.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die angebotene 2-Zimmer-Wohnung mit einer Wohnfläche von ca. 47,5 m² wurde im Februar 2025 frisch renoviert und befindet sich in der Steinstraße in Voerde.\n\nDie Wohnung überzeugt durch einen praktischen Grundriss und eine angenehme Raumaufteilung. Sie betreten die Wohnung über einen Flur, von dem aus die weiteren Räume erreichbar sind. Das großzügig geschnittene Wohnzimmer bietet ausreichend Platz für einen gemütlichen Wohn- und Essbereich. Darüber hinaus verfügt die Wohnung über ein separates Schlafzimmer sowie eine Küche, die bereits mit einer Einbauküche ausgestattet ist und vom Vormieter übernommen werden kann.\n\nDas Badezimmer rundet das Wohnungsangebot ab. Durch die gelungene Aufteilung eignet sich die Wohnung ideal für Singles oder Paare, die ein gemütliches Zuhause in Voerde suchen.\n\nLage:\nDie Wohnung befindet sich in der Steinstraße in Voerde. Die Innenstadt sowie diverse Einkaufsmöglichkeiten für den täglichen Bedarf sind gut erreichbar. Auch weitere Einrichtungen des täglichen Lebens befinden sich in der näheren Umgebung.\n\nAusstattung:\n- Frisch renovierte sowie helle 2-Zimmer-Wohnung\n- Vorteilhafter Grundriss\n- Moderne Parkett- und Fliesenböden\n- Badezimmer mit Badewanne\n- Extra Abstellraum in der Wohnung\n- Waschmaschinenanschluss im Keller\n- eigener Kellerraum\n\nGrundmiete:\n410€ Nettomiete\n150€ Nebenkosten\nGesamt: 560€ monatlich\n\nEs werden nur Anfragen bearbeitet, mit einer vorher ausgefüllten Selbstauskunft.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-24T19:59:59.044289+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Seniorenwohnung Wohnung Mietwohnung 47167 Duisburg Neumühl Balkon",
       "Cena (€)": 416.0,
       "Pokoje": 2.0,
@@ -1201,7 +1168,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3b545dd6-f933-4a7f-a49d-edc825495f70?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c3fd099a-4179-458d-bdf9-e1d580b842bc?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a886822-0d92-48aa-a21c-edc2a800f9f2?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/ebe27fce-8b17-4c97-96c0-38e7a374afda?rule=$_59.AUTO",
@@ -1449,7 +1416,7 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Kleve Oberstadt - 2 Zimmer Wohnung zu vermieten",
+      "Tytuł": "**ANFRAGESTOPP **Kleve Oberstadt - 2 Zimmer Wohnung zu vermieten",
       "Cena (€)": 470.0,
       "Pokoje": 2.0,
       "Powierzchnia (m²)": 62.0,
@@ -1459,7 +1426,7 @@
       "Odległość od 's-Heerenberg (km)": null,
       "Łazienka": "?",
       "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/kleve-oberstadt-2-zimmer-wohnung-zu-vermieten/3588208606-203-1125",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/-anfragestopp-kleve-oberstadt-2-zimmer-wohnung-zu-vermieten/3588208606-203-1125",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd27a57-1f95-4f35-a32d-74f3fffad5f0?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd27a57-1f95-4f35-a32d-74f3fffad5f0?rule=$_59.AUTO",
@@ -1467,18 +1434,18 @@
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bda9d65f-1162-4df2-b097-246319d57344?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/94627607-4cb3-4146-befc-ee45b8b5fb94?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6a19fc42-5012-40a3-b271-e513d7d71eab?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9ae6e03-e5ce-4c01-a4fa-9d60bbef016e?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5365e268-7a2d-43c2-add3-12b15568dc4a?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a34aa04-f631-4a1e-9663-52e9d69c5947?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17f4509b-fc05-44a2-b49f-b8722bc03e9c?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8080c0b4-b481-4329-aaf1-67db75b9046c?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9ae6e03-e5ce-4c01-a4fa-9d60bbef016e?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a328e590-2e3d-4018-9d58-13c204c9cf47?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba95dc87-5ff4-489f-a498-aaae4ceb90d1?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f4153df-9d45-4762-b199-ef1e70f6d7bb?rule=$_0.AUTO"
       ],
       "Czynsz z mediami (€)": 700.0,
-      "Opis": "Terrasse • Badewanne • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\nDiese schöne 2-Zimmerwohnung befindet sich in einen sehr ruhigen Mehrfamilienhaus in Kleve-Oberstadt in der Nähe vom Krankenhaus. Sie besteht aus einem gemütlichen Wohnzimmer mit Terrasse, einer separaten, funktionellen Küche, einem Schlafzimmer und einem großen Flur. Das Bad verfügt über eine Badewanne, Waschbecken und Toilette. Zur Wohnung gehört ein Tiefgaragenstellplatz und ein Kellerraum. Die Wohnung ist nicht möbliert. Die Wohnfläche beträgt ca. 62 m².\n\n*** Keine Hundehaltung erwünscht ***\n\nKM 470,00 €\nNK 100,00 € (ohne Strom)\nHZ 100,00 €\nTiefgaragenstellplatz 30,00 €\n_______________\nWM 700,00 €\n\nEinkaufsmöglichkeiten für den täglichen Bedarf sind in ca. 0,7 km erreichbar.\n\nIch freue mich über Ihre aussagekräftige Kontaktaufnahme vorzugsweises mit Angaben zur Person, Beruf, Größe des Haushalts ect.. Bitte haben Sie Verständnis, dass wir aufgrund der großen Resonanz der Anzeige nur aussagekräftige Anfragen berücksichtigen und beantworten können. Solange die Anzeige geschaltet ist, ist die Wohnung noch zu vermieten.\n\nAngaben gemäß EnEV 2014: Bj. Gebäude 1990, Bj. Wärmeerzeuger 2020 Energieträger Gas, Energieverbrauchsausweis, Energiebedarf 110 kWh(m²a), C",
+      "Opis": "Terrasse • Badewanne • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\n**ANFRAGESTOPP**\n\nDiese schöne 2-Zimmerwohnung befindet sich in einen sehr ruhigen Mehrfamilienhaus in Kleve-Oberstadt in der Nähe vom Krankenhaus. Sie besteht aus einem gemütlichen Wohnzimmer mit Terrasse, einer separaten, funktionellen Küche, einem Schlafzimmer und einem großen Flur. Das Bad verfügt über eine Badewanne, Waschbecken und Toilette. Zur Wohnung gehört ein Tiefgaragenstellplatz und ein Kellerraum. Die Wohnung ist nicht möbliert. Die Wohnfläche beträgt ca. 62 m².\n\n*** Keine Hundehaltung erwünscht ***\n\nKM 470,00 €\nNK 100,00 € (ohne Strom)\nHZ 100,00 €\nTiefgaragenstellplatz 30,00 €\n_______________\nWM 700,00 €\n\nEinkaufsmöglichkeiten für den täglichen Bedarf sind in ca. 0,7 km erreichbar.\n\nIch freue mich über Ihre aussagekräftige Kontaktaufnahme vorzugsweises mit Angaben zur Person, Beruf, Größe des Haushalts ect.. Bitte haben Sie Verständnis, dass wir aufgrund der großen Resonanz der Anzeige nur aussagekräftige Anfragen berücksichtigen und beantworten können. Solange die Anzeige geschaltet ist, ist die Wohnung noch zu vermieten.\n\nAngaben gemäß EnEV 2014: Bj. Gebäude 1990, Bj. Wärmeerzeuger 2020 Energieträger Gas, Energieverbrauchsausweis, Energiebedarf 110 kWh(m²a), C",
       "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-02T12:55:29.264496+00:00"
+      "PierwszyRaz": "2026-12-04T09:32:50.118298+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2695,6 +2662,39 @@
       "Opis": "Diese 2-Zimmer-Wohnung bietet auf einer Wohnfläche von 80 Quadratmetern viel Raum für individuelle Gestaltungsideen. Klimaanlage vorhanden. Anfragen bitte telefonisch.: +49 1575 8444133",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-03T17:04:41.185023+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Nachmieter gesucht für 2-Zimmer Wohnung",
+      "Cena (€)": 640.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 58.0,
+      "Lokalizacja": "46535 Dinslaken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 41,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-fuer-2-zimmer-wohnung/3589552576-203-1853",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c3fc7e8d-99e5-4269-8673-778d29f739fa?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c3fc7e8d-99e5-4269-8673-778d29f739fa?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c8934a9-cb18-49b9-b1da-802be9c41db8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80b90739-c716-469c-a615-9f487fff83fd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4af10eaa-e5a2-4f17-81b6-4b0cd37d0d8c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3d/3da133dd-214e-4f22-adb7-b432d0ed3107?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/31c3cfc7-d187-4059-90f9-ee575ee2d7b4?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5c/5c04e209-8de2-4f1c-8ebc-94d4bdbf52b7?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/ef462957-76ac-4a1c-be1d-9df3357b2565?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/524de3dd-5acf-4b0e-a812-b178e50e295e?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e4ca217-874e-4ce0-a592-9bfcd42aa1a1?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/6140e6a8-bfca-422c-9753-383db7621443?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48db1a33-9f7e-4ca2-9a34-bea30cebe05e?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 640.0,
+      "Opis": "Möbliert/Teilmöbliert • Balkon • Einbauküche • Badewanne • Keller • Garage/Stellplatz\n\nIch suche ab dem 01.01.2027 einen Nachmieter für die angegebene 2-Zimmer-Wohnung.\n\nVermieter ist die Kocken Immobiliengruppe bzgl. Rückfragen über zukünftige Mietpreise und Nebenkosten.\nhttps://kocken-gruppe.de/\n\nBisherige Warmmiete der Wohnung beträgt 640€, Stellplatz gehört dazu für 30€ monatlich.\n\nEine Einbauküche ist verbaut und sollte für 400€ vom Nachmieter übernommen werden (ohne Kühlschrank).\n\nMöbel sind zum Teil einzeln inseriert, was bei Besichtigung noch da ist kann gerne auch gegen einen günstigen Preis übernommen werden (VB).\n\nFalls sie einen Besichtigungstermin wünschen schreiben sie mir gerne bei Interesse.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-04T09:32:50.118298+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
