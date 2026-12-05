@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:33:59.156835+00:00",
+  "generated_at": "2026-12-05T19:57:51.265280+00:00",
   "count": 100,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-05T11:33:59.156835+00:00",
+      "last_updated": "2026-12-05T19:57:51.265280+00:00",
       "interval_hours": 3
     }
   },
@@ -971,7 +971,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/687bee40-fb35-46ba-9f84-494ffae4275f?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0063939-18ae-43f8-920d-a422ffc155ce?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1024,7 +1024,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/hier-zieht-dein-leben-ein-du-kommst-einfach-hinterher-/3501361886-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/834efb50-378f-4152-92ee-0d821b214add?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fbfa90a1-d743-45c6-919b-57b38a927d5b?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/243754e4-d669-4e51-b6f1-2e045639ef97?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/566b5398-07ed-4be1-93f3-39ef8220215a?rule=$_59.AUTO",
@@ -1075,6 +1075,39 @@
       "Opis": "Badewanne\n\nHallo zusammen,\n\nwir vermieten ab dem 01.03.2027 eine Wohnung auf der Heerstraße 177 in 46535 Dinslaken. Die Wohnung wird von privat und somit provisionsfrei vermietet.\n\nBei einer Wohnfläche von ca. 59 m² verfügt die Wohnung über eine Küche, eine Diele, Ein Wohnzimmer, ein Schlafzimmer, ein Badezimmer mit Badewanne, ein Gäste-WC sowie ein zu der Wohnung gehörender Kellerraum.\n\nDie Kosten belaufen sich auf:\n\nKaltmiete: 400,00 €\nBetriebs- und Heizkostenvorauszahlung: 200,00 €\n\nDie Warmmiete beträgt 600,00 € - bei Mietvertrag ist zudem eine Kaution in Höhe von 1.200,00 € zu hinterlegen.\n\nFür die neue Mieterin/den neuen Mieter hat die Vermieterin folgende Voraussetzungen festgelegt:\n\n- keine negativen Schufa-Einträge\n- ein unbefristetes Anstellungsverhältnis\n- Haustiere nur nach Absprache\n\nWir möchten Sie bitten, sich nur zu melden, wenn Sie die o.g. Kritierien erfüllen. Dies erspart sowohl Ihnen als auch uns Zeit - leider gibt es hier seitens der Eigentümerin keinen Spielraum.\n\nBitte übersenden Sie uns bei Ihrer Anfrage ein paar Angaben zu Ihrer Person, insbesondere zur Berufstätigkeit. Da wir leider oft feststellen, dass viele die Anzeige nicht aufmerksam lesen und einfach schreiben bitten wir um Verständnis, dass wir derartige Nachrichten (Beispiel: Ist die Wohnung noch da?) nicht beantworten werden.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-03T17:04:41.185023+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Vollständig sanierte 47qm 2-Zimmer-Wohnung mit Küche",
+      "Cena (€)": 410.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 47.0,
+      "Lokalizacja": "46562 Voerde (Niederrhein)",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 37,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/vollstaendig-sanierte-47qm-2-zimmer-wohnung-mit-kueche/3591108312-203-1384",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6684e18-3386-45e6-b086-ded2c0691d71?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6684e18-3386-45e6-b086-ded2c0691d71?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/dbe14ea9-e2d8-43df-a640-9e878d8287a9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88b32d66-cb12-411c-bab9-1e231cf35f6e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e3396a2-52c7-4c95-9e56-08c72c4d568b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/113b6aa6-b2d8-48b1-a81a-3a515828fa0a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e212ba11-a734-49c1-b7c4-d06b9bca9c6c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b4b5cb0a-a53e-4110-9907-43255e7b427d?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e5337590-a62b-4a78-a38f-59509c5f082c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e3/e3affca3-b892-4787-8efe-ec86b3ee9ecc?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6684e18-3386-45e6-b086-ded2c0691d71?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/dbe14ea9-e2d8-43df-a640-9e878d8287a9?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88b32d66-cb12-411c-bab9-1e231cf35f6e?rule=$_1.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die angebotene 2-Zimmer-Wohnung mit einer Wohnfläche von ca. 47,5 m² wurde im Februar 2025 frisch renoviert und befindet sich in der Steinstraße in Voerde.\n\nDie Wohnung überzeugt durch einen praktischen Grundriss und eine angenehme Raumaufteilung. Sie betreten die Wohnung über einen Flur, von dem aus die weiteren Räume erreichbar sind. Das großzügig geschnittene Wohnzimmer bietet ausreichend Platz für einen gemütlichen Wohn- und Essbereich. Darüber hinaus verfügt die Wohnung über ein separates Schlafzimmer sowie eine Küche, die bereits mit einer Einbauküche ausgestattet ist und vom Vormieter übernommen werden kann.\n\nDas Badezimmer rundet das Wohnungsangebot ab. Durch die gelungene Aufteilung eignet sich die Wohnung ideal für Singles oder Paare, die ein gemütliches Zuhause in Voerde suchen.\n\nLage:\nDie Wohnung befindet sich in der Steinstraße in Voerde. Die Innenstadt sowie diverse Einkaufsmöglichkeiten für den täglichen Bedarf sind gut erreichbar. Auch weitere Einrichtungen des täglichen Lebens befinden sich in der näheren Umgebung.\n\nAusstattung:\n- Frisch renovierte sowie helle 2-Zimmer-Wohnung\n- Vorteilhafter Grundriss\n- Moderne Parkett- und Fliesenböden\n- Badezimmer mit Badewanne\n- Extra Abstellraum in der Wohnung\n- Waschmaschinenanschluss im Keller\n- eigener Kellerraum\n\nGrundmiete:\n410€ Nettomiete\n150€ Nebenkosten\nGesamt: 560€ monatlich\n\nEs werden nur Anfragen bearbeitet, mit folgender vorher ausgefüllten Selbstauskunft:\nhttps://www.immobilienscout24.de/content/dam/is24/eigentuemer/dokumente/mieterselbstauskunft immoscout24.pdf",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-05T19:57:51.264061+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -1186,7 +1219,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f12ebc20-db52-48eb-85f8-8f88129e0302?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccd00e34-d40b-45ef-8ddd-dce30a1ff440?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a886822-0d92-48aa-a21c-edc2a800f9f2?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/ebe27fce-8b17-4c97-96c0-38e7a374afda?rule=$_59.AUTO",
@@ -1761,39 +1794,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "DG Wohnung Emmerich 53 qm modernisiert",
-      "Cena (€)": 515.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 53.0,
-      "Lokalizacja": "46446 Emmerich am Rhein",
-      "Odległość (km)": 1.0,
-      "Czas dojazdu (min)": 0,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/dg-wohnung-emmerich-53-qm-modernisiert/3551638081-203-1396",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a34aa04-f631-4a1e-9663-52e9d69c5947?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a34aa04-f631-4a1e-9663-52e9d69c5947?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe14a159-45b7-4df5-9421-56230234cb56?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f5cdc07-0952-4d2d-98b7-9da8cf1a3c52?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7f7f3f6-c2cb-4b21-8f4e-bb9dda5174f1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b16ae21f-3d7d-4b4a-893e-3c7dd71a2bbb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/75/757b8d92-9a65-4762-b95e-211010ca2e9e?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46e9298a-bc19-4659-899e-3dd906db5d99?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a34aa04-f631-4a1e-9663-52e9d69c5947?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe14a159-45b7-4df5-9421-56230234cb56?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f5cdc07-0952-4d2d-98b7-9da8cf1a3c52?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7f7f3f6-c2cb-4b21-8f4e-bb9dda5174f1?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b16ae21f-3d7d-4b4a-893e-3c7dd71a2bbb?rule=$_1.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Modernisierte 2-Zimmer-Dachgeschosswohnung mit zusätzlichem Raum – ca. 53 m² in Emmerich\n\nObjektbeschreibung\n\nZur Vermietung steht eine gepflegte, im Jahr 2021 umfassend modernisierte 2-Zimmer-Dachgeschosswohnung mit einer Wohnfläche von ca. 53 m² in der ’s-Heerenberger Straße 81, 46446 Emmerich am Rhein.\n\nDie Wohnung eignet sich ideal für eine Einzelperson oder einen Haushalt mit maximal zwei Personen.\n\nDurch die umfassende Modernisierung im Jahr 2021 präsentiert sich die Wohnung in einem gepflegten und zeitgemäßen Zustand.\n\nEin besonderes Extra ist ein zusätzlicher Raum, der sich vielseitig nutzen lässt – beispielsweise als Homeoffice, Spielzimmer, Hobbyraum oder Vorratsraum.\n\nEin eigener Balkon ist nicht vorhanden. Es besteht jedoch die Möglichkeit, einen kleinen Gemeinschaftsgarten mitzunutzen.\n\nEin separater Kellerraum gehört ebenfalls zur Wohnung. Ein PKW-Stellplatz steht für monatlich 30 € zur Verfügung.\n\nLage und Umgebung\n\nDie Wohnung befindet sich in einer zentralen Lage von Emmerich am Rhein und überzeugt durch ihre gute Infrastruktur.\n\n* Supermarkt in nur ca. 2–3 Gehminuten erreichbar\n* Schwimmbad ebenfalls nur ca. 2–3 Gehminuten entfernt\n* Weitere Einkaufsmöglichkeiten und Supermärkte in unmittelbarer Umgebung\n* Gymnasium in direkter Nähe\n* Kurze Wege zu Einrichtungen des täglichen Bedarfs\n\nMietkonditionen\n\nWohnfläche: ca. 53 m²\nZimmer: 2 zzgl. zusätzlichem Raum\nKaltmiete: 515,00 € monatlich\nPKW-Stellplatz: 30,00 € monatlich\nKaution: 1.545,00 € (3 Nettokaltmieten)\n\nNebenkostenvorauszahlung:\n\n* 1 Person: ca. 170,00 € monatlich\n* 2 Personen: ca. 195,00 € monatlich\n\nMonatliche Gesamtmiete inklusive Stellplatz:\n\n* 1 Person: ca. 715,00 €\n* 2 Personen: ca. 740,00 €\n\nWichtige Hinweise für Mietinteressenten\n\nAufgrund der erfahrungsgemäß hohen Anzahl an Wohnungsanfragen bitten wir um Verständnis, dass ausschließlich vollständige und aussagekräftige Anfragen berücksichtigt werden können.\n\nBitte teilen Sie uns bereits bei Ihrer ersten Kontaktaufnahme folgende Informationen mit:\n\n1. Vollständiger Vor- und Nachname aller einziehenden Personen\n2. Aktuelle Wohnanschrift und Wohnort\n3. Telefonnummer für eine mögliche Kontaktaufnahme\n4. Anzahl der einziehenden Personen\n5. Aktuelle berufliche Tätigkeit und Arbeitgeber\n6. Dauer des bestehenden Beschäftigungsverhältnisses\n7. Angaben zu eventuell vorhandenen Haustieren\n\nEin Beschäftigungsnachweis kann bei weitergehendem Interesse im Rahmen des Bewerbungsverfahrens angefordert werden.\n\nBitte beachten Sie: Anfragen ohne die oben genannten Informationen können aufgrund der Vielzahl an Interessenten leider nicht berücksichtigt werden.\n\nWir freuen uns auf Ihre aussagekräftige Anfrage",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-10-25T15:40:46.138730+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Gemütliche 2-Zimmer-Etagenwohnung in Bocholt – Ideal für Singles oder Paare",
       "Cena (€)": 519.0,
       "Pokoje": 2.0,
@@ -1890,6 +1890,26 @@
       "Opis": "Keller\n\nZur Vermietung steht eine frisch renovierte und modern geschnittene 2-Zimmer-Wohnung im Erdgeschoss eines gepflegten Mehrfamilienhauses in Oberhausen.\n\nAuf ca. 47 m² überzeugt die Wohnung durch einen zeitgemäßen, durchdachten Grundriss, der den vorhandenen Platz optimal ausnutzt. Sie eignet sich ideal für Singles oder Paare, die ein modernes Zuhause ohne Renovierungsaufwand suchen.\n\nAusstattung & Highlights:\n\nNagelneues Duschbad: Das Badezimmer wurde gerade erst komplett kernsaniert und erstrahlt in modernem Design.\n\nRenovierter Zustand: Die gesamte Wohnung ist frisch renoviert – einfach einziehen und wohlfühlen.\n\nModerner Grundriss: Helle und gut geschnittene Räume (Wohnzimmer, Schlafzimmer, Küche, Flur und Duschbad).\n\nBequeme Lage im Erdgeschoss: Kaum lästiges Treppensteigen beim Einkaufen.\n\nTop Parksituation: Direkt vor dem Haus stehen zahlreiche Parkplätze zur Verfügung, sodass die Parkplatzsuche entfällt\n\n• Waschmaschine muss in der Küche integriert\nwerden\n\nInteresse geweckt?\nBei Interesse freue ich mich über eine aussagekräftige Nachricht mit ein paar kurzen Informationen zu Ihrer Person (Name, Alter, berufliche Situation, gewünschtes Einzugsdatum). Besichtigungstermine können gerne zeitnah vereinbart werden!",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-23T01:27:07.748879+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "2-Zimmer-Etagenwohnung in Duisburg-Alt-Hamborn",
+      "Cena (€)": 525.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 69.63,
+      "Lokalizacja": "47166 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 40,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-etagenwohnung-in-duisburg-alt-hamborn/3581191085-203-2144",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98c07aaf-4e6f-4181-af3e-81dff4a4d4af?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-26T11:58:47.997864+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2410,39 +2430,6 @@
       ],
       "Czynsz z mediami (€)": 795.0,
       "Opis": "Fußbodenheizung • Altbau • Keller\n\nDie Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-30T22:02:13.507451+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Zwei Zimmer Wohnung mit Balkon ab sofort zu vermieten in Wesel",
-      "Cena (€)": 580.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 45.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/zwei-zimmer-wohnung-mit-balkon-ab-sofort-zu-vermieten-in-wesel/3587146386-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c57727b8-bf34-4269-9af9-97588d533e64?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c57727b8-bf34-4269-9af9-97588d533e64?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/af33bc13-beb7-4079-bd78-eeb723a025cc?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71e0b6a7-c56e-4357-9ffc-b9580f51d42f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a661937-6e99-48a1-b541-920e9c034887?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/158ec58c-3c1e-40f2-85b6-eacf56ea7fe0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/cab05f29-1f8e-4e9e-9290-24c73cf89367?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dc867692-9079-467e-acba-830daa6239e1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/73776a65-0882-4147-8af6-9cac31395da0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb446274-9a03-47fb-95d0-960fda36fd20?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5db38762-c06c-4ed2-80c3-04946b822646?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34b2c5e3-6cf0-439a-9399-9cb08008f8e9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e90eb0d-e825-4452-a433-0d51bf446290?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Schöne helle 2-Zimmerwohnung in Wesel zu vermieten ab sofort.\nHaustierhaltung ist leider nicht erlaubt.\nAktuelle Schufa Auskunft und Gehaltsnachweise, müssen vor dem Besichtigungstermin vorgelegt werden.\n\nKaltmiete 580€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt Monatlich 855€\n\nDie Wohnung befindet sich in einem 9 Familien Haus im 1 OG\nStadtnah, der Bahnhof, Ärzte, sämtliche Einkaufsmöglichkeiten sind zu Fuß zu erreichen.\nDie Wohnung hat ein großes Badezimmer, ein Schlafzimmer, ein Wohnzimmer mit Küchenbereich.\n1 Kellerraum.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-30T22:02:13.507451+00:00"
     },
