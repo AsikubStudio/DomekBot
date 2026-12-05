@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:24:36.809184+00:00",
+  "generated_at": "2026-12-05T02:48:33.247809+00:00",
   "count": 101,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-04T20:24:36.809184+00:00",
+      "last_updated": "2026-12-05T02:48:33.247809+00:00",
       "interval_hours": 3
     }
   },
@@ -993,6 +993,26 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Renovierte 2 Zimmer Wohnung mit Balkon in Duisburg zu vermieten",
+      "Cena (€)": 389.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 55.55,
+      "Lokalizacja": "47167 Neumühl",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 38,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e4762df-a188-4a54-93bf-b6e3888a8207?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-09T22:00:36.968780+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Hier zieht dein Leben ein – du kommst einfach hinterher.",
       "Cena (€)": 390.0,
       "Pokoje": 2.0,
@@ -1496,26 +1516,6 @@
       "Opis": "Ich suche einen Nachmieter für eine Wohnung in Dinslaken Lohberg, im EG, die Wohnung hat 2 Zimmer mit Küche (ohne Geräte) geeignet für eine Person, wer Interesse hat, kann mich anschreiben, am besten mit allen Daten, ich werde alles an den Vermieter weiterleiten",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-30T22:02:13.507451+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Wohnen in angenehmer Lage – schöne Wohnung in Duisburg-Fahrn",
-      "Cena (€)": 470.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 42.0,
-      "Lokalizacja": "47169 Hamborn",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 40,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-in-angenehmer-lage-schoene-wohnung-in-duisburg-fahrn/3564743756-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7869b3c9-85ba-453b-8331-fe36d0bae749?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-07T21:31:30.912294+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2727,6 +2727,36 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Wohnung komplett Revoviert",
+      "Cena (€)": 650.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 47.0,
+      "Lokalizacja": "47574 Goch",
+      "Odległość (km)": 18.0,
+      "Czas dojazdu (min)": 33,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "tak",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/wohnung-komplett-revoviert/3590532640-203-1147",
+      "Zdjęcie": null,
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d100555f-8ef1-4d34-8a85-a70e3a96ae1e?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0f9738f-5deb-4153-8db6-ee367f622370?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a328e590-2e3d-4018-9d58-13c204c9cf47?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8080c0b4-b481-4329-aaf1-67db75b9046c?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd27a57-1f95-4f35-a32d-74f3fffad5f0?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/42/422aa58d-c691-40ed-b30e-77ebb25d8374?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/72b7ebec-1ba5-4dda-8e66-8cc19c3d6b1c?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/20/20deea54-c0cb-4082-ac05-318726be09a2?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43619008-07c7-4582-b3c4-a74594396578?rule=$_2.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Mietwohnung in Goch ist eine frisch renovierte Wohnung mit 57 m², 2 Zimmern und 1 Badezimmer im 1. Obergeschoss. Sie verfügt über einen kleinen Abstellraum Küche und Keller. Kaltmiete: 650 €, Kaution: 1950 €, verfügbar ab Januar 2027.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-05T02:48:33.245980+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Wohnung zur Miete 2 Zimmer",
       "Cena (€)": 650.0,
       "Pokoje": 2.0,
@@ -2810,26 +2840,6 @@
       "Opis": "",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-16T21:44:00.165503+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Voll möblierte Wohnung im Herzen von Duisburg-Neumühl",
-      "Cena (€)": 650.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 35.0,
-      "Lokalizacja": "47167 Hamborn",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 39,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/voll-moeblierte-wohnung-im-herzen-von-duisburg-neumuehl/3565015693-203-2145",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/76c5efb7-0862-41e0-9245-61c3803f5a1b?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-08T12:52:31.177799+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
