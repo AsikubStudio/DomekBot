@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:07:36.357226+00:00",
+  "generated_at": "2026-12-06T11:28:44.424023+00:00",
   "count": 100,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-06T02:07:36.357226+00:00",
+      "last_updated": "2026-12-06T11:28:44.424023+00:00",
       "interval_hours": 3
     }
   },
@@ -899,6 +899,26 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "TAUSCHWOHNUNG Schöne 2 Zimmer mit Wohnküche 64 qm Fußgängerzone,Balkon",
+      "Cena (€)": 350.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 64.0,
+      "Lokalizacja": "47166 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 40,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/tauschwohnung-schoene-2-zimmer-mit-wohnkueche-64-qm-fussgaengerzone-balkon/3415718457-203-2144",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e1f08447-0284-4e4e-b949-f5bab042bd83?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-09-20T21:06:14.931647+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "2 Zimmer Wohnung OB-Buschhausen 52 qm bezugsfertig",
       "Cena (€)": 360.0,
       "Pokoje": 2.0,
@@ -938,7 +958,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-im-3-obergeschoss-zu-vermieten-500-wunschgutschein-inklusive-/3471855237-203-23949",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91da8a81-da02-4bbb-808e-1789132c582b?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2b32368-de4f-40da-a1cf-841865b34cc2?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e4ae046-59c7-40b9-871a-4b6b6cadd36f?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/882127f3-7f8f-40b8-9aad-49bea75577ee?rule=$_59.AUTO",
@@ -971,7 +991,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0063939-18ae-43f8-920d-a422ffc155ce?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0bd4ddd-c25a-4978-9f95-6a28fc12f398?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1004,7 +1024,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/9282d85b-c73b-4639-99fc-4201afde4ec0?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e7c4297b-a993-46eb-a6dc-47b2a8de3b61?rule=$_2.AUTO",
       "Zdjęcia": [],
       "Czynsz z mediami (€)": null,
       "Opis": "",
@@ -1024,7 +1044,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/hier-zieht-dein-leben-ein-du-kommst-einfach-hinterher-/3501361886-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fbfa90a1-d743-45c6-919b-57b38a927d5b?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57069676-4113-469f-8243-5e50b6b7b83c?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/243754e4-d669-4e51-b6f1-2e045639ef97?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/566b5398-07ed-4be1-93f3-39ef8220215a?rule=$_59.AUTO",
@@ -1219,7 +1239,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/ccd00e34-d40b-45ef-8ddd-dce30a1ff440?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1f/1f7bed0b-0c29-47bd-882f-21473461d5ef?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a886822-0d92-48aa-a21c-edc2a800f9f2?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/ebe27fce-8b17-4c97-96c0-38e7a374afda?rule=$_59.AUTO",
@@ -1979,37 +1999,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Frisch sanierte 2 Zimmerwohnung mit Balkon zu vermieten",
-      "Cena (€)": 540.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 62.0,
-      "Lokalizacja": "47167 Hamborn",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 39,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/frisch-sanierte-2-zimmerwohnung-mit-balkon-zu-vermieten/3508465925-203-2145",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da39bc74-e2ad-440f-b0b7-9e4d76d1143f?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da39bc74-e2ad-440f-b0b7-9e4d76d1143f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb7bfac2-3fa7-4b0d-a231-34588ed0260e?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5db06953-7861-4315-94b3-9fdec155418a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/88a3afc9-5a7e-4203-8fac-aef19d9c3a50?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3ba1ee8a-6d09-46c3-afc4-3610ce42eb5c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9cb4903-3915-44c3-8cbc-40a668df77e6?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-user/images/ef/ef6ea992-9abf-427d-9500-54a9f04fc369?rule=$_12.JPG",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfc38ae9-387e-49b2-bb99-84e9218ddcfd?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/25de3408-fb18-49dd-afec-bcb8dc941167?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/dad401e4-e69d-4b67-96ba-5a2892063829?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 680.0,
-      "Opis": "Balkon • Keller\n\nDiese ansprechende 2-Zimmer-Wohnung in Duisburg präsentiert sich nach einer umfassenden Modernisierung im Jahr 2026 als Erstbezug. Die 62 m² Wohnfläche verteilen sich auf zwei helle Zimmer sowie ein Badezimmer und befinden sich in der zweiten Etage eines gepflegten Mehrfamilienhauses aus dem Jahr 1970. Ein besonderes Highlight ist der Balkon, der zum Verweilen einlädt. Zusätzlich sorgt ein eigener Kellerraum für praktischen Stauraum. Die Beheizung erfolgt über eine Etagenheizung (moderne Infrarotheizung). Das Objekt ist ab sofort verfügbar und bietet eine flexible Regelung bezüglich der Tierhaltung.\n\n\\- neues Bad\n\n\\- moderne Infrarotheizungen\n\nDie Holtener Straße liegt im Duisburger Stadtteil Obermarxloh, der durch eine gute Anbindung an den öffentlichen Nahverkehr überzeugt. Buslinien und die U-Bahn-Linie U79 ermöglichen eine schnelle Verbindung zum Stadtzentrum. Das lebendige Viertel bietet eine angenehme Infrastruktur mit einer Mischung aus Familien und Berufstätigen.\n\nHeizkosten sind nicht in den Nebenkosten enthalten und laufen über den privaten Stromtarif.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-09-20T21:06:14.931647+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Helle Dachgeschosswohnung mit Küche und Möbeln abzugeben",
       "Cena (€)": 541.0,
       "Pokoje": 2.0,
@@ -2303,39 +2292,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Moderne 2-Zimmer-Wohnung nit Balkon",
-      "Cena (€)": 560.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 62.0,
-      "Lokalizacja": "46399 Bocholt",
-      "Odległość (km)": 24.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/moderne-2-zimmer-wohnung-nit-balkon/3587461988-203-1851",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff78cd63-e75e-4b8d-a221-c0a21250871a?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff78cd63-e75e-4b8d-a221-c0a21250871a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c32074c7-0af1-4845-bc5e-919489d6dfdb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4e968893-892a-4e99-ab93-9e010bc76292?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/ea3cf253-8ced-4f0c-a965-0407e08852b5?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd13b122-ad72-45ea-be0a-a0941c3e770d?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/90173c54-6d1d-4e0c-a200-c4ea8aad6636?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4c6cd68-242a-4ba6-9296-c7db590476d3?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ad139cdb-ea9e-4acc-ad90-2288e9286e57?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a32205d-fad0-464e-94d8-803f5c68cdfa?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/77/7719b20f-b54d-47ae-8c4c-5c324a69ff95?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffc644fe-a09d-4988-afea-299ecfcab780?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/df/df24f4a4-58b8-465e-b9b9-943eec5ed21f?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": 650.0,
-      "Opis": "Die Wohnung befindet sich in einem gepflegten 5-Parteienhaus, in einer ruhigen Sackgasse.\nDas Haus wurde 2015-16 vollständig modernisiert.\n\nVon der Diele aus haben Sie Zugang zu\n\n- Wohnzimmer mit Zugang zum Südbalkon\n\n- Schlafzimmer\n\n- Küche mit abgetrennter Essecke\n\n- Bad mit Dusche und Fenster\n\n- Abstellraum\n\nMit den anderen Mietern benutzen Sie\n\n- Waschkeller\n\n- Fahrradkeller\n\n- überdachten Fahrradabstellplatz\n\nZur Wohnung gehört außerdem\n\n- ein Privatkeller\n\n- ein Auto-Stellplatz.\n\nAusstattung:\n\n- Vinylboden in Holzoptik in der gesamten Wohnung,\n\n- Fliesen im Bad\n\n- weiße Holztüren\n\n- Rollläden in der gesamten Wohnung, z.T. elektrisch\n\n- Gasetagenheizung- Brennwert (2015)\n\n- eigener Wasserzähler\n\n- Sprechanlage\n\nDie Küche kann vom Vormieter übernommen werden. (siehe Foto)\n\nKeine Hunde und Katzen.\n\nDie Wohnungsübergabe kann auf Wunscj bereits ab Januar stattfinden\n\nKosten:\n\nKaltmiete: 560 Euro\n\nBetriebskosten: 90Euro\n\nStellplatz: 30 Euro\n\nBitte beachten Sie:\n\n- Gas, Wasser und Strom müssen Sie mit dem Energieversorger abrechnen.\n\nBitte schreiben Sie einige Sätze zu Ihrer Person: Beruf, Alter, Arbeitgeber. Anfragen ohne diese Angaben bearbeite ich nicht.\n\nIch sammle die Anfragen und beantworte diese erst in etwa einer Woche. Die Besichtigungen finden (voraussichtlich) am 12.12./13.12.26 statt.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-01T14:35:22.826221+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Dachgeschoßwohnung im Herzen von Voerde zu vermieten!",
       "Cena (€)": 560.0,
       "Pokoje": 2.0,
@@ -2561,6 +2517,26 @@
       "Opis": "Garten/-mitnutzung\n\nErdgeschosswohnung eines Reihenhauses in zentraler Lage in Emmerich am Rhein in der Gasthausstraße, Gartennutzungsrecht enthalten (leicht räumlich abgetrennt).\nDie Mietwohnung wurde vor einem Jahr erst kernsaniert und befinden sich in sehr guten Zustand.\nKüche und 1 Zimmer mit Blick auf Garten und Garage sowie ein Zimmer mit Blick auf Gasthausstraße.\n\nInteressentinnen und Interessenten sind an nachfolgende Kriterien gebunden:\n\n- Nutzbar durch maximal 2 Personen im Mietvertrag eingetragen\n- Eigenes Einkommen (Selbstzahler) oder Rentenbezüge\n- Keine Haustiernutzung beabsichtigt\n- Aktuelle Schufaauskunft ohne Negativeinträge",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-18T20:04:47.789761+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Mietwohnung Dinslaken 2 Zimmer Wohnung modernisiert",
+      "Cena (€)": 600.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 65.0,
+      "Lokalizacja": "46535 Dinslaken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 41,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/mietwohnung-dinslaken-2-zimmer-wohnung-modernisiert/3582184091-203-1853",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/146930c6-3591-4985-8376-48a6590eb202?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-03T17:04:41.185023+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
