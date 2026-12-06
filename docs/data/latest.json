@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:57:51.265280+00:00",
+  "generated_at": "2026-12-06T02:07:36.357226+00:00",
   "count": 100,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-05T19:57:51.265280+00:00",
+      "last_updated": "2026-12-06T02:07:36.357226+00:00",
       "interval_hours": 3
     }
   },
@@ -876,26 +876,26 @@
       "Odległość od 's-Heerenberg (km)": null,
       "Łazienka": "?",
       "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-gartennutzung-im-duisburg-roettgersbach/3580931819-203-23951",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca9985e1-63db-4d20-92c3-5dd6ac93b735?rule=$_2.AUTO",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-gartennutzung-im-duisburg-roettgersbach/3591439112-203-23951",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe56be59-8caa-477c-b980-fd2287604d2e?rule=$_2.AUTO",
       "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca9985e1-63db-4d20-92c3-5dd6ac93b735?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/3340b99a-4648-4079-88aa-0b319db1137f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8db44e47-b4e8-4d0c-b43b-4d6b08cd1f81?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5badc8c3-b880-41bf-88ac-371cb97d7ab0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db5be0fa-4058-4c3c-ac1d-6b9b90565c1e?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f384813c-166e-4371-9403-c9b517d118b1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7c941741-1f3c-46ac-8944-700ed8f1f70c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9c/9cf6e7bc-cc4f-4652-9fc8-8bab74b8aead?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d600f38e-6acc-4380-9b36-ce9c19f38972?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/6406de1a-145d-409c-a6ec-db274e804407?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6fe999df-5064-44b2-b420-12ca23fc5d63?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4c/4c821a2c-3c9f-42e4-a680-992d07a6e2ef?rule=$_0.AUTO"
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fe/fe56be59-8caa-477c-b980-fd2287604d2e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/579d8bdc-67c5-4acf-825c-61e35d020b9b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d80634fe-cd24-479c-b33a-04c60bf60742?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff2e3967-2201-45b2-8391-d7d5c51e57a8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/65/65276c60-92eb-4952-bf8f-5a030fdba54e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5379b31f-20e0-4df3-8ac9-674668e406d6?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4f9b689-ed37-4ab5-a08c-c670d417cedb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/058f9e5a-7c95-481f-ab3e-72d14c730d58?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/caa28e3a-8c05-4e22-a8c0-e8b2a6e650aa?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d1867997-f9f4-45e1-ab6f-2bf706185326?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a201d4cd-fef6-42d0-9452-ce2cda0490f3?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/6406de1a-145d-409c-a6ec-db274e804407?rule=$_0.AUTO"
       ],
       "Czynsz z mediami (€)": 460.0,
-      "Opis": "Badewanne • Garten/-mitnutzung\n\nZu vermieten ist eine sehr gut geschnittene, große 2 – Zimmer Wohnung in Duisburg-Röttgersbach, zu vermieten ab sofort!\nDie Wohnung ist 60 qm groß und befindet sich im 2. OG eines gepflegten Mehrfamilienhauses. Sie ist mit einem Laminatboden ausgestattet. Die Wohnung kann an maximal 2 Personen vermietet werden.\n\nZur Ausstattung:\nZu der Wohnung gehören ein Badezimmer, eine Küche, eine Diele. Zudem besitzt das Haus einen schönen, großen Garten, welcher mitgenutzt werden kann.\n\nZur Lagebeschreibung:\nDer Stadtteil Röttgersbach ist einer der schönsten Bezirke im Duisburger Norden. Die Wohnung ist ruhig gelegen. Zudem sind ausreichend Einkaufsmöglichkeiten und auch öffentliche Verkehrsmittel in wenigen Minuten erreichbar. Schulen und Kindergärten befinden sich ebenfalls in unmittelbarer Umgebung. Die A59 mit Anschluss an A42 und A3 sind nur wenige Minuten entfernt. Bis zum Stadtteil Oberhausen – Osterfeld sind es nur 10 Minuten Autofahrt. Des Weiteren gibt es viele Freizeitmöglichkeiten, wie z.B.: Rhein-Ruhr Bad, Landschaftspark Duisburg-Nord (Natur- und Kulturlandschaft mit jährlich rund 250 Veranstaltungen), Revierpark Mattlerbusch mit Therme und Gradierwerk.\n\nDie Kaution beträgt 3 Monatskaltmieten.\n\nDie Wohnung ist ab sofort zur Miete frei und kann nach Terminabsprache gerne besichtigt werden.\nBei Interesse senden Sie bitte eine Nachricht unter Angabe Ihrer Rufnummer.\nVoraussetzungen:\n-keine Haustiere\n-max. 2 Personen\n-positive Schufa",
+      "Opis": "Badewanne • Garten/-mitnutzung\n\nZu vermieten ist eine sehr gut geschnittene, große 2 – Zimmer Wohnung in Duisburg-Röttgersbach, zu vermieten ab sofort!\nDie Wohnung ist 60 qm groß und befindet sich im 2. OG eines gepflegten Mehrfamilienhauses. Sie ist mit einem Laminatboden ausgestattet. Die Wohnung kann an maximal 2 Personen vermietet werden.\n\nZur Ausstattung:\nZu der Wohnung gehören ein Badezimmer, eine Küche, eine Diele. Zudem besitzt das Haus einen schönen, großen Garten, welcher mitgenutzt werden kann.\n\nZur Lagebeschreibung:\nDer Stadtteil Röttgersbach ist einer der schönsten Bezirke im Duisburger Norden. Die Wohnung ist ruhig gelegen. Zudem sind ausreichend Einkaufsmöglichkeiten und auch öffentliche Verkehrsmittel in wenigen Minuten erreichbar. Schulen und Kindergärten befinden sich ebenfalls in unmittelbarer Umgebung. Die A59 mit Anschluss an A42 und A3 sind nur wenige Minuten entfernt. Bis zum Stadtteil Oberhausen – Osterfeld sind es nur 10 Minuten Autofahrt. Des Weiteren gibt es viele Freizeitmöglichkeiten, wie z.B.: Rhein-Ruhr Bad, Landschaftspark Duisburg-Nord (Natur- und Kulturlandschaft mit jährlich rund 250 Veranstaltungen), Revierpark Mattlerbusch mit Therme und Gradierwerk.\n\nDie Kaution beträgt 3 Monatskaltmieten.\n\nDie Wohnung ist ab sofort zur Miete frei und kann nach Terminabsprache gerne besichtigt werden.\nBei Interesse senden Sie bitte eine Nachricht unter Angabe Ihrer Rufnummer.\nVoraussetzungen:\n-keine Haustiere\n-max. 2 Personen\n-positive Schufa\n\nBei Interesse hinterlassen bitte noch Ihre Rufnummer, damit wir Sie kontaktieren können.\nMfg",
       "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-23T23:29:05.614437+00:00"
+      "PierwszyRaz": "2026-12-06T02:07:36.355571+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
