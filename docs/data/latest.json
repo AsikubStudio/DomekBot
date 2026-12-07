@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:57:32.976174+00:00",
+  "generated_at": "2026-12-07T02:19:14.254446+00:00",
   "count": 99,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-06T19:57:32.976174+00:00",
+      "last_updated": "2026-12-07T02:19:14.254446+00:00",
       "interval_hours": 3
     }
   },
@@ -1238,39 +1238,6 @@
       "Opis": "Balkon • Badewanne\n\nDas 2-stöckige Wohnhaus wurde 1956 erbaut - In der 1. Etage liegt Ihre neue Wohnung.\n\nLebendige Nachbarschaften und Service vor Ort: Um die optimale Pflege der Anlage kümmert sich unser Hausmeisterservice.\n\nSichern Sie sich Ihren privaten Parkplatz!\nIn vielen unserer Objekte bieten wir Ihnen die Möglichkeit, private Parkplätze anzumieten.\nJetzt anfragen und bequem parken – schnell, einfach und stressfrei! Sprechen Sie uns an!\n\n*Erhalten Sie bis zum 31.12.2026 in Duisburg beim Abschluss eines Mietvertrages für eine ausgewählte Aktionswohnung einen 500 € Gutschein für Amazon/Wunschgutschein.\nBitte beachten Sie die Teilnahmebedingungen: https://www.grandcityproperty.de/datenschutz/gutschein-aktionen\n\n# Ausstattung\nDie 2-Zimmer-Wohnung verteilt sich auf ca. 66 m²\n\n- Balkon\n- Laminat/PVC- Bodenbelag und Raufasertapete in den Wohnräumen\n- Anthrazite Boden- und weiße Wandfliesen in der Küche\n- Anthrazite Boden- und weiße Wandfliesen im Bad\n- Tageslichtbad mit Badewanne\n- Haustiere nach Vereinbarung\n- Hausmeisterservice\n- 24/7 für Sie erreichbar - auch im Notfall\n- Moderner Mieterservice über WhatsApp, Telefon, E-Mail und die GCP App: Kontakte, Unterlagen und Anliegen bequem online verwalten\n\n# Weitere Angaben\n- Verfügbar ab: Nach Vereinbarung\n- Objektzustand: vollständig renoviert\n- Qualität der Ausstattung: Standard\n\n- Hinweis zur Kaution: 1.290,00 EUR\n\n# Lagebeschreibung\nWillkommen in Duisburg - im Stadtteil Marxloh.\nIn einer ruhigen Nebenstraße liegt die gepflegte Wohnanlage.\nIm Umkreis von wenigen hunderten Metern befinden sich Supermärkte und Einkaufsmöglichkeiten des täglichen Bedarfs. Für die Kleinen gibt es Schulen und Kindergärten, die zu Fuß gut erreichbar sind.\nNahegelegene Haltestellen des öffentlichen Nahverkehrs gewährleisten eine gute Anbindung.\nFür die Freizeitgestaltung dienen Parks und Grünanlagen in der Nähe, sowie Sportvereine in der Umgebung.\n\n# Sonstiges\nAlle Informationen zur Datennutzung und Datenschutzrechten durch Grand City Property Ltd – Zweigniederlassung Deutschland finden Sie unter: grandcityproperty.de/datenschutz\n\nWichtige Hinweise:\n•\tBitte senden Sie uns keine vertraulichen personenbezogenen Dokumente (z. B. Gehaltsabrechnungen) vor der Besichtigung zu. Sollten Sie dies dennoch tun, werden diese Dateien umgehend gelöscht.\n•\tDer Energieausweis kann bei der Besichtigung vorgelegt werden (ausgenommen Stellplätze/Garagen).\n•\tDie in der Anzeige verwendeten Fotos können Beispielfotos oder KI-generierte Visualisierungen (Kennzeichnung mit „virtually staged“) sein, die der besseren Veranschaulichung der Immobilie dienen und von den tatsächlichen Gegebenheiten abweichen können.\nSämtliche Daten in diesem Exposé, einschließlich Bilder, Grundrisse und sonstige Beschreibungen wie auch Grundrissgrafiken mit Maßangaben oder Einrichtungen, dienen ausschließlich der allgemeinen Information und stellen keine verbindlichen Zusicherungen dar. Die Daten sind so gründlich wie möglich angegeben, dennoch lassen sich Fehler nicht ausschließen. Alle Angaben im Exposé sind daher unverbindlich und etwaige Änderungen vorbehalten. Wir übernehmen daher keine Gewähr für die Richtigkeit, Vollständigkeit und Aktualität der bereitgestellten Informationen. Maßgeblich sind allein die Vereinbarungen des zu schließenden Mietvertrages. Eine Haftung für fahrlässige Fehler oder Abweichungen der Angaben wird – soweit gesetzlich zulässig – ausgeschlossen.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Endenergiebedarf: 194 kWh/(m²*a)\n- Energieeffizienzklasse: F\n- Baujahr: 1956\n- Letzte Modernisierung: 2025\n- Heizungsart: Zentralheizung\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 5071/01112/001/0002",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-09-20T21:06:14.931647+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "2-Zi-Wohnung KDB, 51m², 2. OG, komplett renoviert, einzugsbereit",
-      "Cena (€)": 430.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 51.0,
-      "Lokalizacja": "47167 Neumühl",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 38,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zi-wohnung-kdb-51m-2-og-komplett-renoviert-einzugsbereit/3582527932-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5b8c2a8-2dc2-41e0-bc8e-3dd343ddc548?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5b8c2a8-2dc2-41e0-bc8e-3dd343ddc548?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/04b1ae73-dc68-4ea9-b772-c913f27a8ac8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d17e82cb-ec2e-42a8-9e37-bd510adf8952?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02a83a46-16dc-4e80-99bb-48f2b7369599?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f78af442-2457-4533-b8dc-b210d0975067?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7bcf6755-4443-43db-9c10-8b0543fc7a24?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2bb36fde-f129-472c-806f-dda10889ac19?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/16b002ed-a2ee-485d-b4a3-f736f8165f0b?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/454246da-3158-46ef-aeb1-aa6dca1e37e9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98d1bd69-46bc-4e0a-9ff4-eeda99f43ab4?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/38bb2a57-acd1-42f8-84d9-ad69d6a2ef01?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5d667b9-40a5-4fca-b5f9-76390ed40fd7?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": 650.0,
-      "Opis": "Badewanne • Keller • Dachboden • Garten/-mitnutzung\n\n2. OG Dachgeschoss, DU-Neumühl, Grenze OB-Buschhausen & OB-Biefang, komplett renoviert, neue Fenster und neue Elektrik, hochwertiges Vinyl in WZ, SZ, Flur und KÜ, neues Bad mit Fliesen, Wanne und Fenster, alles frisch gestrichen, einzugsbereit, Satelliten-TV, Gegensprechanlage, Keller, Waschküche, Trockenspeicher, Kaution: 3 Netto-Monatsmieten, ruhiges 6-Parteien-Haus, Gartenmitbenutzung, Energieausweis vorhanden.\nEntfernungen Bäcker: 230m, Metzger: 260m, Supermarkt: 1,2km, Autobahn: 2,2km, Grundschule: 1,2km.\nFür Terminvereinbarung bitte Namen, Telefonnummer und derzeitige Tätigkeit angeben",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-26T01:39:58.766850+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2537,6 +2504,39 @@
       "Opis": "Im Erdgeschoss eines Zweifamilienhauses schöne helle Wohnung mit 2 gut geschnittenen Räumen und schöner Küche. Großes Badezimmer mit Fenster Wanne und WC.Nach Absprache mit Gartenanteil .Keine Haustiere.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-03T17:04:41.185023+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "2,5 Zimmer Wohnung Dinslaken Hiesfeld  !!!!Nachmieter gesucht !!!",
+      "Cena (€)": 620.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 50.0,
+      "Lokalizacja": "46539 Dinslaken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 28,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-5-zimmer-wohnung-dinslaken-hiesfeld-nachmieter-gesucht-/3592534266-203-1855",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34396c5d-535c-4f29-8526-55450a345c5e?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34396c5d-535c-4f29-8526-55450a345c5e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ad/ad7b58e4-9a88-4bc4-a52c-967535c1aa20?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1ec68b20-e659-4a7a-9fc9-71fd2857beac?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6ba1d469-460e-4360-9afd-c927ea1134a2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71a93a94-e660-45af-b30c-c3ae36a9e36d?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02a97d1e-6af7-465b-b73a-8eaa6d4def5c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d3/d3c8672d-d036-43e9-a2be-b1c8bc9309c6?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/906e50d4-a721-43e4-82af-2124430aa156?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/35/355ad0e0-ca6f-41d0-baab-129be5c9c801?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68a986aa-0d3c-424e-98d3-c93a00bad85b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85463a1f-4a59-43ec-80cb-a6cdee469654?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d00b22b-8d6a-47cb-ac8f-d0a1d0732f20?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 620.0,
+      "Opis": "Balkon • Einbauküche • Badewanne • Altbau • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\n!!!!!!!!Nachmieter gesucht !!!!!\n\n2,5-Zimmer-Wohnung im Erdgeschoss zu vermieten\n\nSchöne 2,5-Zimmer-Wohnung im Erdgeschoss.\nEs ist eine ruhige Wohngegend , fußläufig zum Hiesfelder Dorf !\n\nEine Übernahme der vorhandenen Küche wäre erwünscht , jedoch nicht verpflichtend.\n\nFür die Bewerbung werden folgende Unterlagen benötigt:\n\n* Aktuelle SCHUFA-Auskunft\n* Die letzten 3 Lohnabrechnungen\n\nBei ernsthaftem Interesse freuen wir uns über eine Nachricht und eine kurze Vorstellung Ihrer Person.\n\nWir freuen uns auf Ihre Anfragen!",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-07T02:19:14.253507+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
