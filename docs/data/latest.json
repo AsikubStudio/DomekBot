@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:58:22.416336+00:00",
+  "generated_at": "2026-12-12T13:52:45.907743+00:00",
   "count": 103,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-11T22:58:22.416336+00:00",
+      "last_updated": "2026-12-12T13:52:45.907743+00:00",
       "interval_hours": 3
     }
   },
@@ -930,10 +930,23 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/einziehen-leicht-gemacht-moving-in-made-easy-/3567478209-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6319f45-351d-4b82-b20d-d6274058e22e?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf840d33-d5e9-4d7c-9ad8-6e43fccb9d0e?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf840d33-d5e9-4d7c-9ad8-6e43fccb9d0e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f027ed1-632d-4e81-9a7a-947502e477b1?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5d83d6db-05be-433a-a9b4-4731d842f4a2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/2774914c-ed49-43e3-9e52-3abd775c3b27?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4dd2482d-cd87-47a7-bded-8968a1911402?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9e4311e7-d94e-4bfa-8551-8c59fdc0cffd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb510af5-051f-473c-bac1-f622d604b466?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d9/d9be4e9c-feae-4e20-b865-c02ad2bb163a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/60/60049d93-271c-4b65-870d-63a4256f8b0c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfba8ce9-278f-4f7d-9082-b8134b9b24d5?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7490b990-6097-4f6f-a1d7-112e5c2ef5d4?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/25023608-fe57-472a-b73a-da172ca50bde?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": 500.0,
+      "Opis": "Balkon • Badewanne\n\nDas Ensemble aus Buschstraße 39–45, Dr.-Heinrich-Laakmann-Straße 13–25, Steigerstraße 14–26 sowie Stollenstraße 8–18 in Duisburg umfasst eine beachtliche Anzahl von Wohnhäusern, die gemeinsam ein dichtes, zusammenhängendes Wohnquartier im Stadtgebiet bilden. Die Objekte verteilen sich auf vier Straßen mit jeweils eigenem Charakter – von der gepflasterten Anliegerstraße bis zur ruhigen Wohnstraße – und bieten dadurch eine Vielfalt an Wohnoptionen innerhalb desselben gewachsenen Umfelds. Das Ensemble steht für verlässliches, substanzstarkes Wohnen in einem Viertel mit gelebter Gemeinschaft.\n\nKaltmiete: 345,00 EUR\nBetriebskosten: 155,00 EUR\nHeizkosten: 95,00 EUR\nWarmmiete: 595,00 EUR\n\nACHTUNG!\nDie Anmietung über das Jobcenter für einen Ein-Personenhaushalt ist NICHT möglich. Die Bruttokaltmiete übersteigt die vom Amt festgesetzte Bemessungsgrenze.\n__________________________________________________\n\nThe ensemble comprising Buschstraße 39–45, Dr.-Heinrich-Laakmann-Straße 13–25, Steigerstraße 14–26, and Stollenstraße 8–18 in Duisburg encompasses a substantial number of residential buildings that together form a dense, cohesive residential quarter within the city. The properties are spread across four streets, each with its own character – from cobblestone residential access road to quiet side street – offering a variety of living options within the same established environment. The ensemble stands for dependable, substance-rich living in a neighbourhood with a genuine sense of community.\n\nBase rent: EUR 345.00 Service charges (Betriebskosten): EUR 155.00 Heating costs: EUR 95.00 Total rent including utilities (Warmmiete): EUR 595.00\n\nATTENTION! Renting through the job center (Jobcenter) for a single-person household is NOT possible. The gross base rent exceeds the maximum amount set by the authority.\n\n# Ausstattung\n- Gemütliche 2-Zimmer-Wohnung: Wohnzimmer, Schlafzimmer, Diele, Wannenbad, Küche, Balkon\n- alle Räume sind von der Diele aus begehbar\n- geweißte Wände mit Raufasertapete\n- Laminatboden, Eiche\n- Küche mit weißem Fliesenspiegel und Vinylboden\n- Wannenbad mit Fenster, weißgefliest, Vinylboden\n- Balkon mit Zugang über die Küche\n- Außenrollos\n- Gegensprechanlage\n- Hausmeisterservice\n- Treppenhausreinigung\n__________________________________\n\nCozy 2-room apartment: living room, bedroom, hallway, bathroom with bathtub, kitchen, balcony\nAll rooms are accessible from the hallway\nWhitewashed walls with woodchip wallpaper\nOak laminate flooring\nKitchen with white tiled splashback and vinyl flooring\nBathroom with window, white tiles, vinyl flooring\nBalcony accessible via the kitchen\nExterior roller shutters\nIntercom system\nCaretaker service\nStairwell cleaning\n\n# Weitere Angaben\n- Verfügbar ab: sofort\n- Objektzustand: gepflegt\n- Qualität der Ausstattung: Standard\n\n# Lagebeschreibung\nDie Objekte liegen im Stadtteil Alt-Hamborn im Duisburger Norden – dem historischen Kern des Stadtbezirks Hamborn mit rund 73.000 Einwohnern. Alt-Hamborn ist ein lebendiges Wohnviertel mit einer Mischung aus historischer Bausubstanz und internationaler Gemeinschaft. Die Infrastruktur ist gut ausgebaut: Die Jägerstraße als Hauptgeschäftsstraße, der Hamborner Altmarkt mit dreimal wöchentlichem Markt, das St. Johannes-Hospital sowie Kitas und Schulen versorgen den Alltag. Kulturell prägt die Prämonstratenser-Abtei Hamborn – seit dem 12. Jahrhundert im Viertel verwurzelt – das Bild, ergänzt durch das Abteizentrum mit Konzert- und Kulturprogramm. Der Botanische Garten und der Stadtpark bieten grüne Erholungsflächen im direkten Umfeld.\n\n__________________________________________________\n\nThe properties are located in the Alt-Hamborn district in northern Duisburg – the historic core of the Hamborn borough with around 73,000 residents. Alt-Hamborn is a lively residential neighbourhood combining historic building fabric with an international community. Infrastructure is well developed: Jägerstraße as the main shopping street, the Hamborner Altmarkt with its market three times a week, St. Johannes Hospital, nurseries, and schools all support daily life. Culturally, the Premonstratensian Hamborn Abbey – rooted in the neighbourhood since the twelfth century – defines the character of the area, complemented by the Abteizentrum with its concert and cultural programme. The Botanical Garden and city park offer green recreational spaces in the immediate vicinity.\n\n# Sonstiges\nSie haben Interesse an dieser Wohnung und möchten diese besichtigen?\nDann sollten Sie keine Zeit verlieren und mit uns Kontakt aufnehmen!\n\nSie erreichen uns telefonisch unter 0172-7179864. Oder senden Sie uns einfach eine Anfrage mit Ihren vollständigen Kontaktdaten, wir setzen uns dann mit Ihnen in Verbindung.\n\nDieses Angebot ist unverbindlich- Irrtum vorbehalten.\n\nwww.velero.com\n_______________________________\n\nInterested in this apartment and would like to arrange a viewing?\nThen don't waste any time — get in touch with us!\n\nYou can reach us by phone at 0172-7179864. Or simply send us an inquiry with your full contact details, and we'll get back to you.\n\nThis offer is non-binding, subject to errors.\n\nwww.velero.com\n\nHaben Sie Interesse? Sie erreichen uns jederzeit via Messenger! Senden Sie die Objekt-Id 674-31-M per WhatsApp, Telegram oder Signal an 0151-424 843 28. Oder per Threema an *VELERO8.\n\n# Energie\n- Energieausweis: Energieverbrauchsausweis\n- Energieverbrauch: 119.2 kWh/(m²*a)\n- Energieeffizienzklasse: D\n- Gültig bis: 11-2023\n- Baujahr (gemäß Energieausweis): 1910\n- Wesentliche Energieträger: Fernwärme, Gas\n\nAnbieter-Objekt-ID: 674-31-M",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-10T16:50:41.770514+00:00"
     },
@@ -1036,7 +1049,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8c39bc9-b845-41fc-9000-93b0d386c08c?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7091a6c-fb0a-4e11-ae7b-f940356a62b7?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1070,9 +1083,15 @@
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/geraeumige-2-zimmer-wohnung-in-duisburg/3595493407-203-2143",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a99ad5ab-2177-452f-9bc0-6cf00046aa60?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a99ad5ab-2177-452f-9bc0-6cf00046aa60?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a98df186-3107-4266-91b8-9a84358f5d43?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb829892-7088-4764-9408-c47b8187cde1?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/8357042c-adc2-4fb3-9ccb-1e839a6f8574?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-user/images/38/38e3a915-c9d7-42bf-85e3-3da063b08334?rule=$_12.JPG"
+      ],
+      "Czynsz z mediami (€)": 530.0,
+      "Opis": "**Geräumige 2-Zimmer-Wohnung mit viel Potenzial in ruhiger Lage**\n\nDiese geräumige 2-Zimmer-Wohnung bietet viel Platz und zahlreiche Möglichkeiten, eigene Wohnideen zu verwirklichen. Sie befindet sich in einer ruhigen Wohngegend und überzeugt durch eine angenehme Atmosphäre sowie eine nette und freundliche Hausgemeinschaft.\n\nIdeal für alle, die sich ein gemütliches Zuhause schaffen und ihre eigenen Vorstellungen einbringen möchten.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-11T05:25:10.228084+00:00"
     },
@@ -1089,7 +1108,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/dbff5783-cc92-4f2c-a955-1385de8ca4ed?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e127018-df09-43b4-8ac4-67c5f545b2a2?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1122,7 +1141,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/hier-zieht-dein-leben-ein-du-kommst-einfach-hinterher-/3501361886-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/65/653a5c36-534f-4f05-979b-623a8b56971f?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5e5c5b8-3c14-49ee-887c-a58c53ac84d7?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/243754e4-d669-4e51-b6f1-2e045639ef97?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/566b5398-07ed-4be1-93f3-39ef8220215a?rule=$_59.AUTO",
@@ -1250,9 +1269,22 @@
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-z-dachg-whg-mit-balkon-in-dinslaken-averbruch-45-m-/3596027031-203-1853",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0a9d0e0-4d47-48d9-81b9-dcb7e2c06a01?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0a9d0e0-4d47-48d9-81b9-dcb7e2c06a01?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48891dbf-9d0c-4461-8f05-9054cd897f40?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7caa8d41-19c9-477c-97ed-a7aecbaae8e5?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f778c2cf-7c9e-41db-90f0-872c0a92a619?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f39838fc-937b-4f1a-ba6f-ef1d5b4c2c66?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8ecee48a-ddf6-4222-8909-cfd35f9227b9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7e00504f-9235-4475-b75f-3d448570710d?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a3083294-21aa-40ef-a900-1c9d7121a944?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca89ee30-1579-4f61-8e2d-2126576ee6ba?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/20/207cba1f-1fdc-4a3f-9527-b7385a33d57e?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f7afd62-6d61-4729-bbe6-d2c6775deed2?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c554f646-3798-45d0-8f42-c906adf16e19?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 608.0,
+      "Opis": "Balkon\n\nZur Vermietung steht eine schöne, modern ausgestattete 2,5-Zimmer-Dachgeschosswohnung mit ca. 45,31 m² Wohnfläche in ruhiger Lage von Dinslaken-Averbruch.\n\nBeim Betreten der Wohnung gelangen Sie zunächst in die Diele, die mit praktischen Einbauregalen ausgestattet ist und zusätzlichen Stauraum bietet.\n\nVon der Diele aus erreichen Sie auf der linken Seite das Schlafzimmer und auf der rechten Seite das großzügig geschnittene Wohnzimmer.\n\nDas Wohnzimmer bildet den Mittelpunkt der Wohnung und bietet ausreichend Platz für einen gemütlichen Wohnbereich. Von hier aus gelangen Sie direkt in die Küche, das moderne Badezimmer sowie auf den Balkon, der zum Entspannen einlädt.\n\nDie Wohnung überzeugt durch ihre moderne und gepflegte Ausstattung. Die einzelnen Räume verfügen über Deckenspots, die für eine angenehme Beleuchtung sorgen. Die Böden sind mit pflegeleichten Fliesen ausgestattet. Für zusätzlichen Wohnkomfort sorgen die elektrisch bedienbaren Rollläden.\n\nDie Wohnung ist ab sofort bezugsfertig und eignet sich ideal für Singles oder Paare, die eine gemütliche Wohnung in ruhiger Wohnlage suchen.\n\nAusstattung\n2,5 Zimmer\nCa. 45,31 m² Wohnfläche\nDachgeschoss\nBalkon\nGroßzügig geschnittenes Wohnzimmer\nSeparate Küche\nModernes Badezimmer\nDeckenspots in den einzelnen Räumen\nPflegeleichter Fliesenboden\nElektrische Rollläden\nDiele mit praktischen Einbauregalen\nRuhige Wohnlage\nSofort bezugsfertig\nLage\n\nDie Wohnung befindet sich in ruhiger Wohnlage im Dinslakener Stadtteil Averbruch.\n\nVoraussetzungen für die Anmietung\n\nFür die Anmietung der Wohnung setzen wir eine positive SCHUFA-Auskunft sowie ein regelmäßiges, nachweisbares Einkommen voraus.\n\nDie Vorlage folgender Unterlagen ist für uns obligatorisch:\n\nAktuelle, positive SCHUFA-Auskunft\nEinkommensnachweise der letzten drei Monate\n\nWir bitten um Verständnis, dass eine Vermietung nur bei Erfüllung dieser Voraussetzungen möglich ist.\n\nKontakt und Besichtigung\n\nBei Interesse freuen wir uns über eine Nachricht mit einer kurzen Vorstellung Ihrer Person sowie Angaben zur Anzahl der einziehenden Personen.\n\nBesichtigungstermine können nach vorheriger Absprache vereinbart werden.\n\nWir freuen uns auf Ihre Anfrage!",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-11T22:58:22.415087+00:00"
     },
@@ -2425,9 +2457,22 @@
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/barrierefreie-2-zi-whg-55-5-m-mit-balkon-ebk-stellplatz/3595559825-203-1324",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5aac92c0-8caa-4d8e-8713-25045d1ee9ed?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5aac92c0-8caa-4d8e-8713-25045d1ee9ed?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/2458726d-ef86-4871-87bc-5d7135229c73?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6da4a158-c641-482a-bb53-e4325d98efdb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7f88b3d1-683c-4409-b054-83a96a68a71a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07aefe72-fe6c-4842-b832-e4a58b8ef22a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d1/d13fdd43-e357-44b2-860a-47e670726b31?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7de967e3-3385-4ea1-be3a-1daec53ab480?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2da6fb1a-e40d-422d-9092-b2329af9b44b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/dac99375-4a57-4238-aadb-e187570d3a79?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dc/dccd4175-524d-4005-b679-02c5e3ca5bd9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d689cfc3-34f1-4511-ad02-75f609d64915?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d04e179-3888-4f05-95cf-42f67899ddf8?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": 790.0,
+      "Opis": "Balkon • Einbauküche • Gäste WC • Stufenloser Zugang • Aufzug • Keller • Garage/Stellplatz\n\nDiese moderne und barrierefreie 2-Zimmer-Wohnung befindet sich in Borken-Burlo im 1. Obergeschoss eines 2012 erbauten Mehrfamilienhauses und bietet ca. 55,5 m² Wohnfläche. Durch den vorhandenen Aufzug ist sie bequem und stufenlos erreichbar.\n\n​Die Wohnung verfügt über eine gut geschnittene Wohnfläche von ca. 55,5 m² auf zwei Zimmern und bietet einen Balkon, eine vorhandene Einbauküche sowie einen großzügigen Abstellraum. Ein eigener Kellerraum gehört ebenfalls dazu und ein Stellplatz wird für zusätzlich 30 € im Monat (nicht in Warmmiete enthalten) mitvermietet. Bitte beachten Sie, dass Haustiere in der Wohnung nicht gestattet sind.\n\n​Bezug:\nNach Vereinbarung voraussichtlich ab dem 01.03. (spätestens zum 01.04.).\n\n​Lage:\nZentral in Borken-Burlo gelegen – mit einem angenehm ruhigen, naturnahen Umfeld sowie guter Erreichbarkeit von Einkaufsmöglichkeiten und Angeboten des täglichen Bedarfs. Zudem überzeugt die Nähe zur Kreisstadt Borken, die durch gute Busverbindungen schnell und bequem erreichbar ist.\n\n​Kontakt & Unterlagen:\nBei Interesse freuen wir uns über eine kurze Nachricht mit ein paar Angaben zu Ihrer Person und Ihrem gewünschten Einzugstermin. Bitte bringen Sie zum Besichtigungstermin eine aktuelle SCHUFA-Auskunft sowie die letzten drei Verdienstnachweise mit.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-11T05:25:10.228084+00:00"
     },
@@ -2562,6 +2607,37 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Helle 2 Zimmer Wohnung mit Einbauküche",
+      "Cena (€)": 600.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 78.0,
+      "Lokalizacja": "47169 Marxloh",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 42,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "tak",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-einbaukueche/3597033051-203-23949",
+      "Zdjęcie": null,
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab44e61b-c7d7-4c14-ad7b-9a02636bb2f3?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/014ac417-0a43-4f59-9f46-2d0cb409700e?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2dfcb56f-15a6-4250-b563-875898c79442?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/72788b0e-c3a4-499b-bd5d-d2b008640ed0?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/9422aa16-62c4-42b2-988f-89c214664bb9?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8bda7343-7894-4d91-91b9-cefbb43c0dae?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5debb993-fca9-421d-8a5b-15ed645eaf62?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e21a2bf-bb9a-4983-9dc2-f7c114270664?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be0f9fe5-7fd6-461c-807e-6ad2776df789?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/1312bde6-b6eb-46c4-b705-f30400a78494?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 750.0,
+      "Opis": "Einbauküche\n\nDie lichtdurchflutete und frisch renovierte 2 Zimmer Wohnung im 3.OG verfügt über eine Einbauküche mit E-Geräten.\n\nBitte beachten Sie, dass wir nur Anfragen beantworten können, wenn folgende Daten angegeben sind: Vorname, Nachname, Anschrift und Telefonnummer, Anzahl der Personen.\n\nWir freuen uns auf Ihre Anfrage.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-12T13:52:45.906127+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "2,5 Zimmer Wohnung Dinslaken Hiesfeld  !!!!Nachmieter gesucht !!!",
       "Cena (€)": 620.0,
       "Pokoje": 2.0,
@@ -2592,26 +2668,6 @@
       "Opis": "Balkon • Einbauküche • Badewanne • Altbau • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\n!!!!!!!!Nachmieter gesucht !!!!!\n\n2,5-Zimmer-Wohnung im Erdgeschoss zu vermieten\n\nSchöne 2,5-Zimmer-Wohnung im Erdgeschoss.\nEs ist eine ruhige Wohngegend , fußläufig zum Hiesfelder Dorf !\n\nEine Übernahme der vorhandenen Küche wäre erwünscht , jedoch nicht verpflichtend.\n\nFür die Bewerbung werden folgende Unterlagen benötigt:\n\n* Aktuelle SCHUFA-Auskunft\n* Die letzten 3 Lohnabrechnungen\n\nBei ernsthaftem Interesse freuen wir uns über eine Nachricht und eine kurze Vorstellung Ihrer Person.\n\nWir freuen uns auf Ihre Anfragen!",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-07T02:19:14.253507+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "2-Zimmer-Wohnung mit Balkon, 59 m², Dinslaken, frei ab 01.02.2027",
-      "Cena (€)": 631.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 59.0,
-      "Lokalizacja": "46535 Dinslaken",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 41,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-balkon-59-m-dinslaken-frei-ab-01-02-2027/3539903683-203-1853",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e12a2ada-3858-4118-b222-ab7baf13f64f?rule=$_1.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-10-20T14:10:10.771607+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
