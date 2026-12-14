@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T21:00:07.075536+00:00",
-  "count": 104,
+  "generated_at": "2026-12-14T09:29:00.145428+00:00",
+  "count": 102,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-10-02T19:11:38.018289+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-13T21:00:07.075536+00:00",
+      "last_updated": "2026-12-14T09:29:00.145428+00:00",
       "interval_hours": 3
     }
   },
@@ -943,7 +943,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/einziehen-leicht-gemacht-moving-in-made-easy-/3567478209-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1c33cf1d-6414-4667-b5e9-6cc21c3307e6?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67062ed3-263c-4af9-9583-df65c3299349?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf840d33-d5e9-4d7c-9ad8-6e43fccb9d0e?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f027ed1-632d-4e81-9a7a-947502e477b1?rule=$_59.AUTO",
@@ -1062,7 +1062,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/6789309f-d49b-45bf-a4be-dc7d2714c1e0?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab670d39-cd10-4fe6-8226-187b1d6e56bb?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1121,7 +1121,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6d4f1c65-6b8c-4c31-add8-3dfa537f1d56?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9fd660a-37fa-4798-a0eb-297ef52ee67e?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1154,7 +1154,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/hier-zieht-dein-leben-ein-du-kommst-einfach-hinterher-/3501361886-203-2146",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d1e6e34-18bf-4fe0-8c06-aed622ad9284?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5a4242a0-9cec-462c-91b8-d01d06bc9354?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/243754e4-d669-4e51-b6f1-2e045639ef97?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/566b5398-07ed-4be1-93f3-39ef8220215a?rule=$_59.AUTO",
@@ -1281,7 +1281,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41f4b592-5331-4225-a15b-942874533296?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1508,44 +1508,24 @@
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/neu-renovierte-59-m-2-zimmer-balkonwohnung-in-zentraler-lage-von-walsum-mit-500eur-gutschein/3584270948-203-2143",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f1c0120-59be-4100-a578-4c878d7ca504?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f1c0120-59be-4100-a578-4c878d7ca504?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/caf60ef3-c419-43c2-a0cc-be43a18e8dec?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4c0fea7-4577-4908-a3f7-e2a142268dc8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08a21088-8836-43b4-b662-7348be63f823?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52cf859f-5c2a-4479-83a0-6b1e4035cf93?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38235d3-0fca-42e6-9ada-57bb3ee4bc4c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b16ecddd-4569-40f7-bbf8-976f39727684?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1c9c05a8-787d-4a6f-87e4-a1d482eb095a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/9057f5ff-2ced-492c-b570-da81888847e8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be01479d-014a-43b4-bc9d-9fbc9260532f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b4/b46eda6d-07c2-4bac-a628-681cfe43fb80?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4e04816-fc3d-4d5e-ada8-e54ddc301326?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": 601.0,
+      "Opis": "Balkon • Badewanne • Keller\n\n**WEIHNACHTSAKTION** Bei Anmietung dieser Wohnung mit Vertragsbeginn bis einschließlich Januar 2027 erhalten Sie von uns einen 500EUR-Universal-Einkaufsgutschein – einlösbar in vielen attraktive Online-Shops. Diese Aktion gilt nur für diese Wohnung und nur für Neumieter bei der LEG.\n\nDiese toll geschnittene 2-Zimmer-Wohnung verfügt über einen Balkon und wird komplett neu renoviert. Sie erhält einen neuen Vinylboden bzw. verfügt über weißen Fliesenboden und neue Wand- und Deckentapeten. Die geräumige Abstellkammer bietet ausreichend Stauraum.\n\nUnsere Mietobjekte auf der Dr. Hans-Böckler-Straße und Friedrich-Ebert-Straße befinden sich in einer zentraler Lage von Duisburg-Walsum. Die Gebäude sind mehrgeschossig und überwiegend mit Balkonen ausgestattet.\n\nHaben Sie Interesse? Dann senden Sie die Objekt-Id 3911-47-M per WhatsApp an 0211 740 70 99 90, per Signal an 0172 8877030 oder per Threema an *LEGCHAT.\n\nWichtiger Hinweis: Nachdem Sie das Kontaktformular im Portal ausgefüllt und verschickt haben, erhalten Sie von uns innerhalb von 15 Minuten eine E-Mail.\n\nBitte folgen Sie dem dort angegebenen Link, um Ihre E-Mail-Adresse und Ihre Angaben zu bestätigen.\n\n# Ausstattung\nDie Bilder zeigen eine andere Wohnung mit selbem Schnitt, da diese aktuell noch renoviert wird. Diese Wohnung ist bzw. wird wie folgt ausgestattet:\n\n- Balkon\n- weiß gefliestes Bad mit Wanne und neuem WC\n- neuer Vinylboden bzw. weißer Fliesenboden in gesamter Wohnung\n- neu tapezierte und weiß gestrichene Decken und Wände\n- neue Elektrik samt Schaltermaterial in gesamter Wohnung\n- geräumige Abstellkammer\n- eigener Kellerraum\n\n# Weitere Angaben\n- Verfügbar ab: 01.01.2027\n- Objektzustand: gepflegt\n- Qualität der Ausstattung: Standard\n\n# Lagebeschreibung\nIm Westen grenzt Walsum an den Niederrhein, im Norden an Dinslaken, im Osten an Oberhausen und im Süden an Hamborn.\nFür die Medizinische Versorgung und die Schulische Bildung ist auch gesorgt. Arztpraxen, Lebensmittelgeschäfte, Kindergärten und Schulen liegen in unmittelbarer Umgebung.\nDie Autobahn 59 mit ihren Verbindungen zur A40 und A42 befindet sich in unmittelbarer Umgebung.\nAuch der ÖPNV ermöglicht Ihnen schnelle Verbindungen in umliegende Stadtteile und Städte.\n\n# Sonstiges\nSie wünschen einen Besichtigungstermin? Wir freuen uns auf Sie!\n\nWir von der LEG sind Ihre kompetenten Vermieter mit vielen Jahrzehnten Erfahrung in der Wohnungswirtschaft.\n\nGerne beraten wir Sie bei der Kaution als Ratenzahlung. Zudem können Sie über plusForta eine Kautionsbürgschaft hinterlegen lassen. Sprechen Sie uns einfach an!\n\nDieses Angebot ist unverbindlich. Irrtum vorbehalten. Der Grundriss ist nicht maßstabsgetreu.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Endenergiebedarf: 190.3 kWh/(m²*a)\n- Energieeffizienzklasse: F\n- Ausstellungsdatum: 24.09.2018\n- Baujahr (gemäß Energieausweis): 1973\n- Heizungsart: Fernwärme\n- Wesentliche Energieträger: Fernwärme\n\nAnbieter-Objekt-ID: 3911-47-M",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-09T20:12:19.054383+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "**ANFRAGESTOPP **Kleve Oberstadt - 2 Zimmer Wohnung zu vermieten",
-      "Cena (€)": 470.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 62.0,
-      "Lokalizacja": "47533 Kleve",
-      "Odległość (km)": 10.0,
-      "Czas dojazdu (min)": 19,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/-anfragestopp-kleve-oberstadt-2-zimmer-wohnung-zu-vermieten/3588208606-203-1125",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd27a57-1f95-4f35-a32d-74f3fffad5f0?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecd27a57-1f95-4f35-a32d-74f3fffad5f0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/13f15fbf-1845-4a49-aa24-698637b01589?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bda9d65f-1162-4df2-b097-246319d57344?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/94627607-4cb3-4146-befc-ee45b8b5fb94?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6a19fc42-5012-40a3-b271-e513d7d71eab?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9ae6e03-e5ce-4c01-a4fa-9d60bbef016e?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/5365e268-7a2d-43c2-add3-12b15568dc4a?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a34aa04-f631-4a1e-9663-52e9d69c5947?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8080c0b4-b481-4329-aaf1-67db75b9046c?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a328e590-2e3d-4018-9d58-13c204c9cf47?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba95dc87-5ff4-489f-a498-aaae4ceb90d1?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4f/4f4153df-9d45-4762-b199-ef1e70f6d7bb?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 700.0,
-      "Opis": "Terrasse • Badewanne • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\n**ANFRAGESTOPP**\n\nDiese schöne 2-Zimmerwohnung befindet sich in einen sehr ruhigen Mehrfamilienhaus in Kleve-Oberstadt in der Nähe vom Krankenhaus. Sie besteht aus einem gemütlichen Wohnzimmer mit Terrasse, einer separaten, funktionellen Küche, einem Schlafzimmer und einem großen Flur. Das Bad verfügt über eine Badewanne, Waschbecken und Toilette. Zur Wohnung gehört ein Tiefgaragenstellplatz und ein Kellerraum. Die Wohnung ist nicht möbliert. Die Wohnfläche beträgt ca. 62 m².\n\n*** Keine Hundehaltung erwünscht ***\n\nKM 470,00 €\nNK 100,00 € (ohne Strom)\nHZ 100,00 €\nTiefgaragenstellplatz 30,00 €\n_______________\nWM 700,00 €\n\nEinkaufsmöglichkeiten für den täglichen Bedarf sind in ca. 0,7 km erreichbar.\n\nIch freue mich über Ihre aussagekräftige Kontaktaufnahme vorzugsweises mit Angaben zur Person, Beruf, Größe des Haushalts ect.. Bitte haben Sie Verständnis, dass wir aufgrund der großen Resonanz der Anzeige nur aussagekräftige Anfragen berücksichtigen und beantworten können. Solange die Anzeige geschaltet ist, ist die Wohnung noch zu vermieten.\n\nAngaben gemäß EnEV 2014: Bj. Gebäude 1990, Bj. Wärmeerzeuger 2020 Energieträger Gas, Energieverbrauchsausweis, Energiebedarf 110 kWh(m²a), C",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-04T09:32:50.118298+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -1578,39 +1558,6 @@
       "Opis": "Ich suche einen Nachmieter für eine Wohnung in Dinslaken Lohberg, im EG, die Wohnung hat 2 Zimmer mit Küche (ohne Geräte) geeignet für eine Person, wer Interesse hat, kann mich anschreiben, am besten mit allen Daten, ich werde alles an den Vermieter weiterleiten",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-30T22:02:13.507451+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Souterrain-Wohnung in idyllischer Lage von Raesfeld",
-      "Cena (€)": 475.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 60.0,
-      "Lokalizacja": "46348 Raesfeld",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 41,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/souterrain-wohnung-in-idyllischer-lage-von-raesfeld/3583753279-203-1325",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64e80646-cccd-40b4-bbf9-04c7a63ec186?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64e80646-cccd-40b4-bbf9-04c7a63ec186?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/28771045-0867-4526-a97f-885c393e0cba?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/65/6560fe47-1b4d-452c-86d1-fe3da320de99?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71940a77-7833-4e75-8aa4-18314b9f89dc?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c608f7b-cbce-4c5b-9bfb-e8eb0d3719fd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/275c2247-a5c2-4ff9-991d-0b04e09cf415?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/86/8677f5b8-37d0-42a7-a1ba-ce94138e0c7a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b2c7839-f32e-4f92-8aed-d25a561117f8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc44e247-a4c0-4e59-8f94-70906ebf4058?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa99057d-ebf8-4f08-99da-a22bc7a9ad83?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8ec50454-947a-43c5-bfec-e3b06bd1a593?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3a32055c-d087-4cf9-8790-c91641c87727?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": 560.0,
-      "Opis": "Einbauküche • Garage/Stellplatz\n\nDie Wohnung befindet sich in einer ruhigen Wohngegend in Raesfeld. Einkaufsmöglichkeiten, Schule, Kirche und Kindergarten sind bequem zu Fuß oder mit dem Fahrrad erreichbar. Eine Bushaltestelle in nur etwa 250 m Entfernung sorgt für eine gute Anbindung an den öffentlichen Nahverkehr. So vereint dieses Angebot ländliche Idylle mit einer soliden Infrastruktur.\n\nIn diesem gepflegten Klinkerhaus wartet eine 2024 renovierte, rund 60 m² große Souterrain-Wohnung auf Sie – ein persönliches Refugium, welches dank des durchdachten Raumzuschnitts überraschend geräumig wirkt. Die Wohnung verfügt über 2 Zimmer, eine Küche, Diele, Bad. Frische Wände und helle Bodenbeläge schaffen ein freundliches Wohnambiente. Besonders hervorzuheben sind die lichtdurchfluteten Wohn- und Schlafzimmer mit den großen Fenstern.\n\nDieses gepflegte Dreifamilienhaus besticht innen durch seine elegante Marmortreppe sowie außen durch die liebevoll bepflanzten Böschungsringe und Außenanlagen. Diese Details unterstreichen den idyllischen Charakter des Anwesens und tragen zu einem einladenden Gesamtbild bei.\n\nAusstattung und Extras\n\n• Renovierung: 2023 modernisiert und 2024 renoviert\n• Heizung: Eigene Gas-Brennwertheizung (neu Ende 2023) je Wohnung – effiziente und unabhängige Wärmeversorgung\n• Zähler: Eigener Strom-, Gas- und Wasserzähler je Wohnung (Strom, Gas und Wasser sind vom Mieter in Eigenregie beim Versorger zu beantragen und abzurechnen)\n• Nebenkosten: ca. 85–100 € monatlich (ohne Strom, Gas, Wasser)\n• Abschliessbarer Treppenschrank: Stauraum auch für größere Dinge verfügbar\n• Rückstausystem: Vollautomatisches System schützt das Haus zuverlässig.\n• Küche: Moderne Einbauküche inklusive aller Elektrogeräte.\n• Komfort & Sicherheit: Großzügiger Raumzuschnitt, helle Bodenbeläge und Rauchwarnmelder in allen Räumen.\n• Parken & Fahrrad: Eigener kostenfreier PKW-Stellplatz direkt am Haus sowie Fahrradständer am Gebäude.\n\nSonstiges\n• Bezug: ab sofort\n• Miete: Kaltmiete 475 € zzgl. Nebenkosten\n• Haustiere: nicht gestattet\n• Außenbereich: kein Balkon und keine Terrasse\n• Eignung: ideal für Singles oder Paare (nicht barrierefrei, Zugang über Treppenstufen)\n• Extras: Grundriss und Fotos sind in der Anzeige enthalten\n\nWir freuen uns auf Ihre Anfrage und stehen Ihnen für Rückfragen gerne zur Verfügung.\n\nSollten Sie uns eine Nachricht über Kleinanzeigen.de schicken wollen, so schreiben Sie doch bitte ihre Telefonnummer, sowie ihre Mailadresse in diese Anfrage. Vielleicht können Sie auch direkt etwas von sich erzählen, wie Alter, Beruf, Grund der Wohnungssuche oder ähnliches.\n\nDiese Wohnung wird auch bei anderen Immobilienportalen inseriert. Bitte keine Mehrfachmeldungen. Vielen Dank.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-27T18:44:26.459223+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2092,6 +2039,39 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Frisch renovierte 2-Zimmer-Wohnung \nim Herzen von Wesel",
+      "Cena (€)": 550.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 68.5,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/frisch-renovierte-2-zimmer-wohnung-im-herzen-von-wesel/3541702321-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/877bc772-1ac6-4973-8341-3c12766089fd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83a552a3-37bf-429c-864c-471a860f519a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8f4adf8-c66f-4c08-ba09-eb1b6681a6a8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09739911-e6f4-46b4-9652-aae1e28b1d62?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/877bc772-1ac6-4973-8341-3c12766089fd?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83a552a3-37bf-429c-864c-471a860f519a?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8f4adf8-c66f-4c08-ba09-eb1b6681a6a8?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09739911-e6f4-46b4-9652-aae1e28b1d62?rule=$_1.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/27bc9009-4d1a-456b-8894-43edbca08cb6?rule=$_2.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f3db660d-dedb-462a-a77a-f753aac547bf?rule=$_2.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die angebotene Wohnung kann mit folgenden Merkmalen aufweisen:\n\n•ca. 68,5 m2 Wohnfläche\n•1 Schlafzimmer\n•gemütliche Wohnküche mit Zugang zum Balkon\n•neue Böden, neue Innentüren, frisch renoviert\n•Badezimmer mit Wanne\n•Kellerraum\n•verfügbar Anfang 2027\n•Tierhaltung nach Absprache\n•Nebenkosten: mtl. 190 € (inkl. Heizkosten bei 1-2 Personen)\n\n# Weitere Angaben\n- Objektzustand: vollständig renoviert\n\n# Lagebeschreibung\nDie angebotene Wohnung befindet sich mitten im Zentrum von Wesel. Die Kreisstadt Wesel liegt inmitten der idyllischen Kulturlandschaft Niederrhein und vereint sowohl urbane als auch ländliche Strukturen zu einer besonderen Standort- und Lebensqualität.\n\nGeprägt durch die vielseitigen Erholungs- und Freizeitmöglichkeiten, der Lage direkt an Rhein und Lippe, einem reichhaltigen Kulturangebot sowie ausgeprägten Shoppingmöglichkeiten ist Wesel attraktiver Ausflugs- und Anziehungspunkt in der Region. Mit ihren rund 62.000 Einwohnern gehört die Stadt an Rhein und Lippe der Ballungsrandzone des Ruhrgebiets an und verfügt über eine hervorragende Infrastruktur sowie eine verkehrsgünstige Lage.\n\nFlaniermeile, Prachtboulevard oder Champs-Elysées des Niederrheins: diese selbstbewussten Beinamen kursieren über Wesels neu gestaltete Fußgängerzone. Inmitten dieser befindet sich die angebotene Wohnung.\nVielseitige Geschäfte sowie Gastronomie, die Anbindung an den öffentlichen Nahverkehr sowie die ärztliche Versorgung sind fußläufig erreichbar.\n\nÜber die A3 kommt man innerhalb von 1 Stunde ins Ruhrgebiet, die niederländische Grenze (Venlo) erreichen Sie ebenfalls in nur 1 Stunde Fahrzeit über die A57.\n\n# Sonstiges\nEs liegt ein Energiebedarfsausweis vor.\nDieser ist gültig bis 15.7.2029.\nEndenergiebedarf beträgt 103.00 kwh/(m²*a).\nWesentlicher Energieträger der Heizung ist Gas.\nDas Baujahr des Objekts lt. Energieausweis ist 2007.\nDie Energieeffizienzklasse ist D.\n\nSonstiges:\nEs wird ein Mietverhältnis mit einem befristeten Kündigungsverzicht über 24 Monaten angestrebt.\n\nKaution:\nIm Falle der Anmietung ist eine Kaution in Höhe von 3 Monatskaltmieten in bar, als Bürgschaft oder in Form einer Kautionsversicherung beim Vermieter zu hinterlegen!\n\nHinweis:\nAlle Informationen wurden vom Makler mit der notwendigen Sorgfalt veröffentlicht. Da wir meist auf Informationen der Auftraggeber angewiesen sind, können wir keine Gewähr bzw. Garantie für die Richtigkeit übernehmen.\n\nAllgemeine Geschäftsbedingungen:\nUnsere bei diesem Angebot zugrundeliegenden Allgemeinen Geschäftsbedingungen können in unseren Geschäftsräumen oder auf unserer Homepage unter dem Punkt „Impressum“ eingesehen werden.\n\nEnergieausweis:\nArt: Energieverbrauchsausweis\nVerbrauch: 103 kWh/m² * a\nEnergieträger: Gas\nBaujahr: 2007\nEnergieeffizienzklasse: D\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Wesentliche Energieträger: GAS\n- Endenergiebedarf: 103 kWh/(m²*a)\n- Energieeffizienzklasse: D\n- Gültig bis: 2029-07-15\n- Baujahr (gemäß Energieausweis): 2007\n- Heizungsart: Zentralheizung\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 2026-025",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-10-15T16:26:53.406414+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "2ZDB auf 45m² im 7. OG mit Balkon / Aufzug",
       "Cena (€)": 550.0,
       "Pokoje": 2.0,
@@ -2151,39 +2131,6 @@
       "Opis": "Diese charmante Dachgeschosswohnung überzeugt durch eine praktische Raumaufteilung, eine angenehme Wohnatmosphäre und eine attraktive Innenstadtlage.\n\nAuf ca. 36 m² Wohnfläche bietet die Wohnung alles, was man für ein komfortables Wohnen benötigt. Sie befindet sich im Dachgeschoss und verfügt über ein gemütliches Wohnzimmer, ein separates Schlafzimmer, eine Küche sowie ein Badezimmer.\n\nDie vorhandene Einbauküche ist bereits im Mietangebot enthalten und ermöglicht einen unkomplizierten Start in das neue Zuhause.\n\nDurch die Aufteilung in separate Wohnbereiche bietet die Wohnung trotz ihrer kompakten Größe eine angenehme Trennung zwischen Wohnen, Kochen und Schlafen.\n\nDie Wohnung eignet sich besonders für Singles, Berufspendler oder alle, die eine zentral gelegene und überschaubare Wohnung mit eigenständigen Räumlichkeiten suchen.\n\nAusstattung und Aufteilung\n\nCa. 36 m² Wohnfläche\n\nDachgeschosswohnung\n\nGemütliches Wohnzimmer\n\nSeparates Schlafzimmer\n\nSeparate Küche\n\nEinbauküche inklusive\n\nBadezimmer\n\nPraktische Raumaufteilung\n\nKompakte und funktionale Wohnfläche\n\nLage – Zentral wohnen in Bocholt\n\nDie Wohnung befindet sich in attraktiver Innenstadtlage von Bocholt. Hier profitieren Sie von kurzen Wegen und einer sehr guten Infrastruktur.\n\nDie Bocholter Innenstadt bietet zahlreiche Einkaufsmöglichkeiten, individuelle Geschäfte, Cafés und Restaurants. Ob der schnelle Einkauf nach Feierabend, ein gemütlicher Kaffee in der Innenstadt oder ein Restaurantbesuch – vieles lässt sich bequem erreichen.\n\nAuch der historische Marktplatz mit seinem bekannten Rathaus und dem regelmäßig stattfindenden Wochenmarkt trägt zum besonderen Charme der Stadt bei.\n\nFür Freizeit und Erholung bieten sich Spaziergänge und Fahrradtouren entlang der Bocholter Aa sowie Ausflüge zum beliebten Bocholter Aasee an.\n\nDer Bahnhof und die örtlichen Busverbindungen ermöglichen zudem eine gute Anbindung innerhalb der Stadt und an die umliegenden Regionen.\n\nDie zentrale Lage macht die Wohnung besonders interessant für Menschen, die gerne stadtnah wohnen und ihren Alltag unkompliziert gestalten möchten.\n\nIhr neues Zuhause in Bocholt!\n\nEine charmante Dachgeschosswohnung mit separatem Schlafzimmer, eigener Küche und attraktiver Innenstadtlage.\n\nIdeal für alle, die eine gemütliche Wohnung mit praktischer Aufteilung und kurzen Wegen suchen.\n\nWir freuen uns auf Ihre Anfrage und vereinbaren gerne einen persönlichen Besichtigungstermin!",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-17T18:14:11.904371+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Frisch renovierte 2-Zimmer-Wohnung \nim Herzen von Wesel",
-      "Cena (€)": 550.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 68.5,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/frisch-renovierte-2-zimmer-wohnung-im-herzen-von-wesel/3541702321-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/877bc772-1ac6-4973-8341-3c12766089fd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83a552a3-37bf-429c-864c-471a860f519a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8f4adf8-c66f-4c08-ba09-eb1b6681a6a8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09739911-e6f4-46b4-9652-aae1e28b1d62?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffff0af5-8b5d-496c-b311-0527e3327048?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/877bc772-1ac6-4973-8341-3c12766089fd?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/83/83a552a3-37bf-429c-864c-471a860f519a?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8f4adf8-c66f-4c08-ba09-eb1b6681a6a8?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09739911-e6f4-46b4-9652-aae1e28b1d62?rule=$_1.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/27bc9009-4d1a-456b-8894-43edbca08cb6?rule=$_2.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f3db660d-dedb-462a-a77a-f753aac547bf?rule=$_2.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die angebotene Wohnung kann mit folgenden Merkmalen aufweisen:\n\n•ca. 68,5 m2 Wohnfläche\n•1 Schlafzimmer\n•gemütliche Wohnküche mit Zugang zum Balkon\n•neue Böden, neue Innentüren, frisch renoviert\n•Badezimmer mit Wanne\n•Kellerraum\n•verfügbar Anfang 2027\n•Tierhaltung nach Absprache\n•Nebenkosten: mtl. 190 € (inkl. Heizkosten bei 1-2 Personen)\n\n# Weitere Angaben\n- Objektzustand: vollständig renoviert\n\n# Lagebeschreibung\nDie angebotene Wohnung befindet sich mitten im Zentrum von Wesel. Die Kreisstadt Wesel liegt inmitten der idyllischen Kulturlandschaft Niederrhein und vereint sowohl urbane als auch ländliche Strukturen zu einer besonderen Standort- und Lebensqualität.\n\nGeprägt durch die vielseitigen Erholungs- und Freizeitmöglichkeiten, der Lage direkt an Rhein und Lippe, einem reichhaltigen Kulturangebot sowie ausgeprägten Shoppingmöglichkeiten ist Wesel attraktiver Ausflugs- und Anziehungspunkt in der Region. Mit ihren rund 62.000 Einwohnern gehört die Stadt an Rhein und Lippe der Ballungsrandzone des Ruhrgebiets an und verfügt über eine hervorragende Infrastruktur sowie eine verkehrsgünstige Lage.\n\nFlaniermeile, Prachtboulevard oder Champs-Elysées des Niederrheins: diese selbstbewussten Beinamen kursieren über Wesels neu gestaltete Fußgängerzone. Inmitten dieser befindet sich die angebotene Wohnung.\nVielseitige Geschäfte sowie Gastronomie, die Anbindung an den öffentlichen Nahverkehr sowie die ärztliche Versorgung sind fußläufig erreichbar.\n\nÜber die A3 kommt man innerhalb von 1 Stunde ins Ruhrgebiet, die niederländische Grenze (Venlo) erreichen Sie ebenfalls in nur 1 Stunde Fahrzeit über die A57.\n\n# Sonstiges\nEs liegt ein Energiebedarfsausweis vor.\nDieser ist gültig bis 15.7.2029.\nEndenergiebedarf beträgt 103.00 kwh/(m²*a).\nWesentlicher Energieträger der Heizung ist Gas.\nDas Baujahr des Objekts lt. Energieausweis ist 2007.\nDie Energieeffizienzklasse ist D.\n\nSonstiges:\nEs wird ein Mietverhältnis mit einem befristeten Kündigungsverzicht über 24 Monaten angestrebt.\n\nKaution:\nIm Falle der Anmietung ist eine Kaution in Höhe von 3 Monatskaltmieten in bar, als Bürgschaft oder in Form einer Kautionsversicherung beim Vermieter zu hinterlegen!\n\nHinweis:\nAlle Informationen wurden vom Makler mit der notwendigen Sorgfalt veröffentlicht. Da wir meist auf Informationen der Auftraggeber angewiesen sind, können wir keine Gewähr bzw. Garantie für die Richtigkeit übernehmen.\n\nAllgemeine Geschäftsbedingungen:\nUnsere bei diesem Angebot zugrundeliegenden Allgemeinen Geschäftsbedingungen können in unseren Geschäftsräumen oder auf unserer Homepage unter dem Punkt „Impressum“ eingesehen werden.\n\nEnergieausweis:\nArt: Energieverbrauchsausweis\nVerbrauch: 103 kWh/m² * a\nEnergieträger: Gas\nBaujahr: 2007\nEnergieeffizienzklasse: D\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Wesentliche Energieträger: GAS\n- Endenergiebedarf: 103 kWh/(m²*a)\n- Energieeffizienzklasse: D\n- Gültig bis: 2029-07-15\n- Baujahr (gemäß Energieausweis): 2007\n- Heizungsart: Zentralheizung\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 2026-025",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-10-15T16:26:53.406414+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2840,7 +2787,7 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Sehr schöne 2,5 Zimmer Wohnung in OB zu vermieten",
+      "Tytuł": "Schöne 2,5 Zimmer Wohnung in OB zu vermieten",
       "Cena (€)": 650.0,
       "Pokoje": 2.0,
       "Powierzchnia (m²)": 58.6,
@@ -2850,7 +2797,7 @@
       "Odległość od 's-Heerenberg (km)": null,
       "Łazienka": "?",
       "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/sehr-schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_1.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
@@ -2858,18 +2805,18 @@
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c8f7f2f8-0143-444e-a695-e6c5fa33dec5?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a874b2a3-5a40-4813-b579-6a60174b84c9?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d8217a0-2c89-46dd-b90a-cd7b86a44fa5?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2af1370-dc33-451a-88f6-9e9d70bb9a51?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c4ded02f-221c-4aa8-be16-cadec0d09102?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2af1370-dc33-451a-88f6-9e9d70bb9a51?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b028b76-8a0c-43d3-af72-3acdc854ace8?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4bef9cdc-6e95-4925-acf2-dc09791b7671?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/8285753e-5ea1-4dc5-8c71-b30719f449e4?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/46/46c08b48-098c-4c51-937b-b7fce7cb0c10?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8f/8f3d61f1-2ee7-4b75-9970-ab27c7837c7c?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c797687-7f04-4567-bdc7-ae5c299dbb66?rule=$_0.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1bb5e562-60fa-4f7c-8920-137c842aa7e9?rule=$_0.AUTO"
       ],
       "Czynsz z mediami (€)": 650.0,
       "Opis": "2,5 Zimmer Wohnung im\n\n2. Obergeschoß\n\nKaltmiete: 470,00 EUR\n\nNebenkosten-VZ: 180,00 EUR\n\nWarmmiete: 650,00 EUR\n\nEs handelt sich um eine charmante, helle und ruhige 2,5 Zimmer Etagenwohnung in einem gepflegten 6-Familienhaus. Schlafzimmer, Wohnzimmer und große Küche mit Essbereich. Das Haus ist freistehend mit Vorgarten und kleiner Grünfläche mit einem angrenzenden Garagenhof und zusätzlichem Garten.\n\nAusstattung:\n\nLaminatböden und Fliesenboden. Fliesenspiegel in der Küche, Isolierverglasung und Diele. Die Wohnung ist sehr gut geschnitten, mit großer Küche und Essbereich.\n\nDas Haus befindet sich in einer ruhigen Straße in OB Buschhausen.\n\nDas Centro ist ebenso wie die Autobahnen A 42 und A3 nur wenige Autominuten entfernt. Eine Bushaltestelle und Einkaufsmöglichkeiten befinden sich in der Nähe.\n\n- Provisionsfrei von Privat\n\n- Auf Wunsch möbliert mit Schlafzimmer- und Wohnzimmer Möbeln.\n\n- DSL Verfügbar\n\n- SAT-Anlage\n\n- ruhiges 6-Familienhaus\n\n- Bad mit Dusche & Fenster\n\nAnschauen lohnt sich!",
       "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-13T21:00:07.074085+00:00"
+      "PierwszyRaz": "2026-12-14T09:29:00.144189+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
