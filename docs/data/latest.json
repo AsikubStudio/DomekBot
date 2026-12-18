@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:15:58.619500+00:00",
+  "generated_at": "2026-12-18T09:14:06.437558+00:00",
   "count": 102,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-18T00:15:58.619500+00:00",
+      "last_updated": "2026-12-18T09:14:06.437558+00:00",
       "interval_hours": 3
     }
   },
@@ -1037,7 +1037,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/einziehen-leicht-gemacht-moving-in-made-easy-/3567478209-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/546e00dd-f539-4f3c-b96b-1b35617efe9b?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7f93a04b-adcd-45f5-8125-121e161b7b1c?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf840d33-d5e9-4d7c-9ad8-6e43fccb9d0e?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f027ed1-632d-4e81-9a7a-947502e477b1?rule=$_59.AUTO",
@@ -1163,7 +1163,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed2b6027-be8f-48b9-8abd-307cfa69beee?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e86509e4-d2c8-4f0b-908e-8ef77b80b3fe?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1196,7 +1196,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/sehr-schoene-sanierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3601627250-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45d32cfc-3fb1-4bf0-9450-795b38a98c86?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b765d25-9efd-46d5-9fbf-32bdea829baf?rule=$_1.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45d32cfc-3fb1-4bf0-9450-795b38a98c86?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6ecb2681-fa6d-4f1a-a795-46fc5c6ca0fe?rule=$_59.AUTO",
@@ -1286,7 +1286,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41dd9dc5-870e-4945-9b20-ff0b4998d3a0?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3c990e9-e1ad-4a74-9976-5149c3c9899d?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1416,7 +1416,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6f/6f81683d-346f-46ae-81f5-d11e30b06765?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8cfdfc64-66d5-4e90-92d6-92bbe6efd7cb?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
