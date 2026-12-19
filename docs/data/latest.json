@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:57:12.486460+00:00",
+  "generated_at": "2026-12-19T23:46:35.817183+00:00",
   "count": 101,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-19T20:57:12.486460+00:00",
+      "last_updated": "2026-12-19T23:46:35.817183+00:00",
       "interval_hours": 3
     }
   },
@@ -2818,7 +2818,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/8210473a-29c8-4377-b754-e1bbf762b14c?rule=$_59.AUTO",
