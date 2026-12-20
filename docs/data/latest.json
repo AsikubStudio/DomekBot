@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T03:52:14.400592+00:00",
-  "count": 101,
+  "generated_at": "2026-12-20T11:44:03.944204+00:00",
+  "count": 102,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-10-02T19:11:38.018289+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-20T03:52:14.400592+00:00",
+      "last_updated": "2026-12-20T11:44:03.944204+00:00",
       "interval_hours": 3
     }
   },
@@ -1004,7 +1004,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/einziehen-leicht-gemacht-moving-in-made-easy-/3567478209-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d3/d3534b48-134f-4df9-a6f0-47dd14f15364?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e3a66a4-e470-4e90-b7b1-94c88310cdf0?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf840d33-d5e9-4d7c-9ad8-6e43fccb9d0e?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f027ed1-632d-4e81-9a7a-947502e477b1?rule=$_59.AUTO",
@@ -1097,7 +1097,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/mach-diesen-ort-zu-deinem-zuhause-make-this-place-your-home/3548765193-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a43db683-7413-4b9d-a1c4-b94ff48a70f2?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00f8962d-41e5-4887-8c83-a02961d9a7ec?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a38ddb0f-763e-417f-96c1-f1166be9934b?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc33d719-b1db-4fba-b022-2198cf1e85c0?rule=$_59.AUTO",
@@ -1317,7 +1317,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/11fc7188-c3ec-41ea-b93a-6bfc7a99c4ae?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5005b38-658d-4375-9e0d-db1b9b115b04?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1820,6 +1820,39 @@
       "Opis": "Möbliert/Teilmöbliert • Einbauküche • Altbau • Keller • Garten/-mitnutzung\n\nGoch, teilmöbliert Erdgeschosswohnung ca. 44 qm, 2-Parteien-Haus\n\nEckdaten:\n- Goch, Pfalzdorfer Straße\n\n- ca. 44 qm Erdgeschosswohnung in einem 2-Parteien-Reihenmittelhaus\n\n- 1 Zimmer + 1 offener Wohn/ Essbereich + 1 Bad inkl. bodentiefer Dusche\n\n- Gemeinschaftswaschkeller + separater/ eigener Keller\n\n- kleiner Gemeinschaftsgarten\n\n- zu vermieten ab sofort\n\n- teilmöbliert: Die abgebildeten Möbel etc. sind im Mietpreis enthalten (ohne Küche).\n(Küchentisch + 2 Küchenstühle, Kühlschrank, Sideboard, mehrere kleine Schränke, Kleiderschrank, Couch, kleiner Fernseher (hängend), Unterschrank Bad, etc.)\n\nDie Küche kann für EUR 975,00 erworben werden.\n\nMiete + Kaution:\nMiete: EUR 481,00\nNK: EUR 65,00 (1 Person)\nGesamt mtl. EUR 546,00\n\nKaution: EUR 1.202,50\n\nObjektbeschreibung:\nCa. 44 große EG-Wohnung `Pfalzdorfer Straße 15´ in einem 2-Parteien-Haus (Reihenmittelhaus) mit Gemeinschaftsgarten zu vermieten (teilmöbliert oder ohne Möbel)\n\nDie Küche kann für EUR 975,00 erworben werden.\n\nHeizung und Warmwasser über eine Gas-Brennwerttherme.\n\n2,5 Monats(-kalt-)mieten Kaution.\n\nEnergieausweis liegt vor.\n\nKontakt unmittelbar mit dem Eigentümer.\n\nEinzug ab sofort möglich. Der genaue Übergabetermin kann individuell abgestimmt werden.\n\nWeitere Informationen über ebay-Kleinanzeigen.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-19T20:03:00.498754+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "62qm Mietwohnung",
+      "Cena (€)": 490.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 62.0,
+      "Lokalizacja": "46562 Voerde (Niederrhein)",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 37,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/62qm-mietwohnung/3603680304-203-1384",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64454db7-7ee2-4e0f-ba6d-c1758a065f73?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64454db7-7ee2-4e0f-ba6d-c1758a065f73?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/ea062ba3-02cc-4323-a152-f4ba2d020ea2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/0477b085-7fa0-4541-8bcc-91af6a724177?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/93/93e88430-a11d-4b1f-830e-812740e3b22e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91baf544-7ba0-42bb-b44f-d38881718297?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/887c437b-28e3-40d6-a2a1-73ad314e004e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc335bb0-1265-44ac-875c-abd896e6a5d9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36bf26aa-7a1c-4823-8ef1-e074e481cbff?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/dab51ce5-5f37-4156-8cf5-be7672b131ce?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a387ded-5443-40fb-9251-820d3372f406?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7daa78d-2ee6-4d8b-888c-6251d89524e2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64454db7-7ee2-4e0f-ba6d-c1758a065f73?rule=$_1.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Schöne 2-Zimmer-Wohnung mit großem Balkon in ruhiger und trotzdem zentraler Lage in Voerde-Friedrichsfeld.\n\nZur Vermietung steht eine schöne, gepflegte 2-Zimmer-Wohnung mit 62 m² Wohnfläche im 1. Obergeschoss eines Mehrfamilienhauses auf der Spellner Straße 67 in 46562 Voerde-Friedrichsfeld.\n\nDie Wohnung verfügt über ein helles Wohnzimmer, ein Schlafzimmer, eine separate Küche, eine Diele sowie ein Tageslichtbad mit Badewanne.\n\nBesonderes Highlight ist der großzügige, erneuerte Balkon, der viel Platz zum Entspannen und gemütlichen Verweilen im Freien bietet. Ein großer, eigener Kellerraum sorgt für zusätzlichen Stauraum.\n\nAusstattung:\n\n- 62 m² Wohnfläche\n\n-2 Zimmer, Küche, Diele, Bad\n\n-1.Obergeschoss\n\nGroßer, erneuerter Balkon\n\nGroßer, eigener Kellerraum\n\nTageslichtbad mit Badewanne\n\nDoppelverglaste Fenster\n\nRuhige Wohnlage\n\nMietkonditionen:\n\nKaltmiete: 490 € monatlich\n\nNebenkosten: zusätzlich\n\nKaution: 1.400 €\n\nBezugsfrei ab dem 1. März 2027\n\nVoraussetzungen für die Anmietung:\n\nGesucht werden zuverlässige Mieter mit einem geregelten Erwerbseinkommen oder einer gesicherten Rente, die an einem langfristigen Mietverhältnis interessiert sind.\n\nBei Interesse freuen wir uns über eine Nachricht mit einer kurzen persönlichen Vorstellung, Angaben zur beruflichen Situation und zur Anzahl der einziehenden Personen.\n\nHinweis: Die Bilder wurden teilweise digital aufbereitet, um persönliche Gegenstände zu entfernen und die Räume ansprechend darzustellen.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-20T11:44:03.942967+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
