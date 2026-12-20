@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:46:35.817183+00:00",
+  "generated_at": "2026-12-20T03:52:14.400592+00:00",
   "count": 101,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-19T23:46:35.817183+00:00",
+      "last_updated": "2026-12-20T03:52:14.400592+00:00",
       "interval_hours": 3
     }
   },
@@ -1130,7 +1130,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/sehr-schoene-sanierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3601627250-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/53f1b6c4-3eea-4e8c-a607-6c19bb97ed3b?rule=$_1.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/28923235-ce2e-4c36-91fc-8d8994aea49f?rule=$_1.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45d32cfc-3fb1-4bf0-9450-795b38a98c86?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6ecb2681-fa6d-4f1a-a795-46fc5c6ca0fe?rule=$_59.AUTO",
@@ -1220,7 +1220,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/739e61f3-faad-437b-a05a-cfa43d05da78?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bd/bd03cc40-9de8-427b-a9c9-323b4dc87932?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
