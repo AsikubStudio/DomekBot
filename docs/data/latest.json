@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T14:25:15.442496+00:00",
-  "count": 98,
+  "generated_at": "2026-12-21T22:26:02.560478+00:00",
+  "count": 100,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-10-02T19:11:38.018289+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-21T14:25:15.442496+00:00",
+      "last_updated": "2026-12-21T22:26:02.560478+00:00",
       "interval_hours": 3
     }
   },
@@ -1158,7 +1158,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b78511c5-cf5a-4778-b5c4-9c4be92754da?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b73dc49-66ec-4d82-ab03-ac28cdb61ee9?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2406,6 +2406,39 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "2-Zi-Whg 2. Et., 65 m²,  Kurfürstenring, renovierungsbedürftig",
+      "Cena (€)": 590.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 65.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zi-whg-2-et-65-m-kurfuerstenring-renovierungsbeduerftig/3605116264-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5da17ea7-3fb1-4708-b048-bbd63c4089a0?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5da17ea7-3fb1-4708-b048-bbd63c4089a0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4db5fbdb-7ed2-4e25-8ba0-047d5be647fe?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aafb59ba-f7cc-48fc-a375-4d10e54d795b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e017b5d8-5708-4915-b94a-4e5983e6f8e9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/89ba3ba4-789e-45e5-87c0-13b2cb7fff81?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6bc0421d-c0af-4c37-b8d3-9a880112c051?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9a5f79f-f7b0-4a08-adef-7b50fbe87476?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f28027ba-88a9-4b8d-8c3b-e4e2557270b1?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26fe7a98-0eff-4f5f-a11d-3e9f30effe45?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b1e03c31-89a2-475e-b0be-8a798101c8d1?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26648b29-6255-4206-82a2-6f30479969f6?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02fa5e2a-0401-4eee-ad9d-aca8e7c02eee?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 750.0,
+      "Opis": "Balkon • Badewanne • Altbau\n\nKurfürstenring 12, 46483 Wesel\nGut geschnittene 2-Zimmer-Wohnung in gepflegtem Mehrfamilienhaus in gewachsener Lage\nObjektbeschreibung\nIm Wohn- und Schlafzimmer befinden sich Kunstlaminatböden. Im Tageslicht-Bad befindet sich eine Badewanne, Dusche, WC sowie Waschtisch in gehobener Qualität. Das Bad ist mit Marmor gefliest. Der Küchenboden ist mit Vinylboden, der Dielenboden ist mit Teppichböden ausgestattet. Vorher wurde in der Wohnung stark geraucht. Insgesamt müssten die Tapeten (Raufaser) entfernt und neu tapeziert werden. Man kann die Tapeten auch mit Isolierfarbe streichen.\nZur Wohnung gehören ein Abstellabteil sowie ein Kellerraum.\nBeheizt wird die Wohnung mit einer nagelneuen Gaskombitherme, die vor einigen Monaten eingebaut wurde. Parkplätze befinden sich vor dem Haus am Ring usw. Diese helle, gepflegte Eigentumswohnung liegt in zentraler Lage von Wesel in Bahnhofsnähe.\nMiete: 590 € netto + 100 € Nebenkosten = 690 € Gesamtmiete\nEnergieausweis vom 3.6.2026, Bedarf E, 146 kwh (m²*a).\n\nDas Umfeld vermittelt einen gepflegten und soliden Eindruck.\nDirekt vom Eigentümer, ohne Provision.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-21T22:26:02.559094+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Zentrale 2 Zimmer Wohnung in Bocholt zu vermieten",
       "Cena (€)": 595.0,
       "Pokoje": 2.0,
@@ -2564,6 +2597,39 @@
       "Opis": "Wohnung in Kranenburg zu vermieten.\nDie Wohnung befindet sich im OG und hat 67 m².\n2 Zimmer, 1 Küche, 1 Bad, 1 Bodenraum, 1 Hauswirtschaftsraum und 1 Pkw Stellplatz.\n\n640 € Kaltmiete\n120 € Nebenkosten\n1500 € Kaution\n\nVerfügbar ab dem 31.12.2026\n\nNichtraucher und keine Tierhaltung!\n\nKontaktaufnahme nur per Mail.\nDie Email kann dem letzten Foto entnommen werden.\n\nBei Interesse bitten wir vorab per Mail folgende Angaben zu machen.\nName, Vorname\nGeburtsdatum\nDerzeitige Anschrift\nAusgeübter Beruf\nMonatliches Netto-Einkommen\nTelefonnummer",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-16T05:38:51.013430+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Helle 2-Zimmer-Einliegerwohnung mit separatem Eingang in Uedem",
+      "Cena (€)": 650.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 56.0,
+      "Lokalizacja": "47589 Uedem",
+      "Odległość (km)": 16.0,
+      "Czas dojazdu (min)": 34,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-einliegerwohnung-mit-separatem-eingang-in-uedem/3605402230-203-1148",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9dbe35ad-2441-40ae-a992-5ea375b92a84?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9dbe35ad-2441-40ae-a992-5ea375b92a84?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8ce00da4-bed1-4e4e-a870-d24c17465f25?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52e9c5f9-e9cf-4e75-84fd-871ccbb9157b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/50/50679fa1-bc2e-4c27-b305-d61a98c5d6ef?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/76f20b1f-174e-47df-ab83-869a82b1e5a3?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4d2ef66b-28be-426c-9a38-5d0fed17890a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/12c36239-29e5-43ea-bf6d-d6474f21c384?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/1684101e-e55d-4115-8e99-fed7d017f10a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a3fbc930-68c5-4b91-bbda-64f545793d33?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0deb671d-8817-409b-ae18-60b6c3b49bc1?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/de457111-11e5-4d8b-a922-171411a8f8a3?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81a62a9d-0784-43d2-aa7d-41ca9a56177a?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "In einer ruhigen, verkehrsberuhigten Sackgasse im beliebten Uedemer Ortsteil Keppeln erwartet Sie diese charmante und lichtdurchflutete Einliegerwohnung mit ca. 56 m² Wohnfläche. Der separate Hauseingang bietet Ihnen ein besonderes Maß an Privatsphäre und vermittelt das Gefühl eines eigenen kleinen Zuhauses.\n\nDie im Erdgeschoss gelegene Wohnung überzeugt durch ihre durchdachte Raumaufteilung und eine freundliche Wohnatmosphäre. Neben einem gemütlichen und großzügigen Wohnzimmer verfügt sie über ein separates Schlafzimmer mit Blick in den Garten sowie eine eigene Küche mit einer bereits vorhandenen Einbauküche, die Ihnen zur Nutzung zur Verfügung steht.\n\nEin Tageslichtbad mit Dusche und Waschmaschinenanschluss, ein zusätzliches Gäste-WC sowie ein praktischer Abstellraum runden das Raumangebot ab.\n\nFür zusätzlichen Wohnkomfort sorgen eine moderne Fußbodenheizung und elektrische Rollläden. Die großen Fensterflächen lassen viel Tageslicht in die Räume und schaffen eine helle, einladende Atmosphäre.\n\nDie ruhige Wohnlage bietet ideale Voraussetzungen für alle, die nach einem langen Arbeitstag entspannen und die Vorzüge des ländlichen Wohnens genießen möchten. Gleichzeitig sind die umliegenden Städte Goch, Kleve, Weeze und Xanten sowie die Autobahn A57 gut erreichbar. Parkmöglichkeiten befinden sich direkt vor dem Haus.\n\nDie Wohnung eignet sich ideal für Singles oder Paare, die Wert auf Privatsphäre, Wohnkomfort und ein gepflegtes, ruhiges Wohnumfeld legen.\n\nMietkonditionen\n\nDie monatliche Nettokaltmiete beträgt 650,00 € zuzüglich 200,00 € Nebenkosten für eine Person ( für 2 Personen betragen die Nebenkosten insgesamt 225,00 €). Daraus ergibt sich eine monatliche Gesamtmiete von 850,00 € im ersten Mietjahr.\n\nEs wird ein Staffelmietvertrag mit folgenden monatlichen Nettokaltmieten vereinbart:\n\n* Im ersten Mietjahr 650,00 €\n* Ab dem zweiten Mietjahr 675,00 €\n* Ab dem dritten Mietjahr 700,00 €\n\nDie Mietkaution beträgt drei Nettokaltmieten und somit 1.950,00 €.\n\nEin Einzug ist nach Absprache mit den jetzigen Mietern auch kurzfristig möglich, spätestens zum 01.03.2027.\n\nHaustiere sind nach Absprache möglich.\n\nHaben wir Ihr Interesse geweckt?\n\nDann freuen wir uns über eine aussagekräftige Nachricht mit einer kurzen persönlichen Vorstellung, Angaben zu Ihrer beruflichen Tätigkeit, der Anzahl der einziehenden Personen sowie Ihrem gewünschten Einzugstermin und Ihrer Telefonnummer.\n\nGerne möchten wir Sie persönlich kennenlernen und Ihnen die Wohnung im Rahmen einer individuellen Besichtigung vorstellen.\n\nWir freuen uns auf Ihre Nachricht!",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-21T22:26:02.559094+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
