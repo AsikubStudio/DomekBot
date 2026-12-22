@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T22:26:02.560478+00:00",
-  "count": 100,
+  "generated_at": "2026-12-22T05:45:34.853785+00:00",
+  "count": 99,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-10-02T19:11:38.018289+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-21T22:26:02.560478+00:00",
+      "last_updated": "2026-12-22T05:45:34.853785+00:00",
       "interval_hours": 3
     }
   },
@@ -1004,7 +1004,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/sehr-schoene-sanierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3601627250-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a075bbe8-2086-4f95-b561-523decf5568f?rule=$_1.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b9ee5d2-dba8-473e-bef5-9c61808cd06c?rule=$_1.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/45/45d32cfc-3fb1-4bf0-9450-795b38a98c86?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6ecb2681-fa6d-4f1a-a795-46fc5c6ca0fe?rule=$_59.AUTO",
@@ -1094,7 +1094,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b2a8c98c-bceb-4cca-a4d6-1bd86e37b119?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/19fed979-905f-4d3d-b0b4-173f095bc02e?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1158,7 +1158,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b73dc49-66ec-4d82-ab03-ac28cdb61ee9?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8d07564-cdd8-49b2-84d4-7569cd909962?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1829,26 +1829,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "2-Zimmer-Etagenwohnung in Duisburg-Alt-Hamborn",
-      "Cena (€)": 525.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 69.63,
-      "Lokalizacja": "47166 Hamborn",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 40,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-etagenwohnung-in-duisburg-alt-hamborn/3581191085-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6e/6e3869ac-67ea-4297-8c73-dcbb446686ab?rule=$_2.AUTO",
-      "Zdjęcia": [],
-      "Czynsz z mediami (€)": null,
-      "Opis": "",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-26T11:58:47.997864+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Renovierte 43 m² 2-Zimmer-Wohnung in Bocholt",
       "Cena (€)": 529.0,
       "Pokoje": 2.0,
@@ -2307,39 +2287,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 39.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2370,6 +2317,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 39.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2743,7 +2723,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/8210473a-29c8-4377-b754-e1bbf762b14c?rule=$_59.AUTO",
