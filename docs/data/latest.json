@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:07:56.263103+00:00",
+  "generated_at": "2026-12-25T09:57:49.343529+00:00",
   "count": 99,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-25T01:07:56.263103+00:00",
+      "last_updated": "2026-12-25T09:57:49.343529+00:00",
       "interval_hours": 3
     }
   },
@@ -1018,7 +1018,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b84da2b-59f7-448d-b13a-eb4df85bca41?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/763846f4-bdd0-40e3-9a7e-39a98e959342?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1051,7 +1051,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e40ea506-5060-440c-bbf1-e278cdc292c9?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/37f16c93-650a-4f79-80e9-bacd31366c8f?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1147,7 +1147,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/481b43c5-cb5d-4fb0-ba9b-0fcffa724065?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/017865ef-1e37-4eb8-aa23-19423c1d625e?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1542,6 +1542,26 @@
       "Opis": "Keller\n\nZur Vermietung steht eine frisch renovierte und modern geschnittene 2-Zimmer-Wohnung im Erdgeschoss eines gepflegten Mehrfamilienhauses in Oberhausen.\n\nAuf ca. 47 m² überzeugt die Wohnung durch einen zeitgemäßen, durchdachten Grundriss, der den vorhandenen Platz optimal ausnutzt. Sie eignet sich ideal für Singles oder Paare, die ein modernes Zuhause ohne Renovierungsaufwand suchen.\n\nAusstattung & Highlights:\n\nNagelneues Duschbad: Das Badezimmer wurde gerade erst komplett kernsaniert und erstrahlt in modernem Design.\n\nRenovierter Zustand: Die gesamte Wohnung ist frisch renoviert – einfach einziehen und wohlfühlen.\n\nModerner Grundriss: Helle und gut geschnittene Räume (Wohnzimmer, Schlafzimmer, Küche, Flur und Duschbad).\n\nBequeme Lage im Erdgeschoss: Kaum lästiges Treppensteigen beim Einkaufen.\n\nTop Parksituation: Direkt vor dem Haus stehen zahlreiche Parkplätze zur Verfügung, sodass die Parkplatzsuche entfällt\n\n• Waschmaschine muss in der Küche integriert\nwerden\n\nInteresse geweckt?\nBei Interesse freue ich mich über eine aussagekräftige Nachricht mit ein paar kurzen Informationen zu Ihrer Person (Name, Alter, berufliche Situation, gewünschtes Einzugsdatum). Besichtigungstermine können gerne zeitnah vereinbart werden!",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-23T01:27:07.748879+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Wohnen in angenehmer Lage – schöne Wohnung in Duisburg-Fahrn",
+      "Cena (€)": 470.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 42.0,
+      "Lokalizacja": "47169 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 40,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/wohnen-in-angenehmer-lage-schoene-wohnung-in-duisburg-fahrn/3564743756-203-2146",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7869b3c9-85ba-453b-8331-fe36d0bae749?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-07T21:31:30.912294+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2456,39 +2476,6 @@
       "Opis": "Einbauküche\n\nDie lichtdurchflutete und frisch renovierte 2 Zimmer Wohnung im 3.OG verfügt über eine Einbauküche mit E-Geräten.\n\nBitte beachten Sie, dass wir nur Anfragen beantworten können, wenn folgende Daten angegeben sind: Vorname, Nachname, Anschrift und Telefonnummer, Anzahl der Personen.\n\nWir freuen uns auf Ihre Anfrage.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-12T13:52:45.906127+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Nachmieter Gesucht inkl. Möbelübernahme",
-      "Cena (€)": 605.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 50.0,
-      "Lokalizacja": "47665 Sonsbeck",
-      "Odległość (km)": 27.0,
-      "Czas dojazdu (min)": 42,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-inkl-moebeluebernahme/3606385898-203-1404",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/5747e4e4-212d-4b15-b0dc-c089ffd90dc6?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/5747e4e4-212d-4b15-b0dc-c089ffd90dc6?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d72c9b10-dec8-40d0-8ed7-92bc01e04b78?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/71498227-1807-46b5-ad30-0c5a1f20a236?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/18d31c1b-e1c5-44c8-bec3-8d3d820cc5c6?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0ec050f1-b984-4b31-952c-7a2c0eef3b5f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae26ccd5-fe83-4652-83f0-c2e733e4d5d4?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/70c5560a-a9cc-4de9-be22-c3bc1b6d6f8c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f0ba667-c46c-4070-a483-acf27f928208?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/7696332a-f755-4187-b6e6-54db24a64eb9?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/320e0c76-2c9e-407c-8ac5-10e0f591420f?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f28027ba-88a9-4b8d-8c3b-e4e2557270b1?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9f296efc-6ec7-43dd-a4f5-307e42663243?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 605.0,
-      "Opis": "Charmante 2-Zimmer-Wohnung auf zwei Etagen mit ca. 50 m²\n\nDiese gemütliche 2-Zimmer-Wohnung mit ca. 50 m² Wohnfläche, verteilt auf zwei Etagen, eignet sich ideal für Singles, bietet aber auch Paaren ein schönes Zuhause.\n\nAusstattung und Möbelübernahme\n\nDie auf den Bildern abgebildeten Möbel und Einrichtungsgegenstände können bei Interesse übernommen werden. Eine vollständige Übernahme der vorhandenen Einrichtung ist ausdrücklich erwünscht und wird bei der Auswahl eines geeigneten Nachmieters bevorzugt berücksichtigt.\n\nAuch die vorhandene Einbauküche kann übernommen werden. Eine Spülmaschine ist derzeit nicht vorhanden, ein entsprechender Anschluss ist jedoch bereits vorhanden.\n\nHeizung und Strom\n\nDie Wohnung wird über Strom beheizt. Meine bisherigen monatlichen Stromkosten lagen bei ungefähr 80 €.\n\nWeitere Räumlichkeiten und Parkmöglichkeiten\n\n* Separater Lagerraum im Keller\n* Gemeinschaftlicher Waschraum mit Anschluss für eine Waschmaschine\n* Optional anmietbarer Stellplatz oder Garage\n* Ausreichend weitere Parkmöglichkeiten in unmittelbarer Nähe\n\nLage und Hausgemeinschaft\n\nDas Haus befindet sich in einer ruhigen Lage und umfasst insgesamt lediglich vier Wohneinheiten. Dadurch erwartet Sie eine überschaubare und angenehme Hausgemeinschaft.\n\nBei Interesse oder weiteren Fragen freue ich mich über eine Nachricht. Besichtigungstermine können gerne vereinbart werden.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-23T18:45:02.968414+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
