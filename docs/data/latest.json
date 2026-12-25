@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T09:57:49.343529+00:00",
-  "count": 99,
+  "generated_at": "2026-12-25T18:24:59.792535+00:00",
+  "count": 98,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-10-02T19:11:38.018289+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-25T09:57:49.343529+00:00",
+      "last_updated": "2026-12-25T18:24:59.792535+00:00",
       "interval_hours": 3
     }
   },
@@ -1051,7 +1051,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/37f16c93-650a-4f79-80e9-bacd31366c8f?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/47b3f916-748f-4804-9102-b3b4dbb031c1?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1103,39 +1103,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Seniorenwohnung Wohnung Mietwohnung 47167 Duisburg Neumühl Balkon",
-      "Cena (€)": 416.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 60.0,
-      "Lokalizacja": "47167 Hamborn",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 39,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "tak",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/seniorenwohnung-wohnung-mietwohnung-47167-duisburg-neumuehl-balkon/3552837657-203-2145",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1a24bc3f-6d68-43a8-81a0-99935a789594?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1a24bc3f-6d68-43a8-81a0-99935a789594?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b62a113-9094-493e-a24b-370399ed4a94?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b8df1957-73fd-41bd-9deb-86db9636cdbd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/84/84d1e4f4-56b9-4c93-845e-82e59ec5cc2e?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b8/b8e984a8-452a-4333-a449-eb2b2555c8af?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a316447f-b6eb-4932-801c-89f13a3afb8d?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b2/b26e2d89-dcd2-4ec1-9c76-e96eaf674c94?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/ab562be5-7f2c-4e35-a648-8d0079a06153?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/786572f9-c628-43b3-b3cc-90f12d9cc45e?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/915c85a4-daaf-4437-add1-5f834fbb8246?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2b7ab1e-552f-4bad-b02b-c881f84ec51c?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c97b4b35-fcd0-41cd-bef3-ba1adab60acc?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 685.0,
-      "Opis": "Balkon • Stufenloser Zugang • Aufzug • Keller • Haustiere erlaubt\n\nstufenlose Mietwohnung 60qm 2-Raum (1 Schlafzimmer) in 47167 Duisburg-Neumühl\n\nBad mit Dusche, Balkon, 3. Etage mit Aufzug, Treppenhausreinigung, Winterdienst, gepflegtes und ruhiges Haus, neben der Herz-Jesu-Kirche, fußläufig einkaufen, Keller mit Strom, niedrige Energiewerte C 96kWh, neuwertige Gas-Zentralheizung, Baujahr 1995, Balkone 2026 neu angestrichen, Abstellraum (Schrank) in der Wohnung,\n\nWarmmiete 685€/monatlich, Kaltmiete 416€, Vorauszahlungen für Heizung 74€, Wasser/Abwasser 20€ (Wasseruhren vorhanden), allgemeine Betriebskosten 175€ (inkl. Aufzug mit Schindlerservice / Winterdienst / Treppenhausreinigung / Müll etc.)\n\nAnfragen bitte: Name/n, Personenanzahl (max. 2 Personen), Alter, Beruf/Rentner, positive Schufa (bei negativen Einträgen bitte genau erläutern), Email-Adresse, Telefonnummer, Haustiere\n\nDie Fotos sind nur Vergleichsbilder aus dem gleichen Haus. Die Wohnung wird weiß gestrichen übergeben ohne Oberboden.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-10-26T12:22:57.399505+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Nette Nachbarn gesucht / Looking for friendly neighbors",
       "Cena (€)": 425.0,
       "Pokoje": 2.0,
@@ -1147,7 +1114,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/017865ef-1e37-4eb8-aa23-19423c1d625e?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae7d155e-ed83-4211-be15-f59b3eaf47e3?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2688,7 +2655,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/8210473a-29c8-4377-b754-e1bbf762b14c?rule=$_59.AUTO",
