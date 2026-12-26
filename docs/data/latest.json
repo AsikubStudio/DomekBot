@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:25:54.790219+00:00",
+  "generated_at": "2026-12-26T21:28:12.790079+00:00",
   "count": 98,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-26T17:25:54.790219+00:00",
+      "last_updated": "2026-12-26T21:28:12.790079+00:00",
       "interval_hours": 3
     }
   },
@@ -866,6 +866,26 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Duisburg|Monteurwohnung|Monteurzimmer",
+      "Cena (€)": 100.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 50.0,
+      "Lokalizacja": "47166 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 40,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/duisburg-monteurwohnung-monteurzimmer/3563079338-203-2144",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07598ffe-6175-4e45-be1f-7e1c9764ff65?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-06T18:58:35.163504+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne 2 Zimmer-Wohnung in Emmerich mit WBS",
       "Cena (€)": 306.0,
       "Pokoje": 2.0,
@@ -1051,7 +1071,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/036a9725-4c7c-49e1-ac96-079157f9ec70?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98223f1a-e5e4-417f-835c-daa25e1b062b?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1114,7 +1134,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b6a53a75-dea2-438d-9ff2-e9a8b7213d9e?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/191fc414-2b35-4bdf-9446-8853e6f60bbe?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2219,39 +2239,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 43.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-wesel-stadtnah/3587135484-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5df6252-9373-49ef-bebe-aee374a10cdd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee2fec30-1b63-4bee-b57b-10da5c79a830?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9c/9ce47e93-3006-41c2-a5c8-19a88651f3e2?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29607749-76ae-4142-acb4-e673872a2e34?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c470773-2223-46e6-9f31-de5b8ca2e78c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6b405b6-8319-42b2-8101-c04ada6330d1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7859f3f3-c609-44ed-8461-5a5d6a970e49?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7def7e5-6899-41cd-8478-9949a368aafd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/0820ac53-a795-49f7-a467-3a21f949136c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2083e25-999e-4e57-b7d9-754b42b43a82?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/4884bdbc-bdfb-49f4-87fd-cb62f7b03478?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2282,6 +2269,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 43.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-wesel-stadtnah/3587135484-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5df6252-9373-49ef-bebe-aee374a10cdd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee2fec30-1b63-4bee-b57b-10da5c79a830?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9c/9ce47e93-3006-41c2-a5c8-19a88651f3e2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29607749-76ae-4142-acb4-e673872a2e34?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c470773-2223-46e6-9f31-de5b8ca2e78c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6b405b6-8319-42b2-8101-c04ada6330d1?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7859f3f3-c609-44ed-8461-5a5d6a970e49?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7def7e5-6899-41cd-8478-9949a368aafd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/0820ac53-a795-49f7-a467-3a21f949136c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2083e25-999e-4e57-b7d9-754b42b43a82?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/4884bdbc-bdfb-49f4-87fd-cb62f7b03478?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2575,39 +2595,6 @@
       "Opis": "Hallo,\nSie interessieren sich für eine schöne 2 Zimmer Wohnung in Pfalzdorf?\nAb Februar/März 2027 wird die Wohnung frei sein.\nDa ich vom derzeitigen Mieter keine Rückmeldung bekomme, kann ich zum genauen Zeitpunkt noch keine Angaben machen.\nFür weitere Fragen können Sie mich gerne anschreiben.\n\nDie Fotos wurden vor der jetzigen Vermietung erstellt.\n\n650€ handelt es sich um die Warmmiete\n\n(Genaue Wohnungsgröße trage ich noch nach.)",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-16T05:38:51.013430+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne 2-Zimmer Wohnung mit Garten",
-      "Cena (€)": 650.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 56.0,
-      "Lokalizacja": "46397 Bocholt",
-      "Odległość (km)": 26.0,
-      "Czas dojazdu (min)": 36,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-mit-garten/3591894224-203-1850",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2d81111-ee9f-4e2e-ad36-2d4a6bf72b03?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2d81111-ee9f-4e2e-ad36-2d4a6bf72b03?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a96686b7-eff6-4532-b861-6acbfdb014d3?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a6a5483-7267-4901-b9c7-aaa0df30d30a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17b4568f-ba12-4bb4-8295-25b4505dffcf?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a26ee545-ef05-4a64-badd-490150fcd862?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a4e0357d-780e-4e77-a3ce-0a246ee0754f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7e/7e809d73-44cb-4985-8aaf-7d21164a7801?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/076ad71f-ad06-47f1-a87a-0336e8104bf0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cd66a813-4842-413f-b02b-a08ed3eb871d?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9947571-2104-46aa-9127-77429e1b26ae?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a49fec1c-3131-48bb-ba03-a165e9572dad?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e98d3c5-c78f-4962-8dbd-768ac383bf98?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": 720.0,
-      "Opis": "Terrasse • Einbauküche • Keller • Garage/Stellplatz • Garten/-mitnutzung\n\nZu vermieten ist ab dem 01.02.27 eine schöne, helle Erdgeschosswohnung in zentraler und trotzdem ruhiger Lage in Bocholt (ca. 15 Gehminuten zur Innenstadt)\n\nDie Wohnung verfügt über:\nWohnzimmer\nKüche\nSchlafzimmer\nTageslichtbad\nAbstellraum\nKellerraum\nGarten\n\nIm Jahr 2019 wurde die Wohnung komplett renoviert:\n- elektrische Rollläden\n- barrierefreies Tageslichtbad mit Dusche\n- weiße Innentüren\n- Garten mit Terrasse\n\nDie Wohnung kostet 650,00 € kalt inkl. Küche und Stellplatz.\nHinzu kommen 70,00 € Nebenkosten und ca. 35,00 € für Hecke schneiden.\nStrom, Wasser und Gas wird direkt mit dem Versorger abgerechnet.\n\nTierhaltung ist nicht erlaubt und es handelt sich um eine Nichtraucherwohnung.\n\nVermietung nur mit positiver Schufa-Auskunft\n\nBei Interesse schicken Sie bitte eine Nachricht mit einigen persönlichen Daten, wie Name, Alter, Beruf, Personenzahl.\n\nHinweis zu den Bildern: Die Fotos stammen aus dem Jahr 2021 und dienen lediglich zur Veranschaulichung der Räumlichkeiten. Die aktuelle Einrichtung und Möblierung kann abweichen.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-06T19:57:32.975058+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
