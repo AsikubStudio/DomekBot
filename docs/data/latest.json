@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:30:28.865946+00:00",
+  "generated_at": "2026-12-26T17:25:54.790219+00:00",
   "count": 98,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-26T09:30:28.865946+00:00",
+      "last_updated": "2026-12-26T17:25:54.790219+00:00",
       "interval_hours": 3
     }
   },
@@ -1051,7 +1051,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9b523c57-391e-4ff7-a6b6-bb4f9b4ca83f?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/03/036a9725-4c7c-49e1-ac96-079157f9ec70?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1114,7 +1114,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a4f497fd-0e44-4658-9868-71367b1f59c9?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b6/b6a53a75-dea2-438d-9ff2-e9a8b7213d9e?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2219,39 +2219,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 39.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2282,6 +2249,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 39.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2318,39 +2318,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "2-Zi-Whg 2. Et., 65 m²,  Kurfürstenring, renovierungsbedürftig",
-      "Cena (€)": 590.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 65.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zi-whg-2-et-65-m-kurfuerstenring-renovierungsbeduerftig/3605116264-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5da17ea7-3fb1-4708-b048-bbd63c4089a0?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5da17ea7-3fb1-4708-b048-bbd63c4089a0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4db5fbdb-7ed2-4e25-8ba0-047d5be647fe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aafb59ba-f7cc-48fc-a375-4d10e54d795b?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e017b5d8-5708-4915-b94a-4e5983e6f8e9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/89/89ba3ba4-789e-45e5-87c0-13b2cb7fff81?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6bc0421d-c0af-4c37-b8d3-9a880112c051?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9a5f79f-f7b0-4a08-adef-7b50fbe87476?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f28027ba-88a9-4b8d-8c3b-e4e2557270b1?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26fe7a98-0eff-4f5f-a11d-3e9f30effe45?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b1e03c31-89a2-475e-b0be-8a798101c8d1?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/26648b29-6255-4206-82a2-6f30479969f6?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02fa5e2a-0401-4eee-ad9d-aca8e7c02eee?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 750.0,
-      "Opis": "Balkon • Badewanne • Altbau\n\nKurfürstenring 12, 46483 Wesel\nGut geschnittene 2-Zimmer-Wohnung in gepflegtem Mehrfamilienhaus in gewachsener Lage\nObjektbeschreibung\nIm Wohn- und Schlafzimmer befinden sich Kunstlaminatböden. Im Tageslicht-Bad befindet sich eine Badewanne, Dusche, WC sowie Waschtisch in gehobener Qualität. Das Bad ist mit Marmor gefliest. Der Küchenboden ist mit Vinylboden, der Dielenboden ist mit Teppichböden ausgestattet. Vorher wurde in der Wohnung stark geraucht. Insgesamt müssten die Tapeten (Raufaser) entfernt und neu tapeziert werden. Man kann die Tapeten auch mit Isolierfarbe streichen.\nZur Wohnung gehören ein Abstellabteil sowie ein Kellerraum.\nBeheizt wird die Wohnung mit einer nagelneuen Gaskombitherme, die vor einigen Monaten eingebaut wurde. Parkplätze befinden sich vor dem Haus am Ring usw. Diese helle, gepflegte Eigentumswohnung liegt in zentraler Lage von Wesel in Bahnhofsnähe.\nMiete: 590 € netto + 100 € Nebenkosten = 690 € Gesamtmiete\nEnergieausweis vom 3.6.2026, Bedarf E, 146 kwh (m²*a).\n\nDas Umfeld vermittelt einen gepflegten und soliden Eindruck.\nDirekt vom Eigentümer, ohne Provision.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-21T22:26:02.559094+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Zentrale 2 Zimmer Wohnung in Bocholt zu vermieten",
       "Cena (€)": 595.0,
       "Pokoje": 2.0,
@@ -2381,6 +2348,39 @@
       "Opis": "Keller • Garage/Stellplatz\n\nDiese gepflegte 2-Zimmer-Etagenwohnung in Bocholt bietet auf ca. 59 m² Wohnfläche ein gut nutzbares Raumangebot für Singles oder Paare. Die Wohnung überzeugt durch eine angenehme Aufteilung und eignet sich ideal für Mieter, die eine überschaubare Wohnfläche in einem gepflegten Objekt suchen.\n\nDie monatliche Kaltmiete beträgt 595,00 €. Hinzu kommen Nebenkosten in Höhe von 80,00 €. Die Kaution beläuft sich auf 1.785,00 €.\n\nEin gemeinschaftlicher Kellerraum ist vorhanden und bietet neben dem Abstellraum in der Wohnung zusätzlichen Stauraum. Die Wohnung befindet sich in einem gepflegten Zustand und stellt eine attraktive Mietoption in Bocholt dar.\n\n# Ausstattung\n- moderner Vinylboden\n- Wohn-Esszimmer\n- 1 Außenstellplatz (40,00 €/mtl.)\n- Balkon\n- gemeinschaftlicher Kellerraum\n- separater Abstellraum in der Wohnung\n\n# Weitere Angaben\n- Garagen/Stellplätze: 1\n- Verfügbar ab: 01.01.27\n- Objektzustand: gepflegt\n- Qualität der Ausstattung: Standard\n\n- Garagen/Stellplatzmiete: 40,00 €\n\n# Lagebeschreibung\nDie Wohnung befindet sich in Bocholt im beliebten Stadtgebiet und überzeugt durch eine ruhige Wohnlage mit guter Anbindung an das städtische Umfeld. Einkaufsmöglichkeiten, Einrichtungen des täglichen Bedarfs sowie weitere Versorgungsangebote sind in kurzer Distanz erreichbar. Auch das Zentrum von Bocholt ist gut angebunden und bietet eine vielseitige Infrastruktur mit Gastronomie, Einzelhandel und Dienstleistungen.\n\nDie Lage eignet sich sowohl für Berufspendler als auch für alle, die eine angenehme Kombination aus Wohnruhe und urbaner Erreichbarkeit schätzen. Durch die gute Verkehrsanbindung sind die umliegenden Stadtbereiche sowie die regionalen Ziele komfortabel erreichbar.\n\n# Sonstiges\nHaftungsausschluss für inhaltliche Richtigkeit übermittelter Daten: Der Makler weist darauf hin, dass für die inhaltliche Richtigkeit der übermittelten Daten des oben genannten Objektes nicht gehaftet werden kann, da er diese vom Eigentümer lediglich zur Verfügung gestellt bekommen hat.\n\nUnsere Angebote sind freibleibend. Zwischenverkauf oder -vermietung, Irrtum und Auslassungen bleiben vorbehalten. Mit dieser Immobilienanfrage erklärt sich der Interessent einverstanden, dass die Butzke & Schroer Real Invest GmbH ihn bzgl. dieses und weiterer Angebote telefonisch, schriftlich oder per E-Mail-Kontakt erfasst und informiert.\n\nBitte richten Sie Ihre Anfrage an:\n\ninfo@bs-realinvest.de\n\nWir bitten um Ihr Verständnis, dass wir die vollständigen Angaben zur Immobilie nur übermitteln können, wenn uns alle Kontaktdaten des Interessenten (Postanschrift, Telefon, E-Mail-Adresse) vorliegen.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Wesentliche Energieträger: GAS\n- Endenergiebedarf: 138 kWh/(m²*a)\n- Energieeffizienzklasse: E\n- Gültig bis: 2027-09-08\n- Baujahr (gemäß Energieausweis): 1980\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 2026-1257",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-12T21:47:06.744251+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Zentral gelegene Wohnung in Uedem",
+      "Cena (€)": 600.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 57.0,
+      "Lokalizacja": "47589 Uedem",
+      "Odległość (km)": 18.0,
+      "Czas dojazdu (min)": 34,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/zentral-gelegene-wohnung-in-uedem/3607980366-203-1148",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/1896b8c5-d70c-4507-83c7-ed8fd25955f9?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/1896b8c5-d70c-4507-83c7-ed8fd25955f9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85103b09-b995-4d89-8a8f-093ec77d1fea?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7410dc8e-9de8-4c42-9c96-9dfa6ffe0def?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e161e4b9-ceb8-485a-bb5a-d7dae0c71d1b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6aefefdb-d8b2-4c7c-947c-9ea1575a0038?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63e8d2d5-9d4e-4737-88fc-b27516bfe307?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/5873ab11-02dd-4ca6-a892-a768f2a0d2b8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41a4dae8-1f4e-4c9b-829d-269ea4ec87ef?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2ddb1a87-c4c7-477e-bf45-6d51f34643c7?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5b12c88-2a2a-4b39-b243-2b356a2bf84a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c288e440-b1a0-41ef-b5ca-7dbd638763ef?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8c8c19a-fe6a-4200-89fc-519d05c12ba7?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Diese Etagenwohnung im ersten Obergeschoss eines zwei Parteien Haus wurde 1999 erbaut und bietet 57 m² Wohnfläche. Sie umfasst insgesamt zwei Zimmer, darunter ein Schlafzimmer, sowie ein Badezimmer und ein großer Wohn.- Essbereich mit EBK\n\nDer Balkon mit einer Fläche von ca. 10 m² erweitert den Wohnbereich um einen Außenbereich. Als Nebenfläche steht ein Keller mit ca. 8 m² zur Verfügung, der zusätzlichen Stauraum bieten kann.\n\nDie Wohnung ist mit einer Gas-Heizung ausgestattet und der Energieeffizienzklasse C zugeordnet.\n\n# Ausstattung\nDie Einbauküche ist bereits vorhanden und ergänzt die Ausstattung um einen praktischen Bestandteil für den Alltag. Fliesen bilden den Bodenbelag; außerdem sorgen Rollläden für eine flexible Möglichkeit, Räume abzudunkeln. Ein separates Gäste-WC im Obergeschoss rundet die Ausstattung ab. Die Qualität der Ausstattung ist als normal angegeben.\n\n# Weitere Angaben\n- Separate WCs: 1\n- Garagen/Stellplätze: 1\n- Verfügbar ab: 01.02.2027\n- Objektzustand: gepflegt\n- Bodenbelag: Fliesen\n\n- Garagen/Stellplatzmiete: 40,00 €\n- Hinweis zur Kaution: 1800\n\n- Balkon-/Terrassenfläche: ca. 10 m²\n- Kellerfläche: ca. 10 m²\n\n# Lagebeschreibung\nDie Etagenwohnung befindet sich in Uedem am unteren Niederrhein. Die Gemeinde im Kreis Kleve ist von einer Landschaft geprägt, in der sich weite Felder, Wiesen und kleinere Waldgebiete abwechseln. Sie verbindet niederrheinische Tradition mit dem Charakter einer ländlich geprägten Gemeinde.\n\nZu den historischen Wahrzeichen Uedems zählt das Hohe Haus, ein mittelalterlicher Stadtturm, der an die Geschichte des Ortes erinnert. In der weiteren Region laden die Landschaften des Niederrheins zu Ausflügen mit dem Fahrrad oder zu Spaziergängen ein. Auch der nahe der niederländischen Grenze gelegene Raum um Kleve bietet Gelegenheit, die Natur und Kultur der Region kennenzulernen.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Wesentliche Energieträger: Gas\n- Endenergiebedarf: 82.5 kWh/(m²*a)\n- Energieverbrauch für Warmwasser enthalten\n- Energieeffizienzklasse: C\n- Ausstellungsdatum: 30.07.2025\n- Gültig bis: 30.07.2035\n- Baujahr: 1999\n- Letzte Modernisierung: 2023\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 75#dDxv2r",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-26T17:25:54.787948+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2655,7 +2655,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-5-zimmer-wohnung-in-ob-zu-vermieten/3598236220-203-1290",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/009e47d1-3663-4de2-ace8-6f8b2db9f8cc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/8210473a-29c8-4377-b754-e1bbf762b14c?rule=$_59.AUTO",
