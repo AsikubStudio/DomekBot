@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:39:35.864172+00:00",
+  "generated_at": "2026-12-28T10:56:24.067699+00:00",
   "count": 96,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-28T00:39:35.864172+00:00",
+      "last_updated": "2026-12-28T10:56:24.067699+00:00",
       "interval_hours": 3
     }
   },
@@ -991,7 +991,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-mit-balkon-in-duisburg-zu-vermieten/3566778305-203-21101",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/029609a2-1a3d-44dd-b6f5-f77eb4626919?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/074653ff-8bc7-4300-a716-df4f750d2737?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a266160-70e2-419f-9f88-cd76c2740cad?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/148b2504-405d-432f-be26-81cf3a4c72ab?rule=$_59.AUTO",
@@ -1024,7 +1024,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf3adbe2-acae-48aa-bf21-eaa936d06e7d?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8b7be33-24de-45a5-8f8b-59f1e5e0c849?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1087,7 +1087,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/24/24698c1b-0bf2-4318-bf72-aebc7b47b434?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/471d64f4-05b6-4237-b735-5bd90e39b8b4?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1877,6 +1877,36 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Nachmieterin gesucht",
+      "Cena (€)": 550.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 90.0,
+      "Lokalizacja": "46325 Borken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 41,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "tak",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/nachmieterin-gesucht/3609254308-203-1324",
+      "Zdjęcie": null,
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1abf13e9-9255-4b36-8a16-b2405382d28d?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc5efc64-2952-44be-a970-d86868e3e70b?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed628f33-ebea-4271-b5db-5a06c6512dbf?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a099b95a-87f5-4727-8c44-96f8c071f877?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/01f0c790-6ab4-45cb-b1db-4f0a7b718797?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5aac92c0-8caa-4d8e-8713-25045d1ee9ed?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b1/b137192f-aa21-4fb0-890c-b256b76ca9be?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9833209-59f9-4b8e-b66f-c2c982a085f8?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63f07f9b-cda8-4501-b8e0-ea157a112eee?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 550.0,
+      "Opis": "Möbliert/Teilmöbliert • Balkon • Einbauküche • Gäste WC • Garage/Stellplatz • Garten/-mitnutzung\n\nSchöne Einbauküche mit Essbereich, großer Balkon mit Blick ins Grüne, ländliche Gegend zwischen Burlo und Weseke. Auto wäre sinnvoll. Fotos gern über WhatsApp",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-28T10:56:24.065873+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Modernes Wohnen! Sanierte 2-Zimmer-Wohnung in DU-Walsum",
       "Cena (€)": 550.0,
       "Pokoje": 2.0,
@@ -2273,39 +2303,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Zentral gelegene Wohnung in Uedem",
-      "Cena (€)": 600.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 57.0,
-      "Lokalizacja": "47589 Uedem",
-      "Odległość (km)": 18.0,
-      "Czas dojazdu (min)": 34,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/zentral-gelegene-wohnung-in-uedem/3607980366-203-1148",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/1896b8c5-d70c-4507-83c7-ed8fd25955f9?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/1896b8c5-d70c-4507-83c7-ed8fd25955f9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85103b09-b995-4d89-8a8f-093ec77d1fea?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7410dc8e-9de8-4c42-9c96-9dfa6ffe0def?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e1/e161e4b9-ceb8-485a-bb5a-d7dae0c71d1b?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6a/6aefefdb-d8b2-4c7c-947c-9ea1575a0038?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/63/63e8d2d5-9d4e-4737-88fc-b27516bfe307?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/5873ab11-02dd-4ca6-a892-a768f2a0d2b8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41a4dae8-1f4e-4c9b-829d-269ea4ec87ef?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2ddb1a87-c4c7-477e-bf45-6d51f34643c7?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5b12c88-2a2a-4b39-b243-2b356a2bf84a?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c288e440-b1a0-41ef-b5ca-7dbd638763ef?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8c8c19a-fe6a-4200-89fc-519d05c12ba7?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Diese Etagenwohnung im ersten Obergeschoss eines zwei Parteien Haus wurde 1999 erbaut und bietet 57 m² Wohnfläche. Sie umfasst insgesamt zwei Zimmer, darunter ein Schlafzimmer, sowie ein Badezimmer und ein großer Wohn.- Essbereich mit EBK\n\nDer Balkon mit einer Fläche von ca. 10 m² erweitert den Wohnbereich um einen Außenbereich. Als Nebenfläche steht ein Keller mit ca. 8 m² zur Verfügung, der zusätzlichen Stauraum bieten kann.\n\nDie Wohnung ist mit einer Gas-Heizung ausgestattet und der Energieeffizienzklasse C zugeordnet.\n\n# Ausstattung\nDie Einbauküche ist bereits vorhanden und ergänzt die Ausstattung um einen praktischen Bestandteil für den Alltag. Fliesen bilden den Bodenbelag; außerdem sorgen Rollläden für eine flexible Möglichkeit, Räume abzudunkeln. Ein separates Gäste-WC im Obergeschoss rundet die Ausstattung ab. Die Qualität der Ausstattung ist als normal angegeben.\n\n# Weitere Angaben\n- Separate WCs: 1\n- Garagen/Stellplätze: 1\n- Verfügbar ab: 01.02.2027\n- Objektzustand: gepflegt\n- Bodenbelag: Fliesen\n\n- Garagen/Stellplatzmiete: 40,00 €\n- Hinweis zur Kaution: 1800\n\n- Balkon-/Terrassenfläche: ca. 10 m²\n- Kellerfläche: ca. 10 m²\n\n# Lagebeschreibung\nDie Etagenwohnung befindet sich in Uedem am unteren Niederrhein. Die Gemeinde im Kreis Kleve ist von einer Landschaft geprägt, in der sich weite Felder, Wiesen und kleinere Waldgebiete abwechseln. Sie verbindet niederrheinische Tradition mit dem Charakter einer ländlich geprägten Gemeinde.\n\nZu den historischen Wahrzeichen Uedems zählt das Hohe Haus, ein mittelalterlicher Stadtturm, der an die Geschichte des Ortes erinnert. In der weiteren Region laden die Landschaften des Niederrheins zu Ausflügen mit dem Fahrrad oder zu Spaziergängen ein. Auch der nahe der niederländischen Grenze gelegene Raum um Kleve bietet Gelegenheit, die Natur und Kultur der Region kennenzulernen.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Wesentliche Energieträger: Gas\n- Endenergiebedarf: 82.5 kWh/(m²*a)\n- Energieverbrauch für Warmwasser enthalten\n- Energieeffizienzklasse: C\n- Ausstellungsdatum: 30.07.2025\n- Gültig bis: 30.07.2035\n- Baujahr: 1999\n- Letzte Modernisierung: 2023\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 75#dDxv2r",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-26T17:25:54.787948+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Möblierte Wohnung in Bocholt – Nachmieter gesucht – 600 € warm",
       "Cena (€)": 600.0,
       "Pokoje": 2.0,
@@ -2464,39 +2461,6 @@
       "Opis": "Wohnung in Kranenburg zu vermieten.\nDie Wohnung befindet sich im OG und hat 67 m².\n2 Zimmer, 1 Küche, 1 Bad, 1 Bodenraum, 1 Hauswirtschaftsraum und 1 Pkw Stellplatz.\n\n640 € Kaltmiete\n120 € Nebenkosten\n1500 € Kaution\n\nVerfügbar ab dem 31.12.2026\n\nNichtraucher und keine Tierhaltung!\n\nKontaktaufnahme nur per Mail.\nDie Email kann dem letzten Foto entnommen werden.\n\nBei Interesse bitten wir vorab per Mail folgende Angaben zu machen.\nName, Vorname\nGeburtsdatum\nDerzeitige Anschrift\nAusgeübter Beruf\nMonatliches Netto-Einkommen\nTelefonnummer",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-16T05:38:51.013430+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "!!! Reserviert!!!! Charmante 2-Zimmer Souterrain-Wohnung in Hamminkeln-Dingden",
-      "Cena (€)": 649.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 66.13,
-      "Lokalizacja": "46499 Hamminkeln",
-      "Odległość (km)": 26.0,
-      "Czas dojazdu (min)": 22,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/-reserviert-charmante-2-zimmer-souterrain-wohnung-in-hamminkeln-dingden/3583835880-203-1386",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7408791e-2bde-4908-a7ee-5dd332b6131b?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7408791e-2bde-4908-a7ee-5dd332b6131b?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4db645d-7ee0-42cd-8fab-e325158220b8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7445d7b5-a450-49e4-8e2c-6d63df6a4899?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/36/36b454e9-ac67-4e22-a0e9-551df325f129?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e23f6e48-f155-4a89-89be-8bfafaf4a852?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c85905a0-e273-4749-89e5-fbca0dfea2a1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cfd91be-9fff-44cf-b478-ffe4a5eaf526?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2bc51c7c-73a6-4611-ac40-d464d5c92f90?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a251bac5-7b61-4e16-bb32-27a27042ed1d?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/588e7d25-fa78-4210-92d6-4e1caa623fde?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/95340376-fe51-4a65-ae48-22aa00bfeb7f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/58ac7e4f-9a9a-4459-bdff-a910e3bd9508?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Diese gepflegte Souterrainwohnung in Hamminkeln bietet auf ca. 66 m² Wohnfläche eine gut durchdachte Raumaufteilung und eignet sich ideal für Singles oder Paare, die eine solide Mietwohnung in angenehmer Wohnlage suchen.\n\nDie Wohnung befindet sich in einem im Jahr 1990 erbauten, unterkellerten Mehrfamilienhaus mit insgesamt drei Etagen. Sie verfügt über zwei Zimmer, darunter ein Schlafzimmer, ein Badezimmer sowie einen Wohnbereich mit angenehmer Größe.\n\nIm Jahr 2023 wurde die Wohnung renoviert und umgebaut. Dadurch präsentiert sie sich heute in einem zeitgemäßen, gepflegten Zustand und bietet ein ansprechendes Wohnumfeld für Mieter, die Wert auf eine praktische und zugleich wohnliche Gestaltung legen.\n\nEin Stellplatz gehört ebenfalls zur Wohnung und rundet das Angebot komfortabel ab. Die Immobilie ist ab dem 01.03.2027 verfügbar und stellt eine attraktive Mietmöglichkeit für alle dar, die eine gut aufgeteilte Wohnung in Hamminkeln-Dingden suchen.\n\n# Ausstattung\n- 2 Zimmer\n-> 1 Wohn-/Essbereich mit offener Küche\n-> 1 Schlafzimmer\n- 1 Badezimmer\n- 1 Stellplatz\n\n# Weitere Angaben\n- Garagen/Stellplätze: 1\n- Verfügbar ab: 01.03.2027\n- Objektzustand: gepflegt\n- Qualität der Ausstattung: Standard\n\n- Garagen/Stellplatzmiete: 30,00 €\n\n# Lagebeschreibung\nDie angebotene Souterrainwohnung befindet sich in einer ruhigen, gewachsenen Wohnlage von Hamminkeln-Dingden. Das Umfeld ist geprägt von gepflegter Wohnbebauung und einer angenehmen Nachbarschaft, wodurch sich ein entspanntes und zugleich alltagstaugliches Wohnumfeld ergibt.\n\nEinkaufsmöglichkeiten für den täglichen Bedarf, ärztliche Versorgung sowie weitere Dienstleister sind in der näheren Umgebung erreichbar. Darüber hinaus bietet Hamminkeln ein familienfreundliches Angebot an Kindergärten und Schulen sowie vielfältige Freizeitmöglichkeiten im Grünen, die zu Spaziergängen, Radtouren und Erholung einladen.\n\nDie Verkehrsanbindung ist als vorteilhaft zu bewerten: Über die regionalen Straßenverbindungen lassen sich umliegende Ortsteile und benachbarte Städte zügig erreichen. Auch der öffentliche Nahverkehr steht in der Umgebung zur Verfügung und ermöglicht eine flexible Mobilität im Alltag.\n\n# Sonstiges\nHaftungsausschluss für inhaltliche Richtigkeit übermittelter Daten: Der Makler weist darauf hin, dass für die inhaltliche Richtigkeit der übermittelten Daten des oben genannten Objektes nicht gehaftet werden kann, da er diese vom Eigentümer lediglich zur Verfügung gestellt bekommen hat.\n\nUnsere Angebote sind freibleibend. Zwischenverkauf oder -vermietung, Irrtum und Auslassungen bleiben vorbehalten. Mit dieser Immobilienanfrage erklärt sich der Interessent einverstanden, dass die Butzke & Schroer Real Invest GmbH Ihn bzgl. dieses und weiterer Angebote telefonisch, schriftlich oder per E-Mail-Kontakt erfasst und informiert.\n\nBitte richten Sie Ihre Anfrage an:\n\ninfo@bs-realinvest.de\n\nWir bitten um Ihr Verständnis, dass wir die vollständigen Angaben zur Immobilie nur übermitteln können, wenn uns alle Kontaktdaten des Interessenten (Postanschrift, Telefon, E-Mail-Adresse) vorliegen.\n\n# Energie\n- Energieausweis: Energieverbrauchsausweis\n- Wesentliche Energieträger: GAS\n- Energieverbrauch: 83.2 kWh/(m²*a)\n- Energieeffizienzklasse: C\n- Gültig bis: 2036-07-26\n- Baujahr (gemäß Energieausweis): 1990\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 2026-1306",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-27T12:46:03.074200+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2695,6 +2659,26 @@
       "Opis": "Schöne renovierte EG Wohnung gegenüber dem Holtener Markplatz, Siegesstrasse, Küche, Wohnzimmer, Schlafzimmer, Diele, Bad, Kellerraum, Waschraum, Hunde nicht erwünscht, elektrische Rolläden, Videosprechanlage, Bilder folgen noch",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Voll möblierte Wohnung im Herzen von Duisburg-Neumühl",
+      "Cena (€)": 650.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 35.0,
+      "Lokalizacja": "47167 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 39,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/voll-moeblierte-wohnung-im-herzen-von-duisburg-neumuehl/3565015693-203-2145",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/76c5efb7-0862-41e0-9245-61c3803f5a1b?rule=$_2.AUTO",
+      "Zdjęcia": [],
+      "Czynsz z mediami (€)": null,
+      "Opis": "",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-08T12:52:31.177799+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
