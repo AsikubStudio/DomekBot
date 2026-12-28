@@ -1168,16 +1168,15 @@
   const statusPanel = document.getElementById('statusPanel');
 
   function formatDuration(totalSeconds) {
-    const sign = totalSeconds < 0 ? -1 : 1;
     const s = Math.abs(Math.round(totalSeconds));
-    const h = Math.floor(s / 3600);
+    const d = Math.floor(s / 86400);
+    const h = Math.floor((s % 86400) / 3600);
     const m = Math.floor((s % 3600) / 60);
     const sec = s % 60;
-    let text;
-    if (h > 0) text = `${h}godz ${m}min`;
-    else if (m > 0) text = `${m}min ${sec}s`;
-    else text = `${sec}s`;
-    return sign < 0 ? `-${text}` : text;
+    if (d > 0) return `${d} dni ${h}godz`;
+    if (h > 0) return `${h}godz ${m}min`;
+    if (m > 0) return `${m}min ${sec}s`;
+    return `${sec}s`;
   }
 
   function renderStatusPanel() {
