@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:10:50.018023+00:00",
+  "generated_at": "2026-12-30T13:46:05.330098+00:00",
   "count": 99,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2026-12-30T05:10:50.018023+00:00",
+      "last_updated": "2026-12-30T13:46:05.330098+00:00",
       "interval_hours": 3
     }
   },
@@ -1042,7 +1042,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be081f37-077e-4343-acb3-31be69b6af55?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ff4020c4-a5f5-474d-953f-b0195b9ebdaa?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1138,7 +1138,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c1c2c244-5c43-46cf-b6d6-dab35c5009b9?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d78f038-bbd2-451a-b8ab-06d8c0258b07?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1223,39 +1223,6 @@
       "Opis": "Möbliert/Teilmöbliert • Einbauküche\n\nSchöne Zwei-Zimmer-Wohnung, renovierter Zustand, Einbauküche\nvorhanden. Innenstadt Rhede.\nKaltmiete: 445 Euro, Nebenkosten: 150 Euro, Warmmiete: 595 Euro.\nKaution: 900 Euro. Haustiere sind nicht erlaubt.\nBitte geben Sie an, was Sie beruflich machen und wie alt Sie sind.\nDie Wohnung kann kurzfristig bezogen werden.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Ruhiges Wohnen im Oberhausener Norden",
-      "Cena (€)": 440.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 55.0,
-      "Lokalizacja": "46147 Oberhausen",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 37,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "tak",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/ruhiges-wohnen-im-oberhausener-norden/3573605199-203-1291",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3eb3e096-4f3f-44bf-8d1c-82c02831ab81?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3eb3e096-4f3f-44bf-8d1c-82c02831ab81?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/df/dff211f2-5cda-4d06-8972-666143c06cd6?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4d6b8ef-2c25-4686-b402-aa1a1ca6fc2f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4c044be-5c62-47e2-9203-ecfe59ab6171?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f42d18a3-7cc8-405c-bf8d-0a4e7e8796ec?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0a9962f2-92b3-44cc-a642-53297f477cbe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0c030b0-1023-416d-9555-ee367d0ec0a1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41de6011-c6c1-49b9-b8f9-9d64780657e0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4b64d859-bc72-47d2-a373-22cea2aeaff9?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b7e947e9-3f49-4efd-812d-1f2345f08989?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/90c3493a-7de6-4bd3-b7cb-cae847575220?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d575841b-bc2f-4ce4-8ce4-f8568c6d0fc3?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 740.0,
-      "Opis": "Balkon\n\nDiese schöne 2,5 Raum Wohnung mit offener Küche zum Wohnraum und dem großen Balkon bieten ein gemütliches Wohnen. Details entnehmen Sie bitte den Fotos.",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-11-16T21:44:00.165503+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2515,7 +2482,7 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Helle 2-Zimmer-Wohnung mit 2 Balkonen in Emmerich, 64 m²",
+      "Tytuł": "Helle 2-ZimmerWohnung mit 2 Balkonen in Emmerich,64 m² Herr Sheik",
       "Cena (€)": 650.0,
       "Pokoje": 2.0,
       "Powierzchnia (m²)": 64.0,
@@ -2525,7 +2492,7 @@
       "Odległość od 's-Heerenberg (km)": null,
       "Łazienka": "?",
       "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-2-balkonen-in-emmerich-64-m-/3608996705-203-1396",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmerwohnung-mit-2-balkonen-in-emmerich-64-m-herr-sheik/3608996705-203-1396",
       "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7f72dcee-eb51-425c-b5b0-1e4435b57256?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7f72dcee-eb51-425c-b5b0-1e4435b57256?rule=$_59.AUTO",
@@ -2542,9 +2509,9 @@
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/52ce4dd5-76d8-4114-9128-74ab024e9517?rule=$_59.AUTO"
       ],
       "Czynsz z mediami (€)": 715.0,
-      "Opis": "Balkon • Badewanne • Garage/Stellplatz\n\nAb dem 1. Februar 2027 ist diese helle 2-Zimmer-Wohnung in der Görresstraße 10 in 46446 Emmerich am Rhein zu vermieten.\n\nVom Schlafzimmer aus gelangen Sie direkt auf den überdachten Balkon. Hier ist Platz für einen kleinen Tisch und zwei Stühle. Der zweite, offene Balkon bietet viel Platz für Pflanzen.\n\nDie 64 m² große Wohnung verfügt außerdem über ein Wohnzimmer mit Dachschräge, eine separate Küche mit Fenster, ein Tageslichtbad mit Badewanne und einen Abstellraum.\n\nMonatliche Kosten\n• Kaltmiete 650 €\n• Nebenkosten 65 €\n• Stellplatz auf Wunsch 35 € zusätzlich\n\nOb die Heizkosten in den Nebenkosten enthalten sind, wird noch geklärt.\n\nDie Fotos zeigen die Wohnung in ihrer aktuellen Einrichtung.\n\nBei Interesse schreiben Sie mir gerne über Kleinanzeigen und nennen Sie Ihren gewünschten Einzugstermin. Besichtigungen sind nach Vereinbarung möglich.",
+      "Opis": "Balkon • Badewanne • Garage/Stellplatz\n\nVermieter: Sheik\n\nAb dem 1. Februar 2027 ist diese helle 2-Zimmer-Wohnung in der Görresstraße 10 in 46446 Emmerich am Rhein zu vermieten.\n\nVom Schlafzimmer aus gelangen Sie direkt auf den überdachten Balkon. Hier ist Platz für einen kleinen Tisch und zwei Stühle. Der zweite, offene Balkon bietet viel Platz für Pflanzen.\n\nDie 64 m² große Wohnung verfügt außerdem über ein Wohnzimmer mit Dachschräge, eine separate Küche mit Fenster, ein Tageslichtbad mit Badewanne und einen Abstellraum.\n\nMonatliche Kosten\n• Kaltmiete 650 €\n• Nebenkosten 65 €\n• Stellplatz auf Wunsch 35 € zusätzlich\n\nDie Fotos zeigen die Wohnung in ihrer aktuellen Einrichtung.\n\nBei Interesse schreiben Sie mir gerne über Kleinanzeigen und nennen Sie Ihren gewünschten Einzugstermin. Besichtigungen sind nach Vereinbarung möglich.",
       "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-27T19:29:25.269678+00:00"
+      "PierwszyRaz": "2026-12-30T13:46:05.327831+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2644,6 +2611,39 @@
       "Opis": "Einbauküche • Altbau\n\nDachgeschosswohnung – 2 Zimmer, 48 m²\n\nAb dem 01.10.2026 ist eine gemütliche Dachgeschosswohnung im 2. Obergeschoss zu vermieten.\n\n* 2 Zimmer\n* ca. 48 m² Wohnfläche\n* Dusche\n* Single-Küche\n* frei ab 01.10.2026\n\nBei Interesse oder für weitere Informationen gerne melden.\n\nWeitere Angaben:\nKaltmiete: 650€\nNebenkosten: 75€\nWarmmiete: 75€\nKaution: 1000€\nAdresse/Ort: Emmerich am Rhein",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-11-01T19:25:38.453519+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Singelwohnung an Haustierhalter zu vermieten",
+      "Cena (€)": 650.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 54.0,
+      "Lokalizacja": "46535 Dinslaken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 41,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/singelwohnung-an-haustierhalter-zu-vermieten/3611332751-203-1853",
+      "Zdjęcie": null,
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d815dd8a-d3dc-4dc6-afae-ff6359b8c96a?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5258d83-0f95-411f-810c-be36b072862c?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b568de58-80bd-4703-9f31-e7ff2cf74099?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e83b430-46f6-49e1-86e9-9ad55da246da?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5aba2f23-5446-46f8-87f6-105014c99004?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6dfcb0f5-1706-4342-acd7-e48a1e97fb16?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a03db39e-b8b0-45bb-a3a2-9d2636acf289?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/925faea9-7618-4fce-88c7-75e9ed381b1c?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/32/32c4734b-a997-4c66-bd15-5a20ef5f07d9?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/06/06e2cbbd-f60f-4188-b14a-822773bf845e?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23f50c46-da3d-4d43-88f9-9b9ac7869ade?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92ef3754-ade5-4e10-864d-9e58d7cee90c?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 650.0,
+      "Opis": "Weitere Informationen bei Kontakt. Mehrhundehaltung oder Katzen erlaubt.\nBei verträglichen Hunden Hundesitting möglich.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-30T13:46:05.327831+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
