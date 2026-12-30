@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T17:13:31.979227+00:00",
+  "generated_at": "2026-12-30T20:13:38.686401+00:00",
   "count": 99,
   "sources": {
     "ImmoScout24": {
-      "last_updated": "2026-12-30T17:13:31.979227+00:00",
+      "last_updated": "2026-12-30T20:13:38.686401+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
