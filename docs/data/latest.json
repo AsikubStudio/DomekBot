@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T14:36:46.589386+00:00",
-  "count": 101,
+  "generated_at": "2027-01-01T21:37:50.157969+00:00",
+  "count": 102,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-12-31T23:13:11.347072+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2027-01-01T14:36:46.589386+00:00",
+      "last_updated": "2027-01-01T21:37:50.157969+00:00",
       "interval_hours": 3
     }
   },
@@ -871,7 +871,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-im-3-obergeschoss-zu-vermieten-500-wunschgutschein-inklusive-/3471855237-203-23949",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7dc3145e-cfe6-4fc1-8c24-dcffa683c281?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9f/9fd5bc64-fb88-4c8c-8d47-9e451e0c5818?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e4ae046-59c7-40b9-871a-4b6b6cadd36f?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/88/882127f3-7f8f-40b8-9aad-49bea75577ee?rule=$_59.AUTO",
@@ -983,6 +983,39 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Nicht lange zögern – anfragen!  / Don't hesitate – get in touch!",
+      "Cena (€)": 395.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 60.3,
+      "Lokalizacja": "47166 Hamborn",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 40,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/nicht-lange-zoegern-anfragen-don-t-hesitate-get-in-touch-/3559429325-203-2144",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43cba472-f8dc-474c-904f-cef451e21b15?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43cba472-f8dc-474c-904f-cef451e21b15?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29ef6b17-fbee-4807-8297-44699f3968b8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b30099e7-b168-4bab-946a-989fc94fc03f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5ee0a5b-f611-4ea9-96da-cf019fc18d55?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/eaebad43-61c9-4ba2-bbe9-3de2a43b1894?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f0d6658d-eed8-4486-82f4-a71600e3fc8d?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3c1f0f04-979d-4e60-87c5-feb9966a4aad?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a4/a4d42c88-2d14-4566-9b3c-7987d1f73124?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf7826a3-fa32-440d-b43c-c1752a4d0f76?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/05/05773abe-d2a0-4d7a-925e-eb1d945da7b7?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/385a1a23-c43a-4793-9e84-3dddf00ba954?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07db7b86-1f33-4b3c-a001-c7bdbe3e2759?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": 575.0,
+      "Opis": "Badewanne\n\nDas weitläufige Ensemble aus An der Abtei 46–58, Bremenstraße 10–18, Glücksaufstraße 5 und 11 sowie Steigerstraße 1, 7a und 11a in Duisburg bildet ein vielseitiges Wohnquartier, das durch seine Größe und Vielfalt verschiedenste Wohnbedürfnisse abdeckt. Die Häuser fügen sich in ein gewachsenes, lebendiges Wohnumfeld ein und bieten solide, alltagstaugliche Wohnqualität für unterschiedliche Lebenslagen. Das Ensemble steht für Wohnen mit Substanz – verlässlich, übersichtlich trotz seiner Breite, und mit dem Charakter eines Quartiers, das weiß, was es seinen Bewohnern schuldet.\n\nKaltmiete: 440,00 EUR\nBetriebskosten: 180,00 EUR\nHeizkosten: 110 EUR\nWarmmiete: 730,00 EUR\n\nWICHTIG!\nDie Bruttokaltmiete in Höhe von 620 Euro übersteigt die vom Amt festgesetzte Bemessungsgrenze für einen Ein- und Zwei-Personenhaushalt. Anmietung in dem Fall nicht möglich.\n__________________________________________________\n\nThe extensive ensemble comprising An der Abtei 46–58, Bremenstraße 10–18, Glücksaufstraße 5 and 11, and Steigerstraße 1, 7a, and 11a in Duisburg forms a versatile residential quarter that, through its scale and variety, caters to a wide range of living needs. The buildings are embedded in an established, lively neighbourhood and offer solid, practical residential quality for different stages of life. The ensemble stands for housing with substance – dependable, manageable despite its breadth, and with the character of a neighbourhood that knows what it owes its residents.\n\nBase rent: EUR440.00 Service charges (Betriebskosten): EUR180.00 Heating costs: EUR110.00 Total rent including heating (Warmmiete): EUR730.00\n\nIMPORTANT! The gross base rent (Bruttokaltmiete) of EUR620 exceeds the maximum rent limit (Bemessungsgrenze) set by the authority for a one- or two-person household. Renting is not possible in this case.\n\nThe figures add up: EUR440 + EUR180 = EUR620 gross base rent, and EUR620 + EUR110 = EUR730 total.\n\n# Ausstattung\n- vollständig renoviert\n- zwei Zimmer, Küche, Diele, Bad\n- Zugang zum Schlafzimmer über das Wohnzimmer\n- Laminatboden im Wohn- und Schlafzimmer und Diele\n- geweißte Wände mit Raufasertapete\n- große Küche mit weißem Fliesenspiegel und Vinylboden in Holzoptik\n- großes Wannenbad mit Fenster, weißgefliest, Vinylboden\n- Waschmaschinenanschluss im Badezimmer\n- Außenrollos an den Fenstern\n- Gegensprechanlage\n- Treppenhausreinigung\n- Hausmeisterservice\n\n_________________________________________________\n\nFully renovated\nTwo rooms, kitchen, hallway, bathroom\nAccess to the bedroom through the living room\nLaminate flooring in the living room, bedroom, and hallway\nWhitewashed walls with woodchip wallpaper\nLarge kitchen with white tile splashback and wood-look vinyl flooring\nLarge bathroom with bathtub and window, white tiles, vinyl flooring\nWashing machine connection in the bathroom\nExternal roller shutters on the windows\nIntercom system\nStaircase cleaning\nCaretaker service\n\n# Weitere Angaben\n- Verfügbar ab: sofort\n- Objektzustand: vollständig renoviert\n- Qualität der Ausstattung: Standard\n\n# Lagebeschreibung\nDie Objekte liegen im Stadtteil Alt-Hamborn im Duisburger Norden – dem historischen Kern des Stadtbezirks Hamborn. Alt-Hamborn ist ein gewachsenes Wohnviertel mit einer Mischung aus historischer und neuerer Bebauung sowie einer internationalem Gemeinschaft. Das Viertel verfügt über eine etablierte Infrastruktur: Die Jägerstraße als Hauptgeschäftsstraße, der Hamborner Altmarkt mit dreimal wöchentlichem Markt sowie das St. Johannes-Hospital prägen das Alltagsleben. Kulturell ist das Quartier durch die Prämonstratenser-Abtei Hamborn – gegründet 1136, geweiht 1170 – und das Abteizentrum mit regelmäßigem Kulturprogramm bereichert. Der Botanische Garten Hamborn und der Stadtpark bieten grüne Erholungsflächen im direkten Umfeld. Der Landschaftspark Duisburg-Nord ist als überregionales Freizeitziel gut erreichbar.\n\n__________________________________________________\n\nThe properties are situated in the Alt-Hamborn district in northern Duisburg – the historic core of the Hamborn borough. Alt-Hamborn is an established residential neighbourhood with a mix of historic and more recent architecture and an international community. The district has a well-developed infrastructure: Jägerstraße as the main shopping street, the Hamborner Altmarkt with its market three times a week, and St. Johannes Hospital all shape everyday life. Culturally, the neighbourhood is enriched by the Premonstratensian Hamborn Abbey – founded in 1136 and consecrated in 1170 – and the Abteizentrum, which hosts a regular programme of classical music, cabaret, and the arts. The Hamborn Botanical Garden and city park offer green recreational spaces in the immediate vicinity. The Landschaftspark Duisburg-Nord is easily accessible as a major regional leisure destination.\n\n# Sonstiges\nSie haben Interesse an dieser Wohnung und möchten diese besichtigen?\nDann sollten Sie keine Zeit verlieren und mit uns Kontakt aufnehmen!\n\nSie erreichen uns telefonisch unter 0172-7179864. Oder senden Sie uns einfach eine Anfrage mit Ihren vollständigen Kontaktdaten, wir setzen uns dann mit Ihnen in Verbindung.\n\nDieses Angebot ist unverbindlich- Irrtum vorbehalten.\n\nwww.velero.com\n_______________________________\n\nInterested in this apartment and would like to arrange a viewing?\nThen don't waste any time – get in touch with us!\n\nYou can reach us by phone at 0172-7179864. Or simply send us a request with your full contact details and we will get in touch with you.\n\nThis offer is non-binding – errors and omissions excepted.\n\nwww.velero.com\n\nHaben Sie Interesse? Sie erreichen uns jederzeit via Messenger! Senden Sie die Objekt-Id 440-2600117-M per WhatsApp, Telegram oder Signal an 0151-424 843 28. Oder per Threema an *VELERO8.\n\n# Energie\n- Energieausweis: Energieverbrauchsausweis\n- Energieverbrauch: 251.7 kWh/(m²*a)\n- Energieeffizienzklasse: H\n- Ausstellungsdatum: 14.08.2025\n- Baujahr (gemäß Energieausweis): 1900\n- Wesentliche Energieträger: Fernwärme, Gas\n\nAnbieter-Objekt-ID: 440-2600117-M",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-11-02T10:39:47.208262+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Modern. Hell. Sofort verfügbar./Modern. Bright. Available immediately.",
       "Cena (€)": 395.0,
       "Pokoje": 2.0,
@@ -994,7 +1027,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cb6a2ad5-806a-42a4-b8ab-252797c16672?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f2/f2ba6317-8adc-4f6c-811d-b3c5107826f3?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1090,7 +1123,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/405336ff-5deb-4686-8165-6a95794d39fa?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1eafde04-ed2e-4a4c-909b-64723da3158e?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1381,7 +1414,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/renovierte-2-zimmer-wohnung-im-1-obergeschoss-zu-vermieten-500-wunschgutschein-inklusive-/3506453791-203-23949",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3eaa4f93-9e0e-4eb8-b073-844951c52775?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffe92754-4362-4039-8a07-c50e46280a24?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/02/02a2616b-f84a-4998-ad38-d198c599a820?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30504c76-6f31-48c2-b88f-76c2a7a2cabc?rule=$_59.AUTO",
@@ -2157,39 +2190,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 43.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-wesel-stadtnah/3587135484-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5df6252-9373-49ef-bebe-aee374a10cdd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee2fec30-1b63-4bee-b57b-10da5c79a830?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9c/9ce47e93-3006-41c2-a5c8-19a88651f3e2?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29607749-76ae-4142-acb4-e673872a2e34?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c470773-2223-46e6-9f31-de5b8ca2e78c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6b405b6-8319-42b2-8101-c04ada6330d1?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7859f3f3-c609-44ed-8461-5a5d6a970e49?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7def7e5-6899-41cd-8478-9949a368aafd?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/0820ac53-a795-49f7-a467-3a21f949136c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2083e25-999e-4e57-b7d9-754b42b43a82?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/4884bdbc-bdfb-49f4-87fd-cb62f7b03478?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2220,6 +2220,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 43.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-wesel-stadtnah/3587135484-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f309097b-2c31-4b22-800b-5c06cbb1d187?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5df6252-9373-49ef-bebe-aee374a10cdd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ee/ee2fec30-1b63-4bee-b57b-10da5c79a830?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9c/9ce47e93-3006-41c2-a5c8-19a88651f3e2?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29607749-76ae-4142-acb4-e673872a2e34?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c470773-2223-46e6-9f31-de5b8ca2e78c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d6b405b6-8319-42b2-8101-c04ada6330d1?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/7859f3f3-c609-44ed-8461-5a5d6a970e49?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c7def7e5-6899-41cd-8478-9949a368aafd?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/0820ac53-a795-49f7-a467-3a21f949136c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2083e25-999e-4e57-b7d9-754b42b43a82?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/4884bdbc-bdfb-49f4-87fd-cb62f7b03478?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
