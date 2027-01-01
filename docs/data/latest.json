@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T05:38:40.270745+00:00",
-  "count": 100,
+  "generated_at": "2027-01-01T14:36:46.589386+00:00",
+  "count": 101,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2026-12-31T23:13:11.347072+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2027-01-01T05:38:40.270745+00:00",
+      "last_updated": "2027-01-01T14:36:46.589386+00:00",
       "interval_hours": 3
     }
   },
@@ -994,7 +994,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/912f0e4f-07a6-444d-85b9-474f6213112a?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cb6a2ad5-806a-42a4-b8ab-252797c16672?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1090,7 +1090,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/55240ca2-d88a-418d-b5ca-4cdff6496041?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/40/405336ff-5deb-4686-8165-6a95794d39fa?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2157,39 +2157,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 39.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2220,6 +2187,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 39.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2314,6 +2314,39 @@
       "Opis": "Balkon • Einbauküche • Gäste WC • Stufenloser Zugang • Aufzug • Keller • Garage/Stellplatz\n\nDiese moderne und barrierefreie 2-Zimmer-Wohnung befindet sich in Borken-Burlo im 1. Obergeschoss eines 2012 erbauten Mehrfamilienhauses und bietet ca. 55,5 m² Wohnfläche. Durch den vorhandenen Aufzug ist sie bequem und stufenlos erreichbar.\n\n​Die Wohnung verfügt über eine gut geschnittene Wohnfläche von ca. 55,5 m² auf zwei Zimmern und bietet einen Balkon, eine vorhandene Einbauküche sowie einen großzügigen Abstellraum. Ein eigener Kellerraum gehört ebenfalls dazu und ein Stellplatz wird für zusätzlich 30 € im Monat (nicht in Warmmiete enthalten) mitvermietet. Bitte beachten Sie, dass Haustiere in der Wohnung nicht gestattet sind.\n\n​Bezug:\nNach Vereinbarung voraussichtlich ab dem 01.03. (spätestens zum 01.04.).\n\n​Lage:\nZentral in Borken-Burlo gelegen – mit einem angenehm ruhigen, naturnahen Umfeld sowie guter Erreichbarkeit von Einkaufsmöglichkeiten und Angeboten des täglichen Bedarfs. Zudem überzeugt die Nähe zur Kreisstadt Borken, die durch gute Busverbindungen schnell und bequem erreichbar ist.\n\n​Kontakt & Unterlagen:\nBei Interesse freuen wir uns über eine kurze Nachricht mit ein paar Angaben zu Ihrer Person und Ihrem gewünschten Einzugstermin. Bitte bringen Sie zum Besichtigungstermin eine aktuelle SCHUFA-Auskunft sowie die letzten drei Verdienstnachweise mit.",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-11T05:25:10.228084+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "2-Zimmer-Wohnung Dinslaken-Averbruch mit Balkon und Stellplatz",
+      "Cena (€)": 580.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 55.0,
+      "Lokalizacja": "46535 Dinslaken",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 41,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-dinslaken-averbruch-mit-balkon-und-stellplatz/3612572004-203-1853",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c25c82c5-e00f-4391-9fec-0d9c55f1ea1f?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c25c82c5-e00f-4391-9fec-0d9c55f1ea1f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/53/53735b7b-9977-4fd9-a067-8757fc032f8b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/15900849-d2e6-4860-8361-7e5b2cde615e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e565c16-1d9b-47e7-baa8-14d48b8c799d?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/87a25d40-5435-4d62-ab78-38f22f605c33?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1c/1c6c69a6-228d-46ae-a8fc-5605ce906cf6?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0e/0e5b75c5-3025-4fd1-ae18-a10eeeb0f7de?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6d999525-c370-4db7-a7fc-b6e61c5822a0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d6/d62a6bfd-402f-4bfc-bf8a-7d712dd2699e?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a5/a596a5e6-ebfe-4f7f-b7a8-0ef8bc7a56a0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e433f5c-ec19-45fa-9c2b-f1b3a0b09f6c?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2a/2a992476-fb6a-4511-8ee9-3cd2f97ad680?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 760.0,
+      "Opis": "Balkon • Einbauküche • Badewanne • Keller • Garage/Stellplatz\n\nZum 1. März 2027 suche ich in Absprache mit meinem Vermieter einen Nachmieter für meine schöne Wohnung in Dinslaken-Averbruch.\n\nDie ca. 55 m² große Wohnung liegt im 1. Obergeschoss eines Mehrfamilienhauses mit sechs Wohneinheiten. Sie verfügt über ein Wohnzimmer mit Zugang zum schönen, überdachten Balkon, ein separates Schlafzimmer, eine Küche und ein Tageslichtbad mit Badewanne. Ein Pkw-Stellplatz ist in der Miete enthalten. Zur Wohnung gehört außerdem ein eigener Kellerraum. Ein gemeinschaftlicher Waschkeller mit Waschmaschinenanschluss und ein Trockenraum stehen ebenfalls zur Verfügung.\n\nMietkonditionen (vorbehaltlich Bestätigung des Vermieters):\n• Kaltmiete: 580 €\n• Nebenkosten inkl. Heizung: 180 €\n• Warmmiete: 760 €\n\nDer Vermieter wünscht keine Haustiere.\n\nIch suche einen Nachmieter, der auch die gepflegte Einbauküche mit Backofen, Kochfeld, Dunstabzugshaube und Geschirrspüler für 1.000 € VB übernimmt. Der Küchenkauf wird separat vereinbart und ist an das Zustandekommen des Mietvertrags geknüpft. Alle Geräte funktionieren einwandfrei. Die Küche ist bereits eingebaut und sofort nutzbar. Kühlschrank, Waschmaschine und andere Möbel sind nicht im Küchenpreis enthalten und können ggf. separat übernommen werden.\n\nBei Interesse freue ich mich über eine kurze Vorstellung. Besichtigungen erfolgen nach Absprache. Die endgültige Entscheidung und der Mietvertrag liegen beim Vermieter. Informationen zum Energieausweis bitte beim Vermieter erfragen.\n\nDie Fotos wurden teilweise KI-gestützt von persönlichen Gegenständen bereinigt; Ausblicke wurden aus Datenschutzgründen unscharf gemacht. Ältere möblierte Fotos zeigen Einrichtungsbeispiele.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2027-01-01T14:36:46.588282+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
