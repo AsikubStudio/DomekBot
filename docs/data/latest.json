@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:08:31.829310+00:00",
+  "generated_at": "2027-01-02T19:55:17.139773+00:00",
   "count": 100,
   "sources": {
     "ImmoScout24": {
@@ -7,7 +7,7 @@
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2027-01-02T13:08:31.829310+00:00",
+      "last_updated": "2027-01-02T19:55:17.139773+00:00",
       "interval_hours": 3
     }
   },
@@ -934,7 +934,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nicht-lange-zoegern-anfragen-don-t-hesitate-get-in-touch-/3559429325-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c56314c-f681-4c2c-af64-7b4ceaf76d02?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/95d8ef2f-78a9-42ae-8a9a-19a4592c15ac?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43cba472-f8dc-474c-904f-cef451e21b15?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29ef6b17-fbee-4807-8297-44699f3968b8?rule=$_59.AUTO",
@@ -967,7 +967,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f516796-8212-44ac-9e12-01eca11ab0e1?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/66f43dbd-1192-4eaa-b7f3-5473c61c4a85?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1096,7 +1096,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08f7e416-ca5c-4e93-99f7-715e6bf8ee20?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/733073ab-dbff-4b20-9db1-f54fbdfb9dd5?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -2163,39 +2163,6 @@
     },
     {
       "Portal": "Kleinanzeigen",
-      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
-      "Cena (€)": 570.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 39.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
-      ],
-      "Czynsz z mediami (€)": null,
-      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
       "Tytuł": "Schöne 2-Zimmer Wohnung Wesel Stadtnah",
       "Cena (€)": 570.0,
       "Pokoje": 2.0,
@@ -2226,6 +2193,39 @@
       "Opis": "Die Zwei-Zimmer Wohnung befindet sich im 2.OG vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-15T09:36:02.013443+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
+      "Tytuł": "Schöne Zwei-Zimmer Wohnung Erdgeschoss Wesel Stadtnah",
+      "Cena (€)": 570.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 39.0,
+      "Lokalizacja": "46483 Wesel",
+      "Odległość (km)": 30.0,
+      "Czas dojazdu (min)": 32,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/schoene-zwei-zimmer-wohnung-erdgeschoss-wesel-stadtnah/3592933970-203-1867",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81c1801e-7b13-41c6-a34c-e79406d50795?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/13/131cd0f0-7972-4af3-b5cd-33da3610db56?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b82065a-bb18-4e7d-aa15-6f8e5e51b6e0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/67f5acb8-f469-4891-b28d-4e7c9b4475c9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/70/707701d4-2785-464c-9b85-80aae3c4ed5c?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17320e6a-6f3d-4cae-9142-2fdf0267111f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/547d2ca5-1017-4898-b63c-28006e34f780?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f6/f6636cca-e087-4986-b118-c1bf2c9bb776?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7f/7fe6244a-4b13-4cda-95e7-84af2dcaaeb8?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fc/fc12ebd5-cec9-4015-86ad-2b56a1fa2fbb?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b7/b784ef65-28d6-4098-9606-ba12a1c730fe?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00da8cc3-d0f8-4918-b614-c4b846ef73b9?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Die Zwei-Zimmer Wohnung befindet sich im Erdgeschoss vorne (ohne Balkon) Sie liegt zentral in Wesel, fußläufig ist der Bahnhof und die Innenstadt erreichbar. Ein Kellerraum steht zur Verfügung, Haustiere sind nicht erlaubt.\nSchufa Auskunft und Gehaltsnachweise sind vor dem Besichtigungstermin vorzuzeigen!\nOhne Möbel, ohne Küche.\n\nNetto Kaltmiete 570€\nNeben u. Betriebskosten 100€\nHeizkosten 125€\nStromkosten 50€\nGesamt im Monat 845€",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2026-12-07T12:46:58.531035+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
