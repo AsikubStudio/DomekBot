@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-02T05:02:16.239964+00:00",
-  "count": 99,
+  "generated_at": "2027-01-02T13:08:31.829310+00:00",
+  "count": 100,
   "sources": {
     "ImmoScout24": {
       "last_updated": "2027-01-01T23:13:15.886053+00:00",
       "interval_hours": 1
     },
     "Kleinanzeigen": {
-      "last_updated": "2027-01-02T05:02:16.239964+00:00",
+      "last_updated": "2027-01-02T13:08:31.829310+00:00",
       "interval_hours": 3
     }
   },
@@ -934,7 +934,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nicht-lange-zoegern-anfragen-don-t-hesitate-get-in-touch-/3559429325-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/676f76b2-7de0-4e4e-bc97-4dc15a54eae9?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2c56314c-f681-4c2c-af64-7b4ceaf76d02?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/43/43cba472-f8dc-474c-904f-cef451e21b15?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/29ef6b17-fbee-4807-8297-44699f3968b8?rule=$_59.AUTO",
@@ -967,7 +967,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/modern-hell-sofort-verfuegbar-modern-bright-available-immediately-/3495516115-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/caa48034-fbcc-4b5a-8956-fe96345b1947?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f516796-8212-44ac-9e12-01eca11ab0e1?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526d93be-ec7b-4c56-92c4-00e0826c1eeb?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0b/0b35480e-45a1-4727-8966-e94705fc57db?rule=$_59.AUTO",
@@ -1019,6 +1019,39 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "Helle 2 Zimmer Dachgeschosswohnung",
+      "Cena (€)": 414.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 59.0,
+      "Lokalizacja": "46395 Bocholt",
+      "Odległość (km)": 26.0,
+      "Czas dojazdu (min)": 24,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "?",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-dachgeschosswohnung/3613481996-203-1849",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9b864ee-6058-40e6-94c9-ef16344d372a?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f9b864ee-6058-40e6-94c9-ef16344d372a?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/04591dee-e1dd-4e16-823e-a4c8c4185eb0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc2d2bbb-ca00-4efd-b68a-4ca56eb0034f?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d7964d4-ac03-4d19-bd59-5833215bd241?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/116dbedf-6ff0-4c4b-9a78-7bac78084f87?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/0413d714-8c12-4f6b-9d98-eea763c172be?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8a/8a95cfa4-e7d2-4de2-97dc-7952760ad6f9?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/12/12283944-1149-4a88-8062-068261a12ead?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b07dfcbd-4e20-4358-ba44-125f13713111?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cb/cb476658-bb7e-4f24-b9ba-dce225beb3e4?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e6/e6bcc0ba-766d-4ee2-b8f0-d951a6d54149?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fa/fae84b60-9d35-4db7-9560-03d984ed8053?rule=$_59.AUTO"
+      ],
+      "Czynsz z mediami (€)": null,
+      "Opis": "Diese Wohnung ist für maximal 2 Personen geeignet\nKeine Haustiere\nNichtraucher Wohnung\nAnfragen die diese Anforderungen nicht erfüllen, werden nicht berücksichtigt. Ich bitte um eine kurze persönliche Bewerbung für die Wohnung.\n\nObjektbeschreibung:\nBaujahr: 1974 / Dachgeschoss Wohnung wurde erst 2008 ausgebaut\nStadtnahe helle Wohnung im Dachgeschoss in einem 6 Parteienhaus.\n\nAusstattung:\nHelles großzügiges Treppenhaus(Marmor), Heizung durch Wärmepumpe (Kann auch als Klimaanlage genutzt werden) (Die alten Nachtspeicheröfen die auf den Fotos zu sehen sind werden noch entfernt)\nEinbauküche kann kostenlos übernommen werden.\n\nLage:\nNähe Innenstadt (5-8 Minuten mit dem Fahrrad)\nGute Verkehrsanbindung zur B67n\n\n1 Auto Stellplatz: mtl. 20€\nÜberdachter Fahrradeinstellplatz vorhanden\n\nHaushaltsstrom ist nicht in den Nebenkosten enthalten.\n\nEnergiebedarf des Gebäudes: 55,1 kW/h(m³ a)\nPrimärenergiebedarf: 143,4 kW/h(m³ a)",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2027-01-02T13:08:31.827827+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "Kleine Wohnung in 47179 Duisburg Walsum",
       "Cena (€)": 425.0,
       "Pokoje": 2.0,
@@ -1063,7 +1096,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/nette-nachbarn-gesucht-looking-for-friendly-neighbors/3570370817-203-2144",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d7464c8-1f90-49b6-b825-11201c79dcd8?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/08/08f7e416-ca5c-4e93-99f7-715e6bf8ee20?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3ab8c6b4-35ce-4379-a52c-fe30adb536fc?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/49b6eda7-1934-4f00-81f8-5274c0b1ce27?rule=$_59.AUTO",
@@ -1474,6 +1507,39 @@
     },
     {
       "Portal": "Kleinanzeigen",
+      "Tytuł": "TOP: 2 Zimmer Wohnung mit Einbauküche und Balkon in Rees Haldern",
+      "Cena (€)": 500.0,
+      "Pokoje": 2.0,
+      "Powierzchnia (m²)": 54.0,
+      "Lokalizacja": "46459 Rees",
+      "Odległość (km)": 15.0,
+      "Czas dojazdu (min)": 19,
+      "Odległość od 's-Heerenberg (km)": null,
+      "Łazienka": "?",
+      "Kuchnia": "tak",
+      "Link": "https://www.kleinanzeigen.de/s-anzeige/top-2-zimmer-wohnung-mit-einbaukueche-und-balkon-in-rees-haldern/3613312577-203-1389",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/9892d41b-289c-4689-8834-3a36d1b60268?rule=$_2.AUTO",
+      "Zdjęcia": [
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/9892d41b-289c-4689-8834-3a36d1b60268?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f0/f07fab99-c5cb-4533-bc31-5bae89161a51?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b38aebbe-46be-4226-8cc2-3419472d2dbc?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a8/a8e63826-0403-4459-924a-24f0b998adf6?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db14fc8a-4bdc-4f40-94d8-946c8c20656b?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/56/56ea57c4-8805-4844-b237-384a50c84bcc?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/39/39460bdc-86a3-4cb6-95a4-d8d2642da3b0?rule=$_59.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cb47a9a-3aea-4e54-8e63-8443c4132c9c?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/794acd0a-0f4d-4e9e-8ab4-7d506689cee1?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ab/abaf4347-0764-4463-b1bd-ad68fef8f411?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/ba95dc87-5ff4-489f-a498-aaae4ceb90d1?rule=$_0.AUTO",
+        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/17/17deeb52-f9b9-454a-9082-f1c7dfff2af5?rule=$_0.AUTO"
+      ],
+      "Czynsz z mediami (€)": 620.0,
+      "Opis": "Balkon • Einbauküche\n\nFrisch renovierte 2-Zimmer-Wohnung mit Einbauküche und Balkon in Rees-Haldern\n\nAb dem 01.03.2027 steht diese frisch renovierte 2-Zimmer-Wohnung mit ca. 54 m² Wohnfläche im Herzen von Haldern zur Vermietung.\n\nDie Wohnung befindet sich im 1. Obergeschoss eines gepflegten Dreifamilienhauses und eignet sich ideal für Singles oder Paare. Ein Treppenlift ist vorhanden.\n\nAusstattung:\n\n* 54 m² Wohnfläche\n* 2 Zimmer\n* Frisch renoviert\n* Einbauküche inklusive\n* Eigener Balkon\n* Waschmaschinenanschluss im Badezimmer\n* Separater, eigener Kellerraum\n* Treppenlift vorhanden\n* Zentrale Lage im Herzen von Haldern\n\nMietkonditionen:\n\n* Kaltmiete: 500 € monatlich\n* Nebenkosten: 120 € monatlich\n* Gesamtmiete: 620 € monatlich\n* Bezugsfrei ab: 01.03.2027\n* Kaution 2 KM\n\nBei Interesse freuen wir uns über eine kurze persönliche Vorstellung mit Angaben zur beruflichen Situation und zur Anzahl der einziehenden Personen.\n\nEine aktuelle SCHUFA-Auskunft sowie Gehaltsnachweise werden bei konkretem Mietinteresse gewünscht.\n\nBesichtigungen sind nach Vereinbarung möglich.",
+      "OfertyPracy": [],
+      "PierwszyRaz": "2027-01-02T13:08:31.827827+00:00"
+    },
+    {
+      "Portal": "Kleinanzeigen",
       "Tytuł": "2-Zimmer-Wohnung mit Balkon in Goch – 54 m² – 500 € Kaltmiete",
       "Cena (€)": 500.0,
       "Pokoje": 2.0,
@@ -1669,39 +1735,6 @@
       "Opis": "Keller • Garage/Stellplatz\n\nBei dem Objekt handelt sich um eine 2-Zimmer-Wohnung im Erdgeschoss eines gepflegten Mehrfamilienwohnhauses. Sie verfügt über Holzdielenboden und tapezierte und frisch gestrichene Wände. Das Haus ist von großen Grünflächen umgeben und befindet sich in einer ruhigen Wohngegend.\n\nIn dem Haus gibt es sowohl einen Fahrradkeller als auch einen Waschraum. Außerdem sind für jede Wohnung (außer Dachgeschosswohnungen) ein Mieterkeller vorhanden.\n\nVor dem Haus gibt es außerdem öffentliche Parkplätze.\n\nHaben Sie Interesse? Dann senden Sie die Objekt-Id 2289-595-M per WhatsApp an 0211 740 70 99 90, per Signal an 0172 8877030 oder per Threema an *LEGCHAT.\n\nWichtiger Hinweis: Nachdem Sie das Kontaktformular im Portal ausgefüllt und verschickt haben, erhalten Sie von uns innerhalb von 15 Minuten eine E-Mail.\n\nBitte folgen Sie dem dort angegebenen Link, um Ihre E-Mail-Adresse und Ihre Angaben zu bestätigen.\n\n# Ausstattung\n• Tageslichtbad mit Dusche\n• Waschküche\n• Mieterkeller\n• Holzdielenboden\n• Wände und Decken tapeziert und weiß gestrichen\n\n# Weitere Angaben\n- Verfügbar ab: 01.02.2027\n- Objektzustand: gepflegt\n- Qualität der Ausstattung: Standard\n\n# Lagebeschreibung\nBocholt hat viel zu bieten. Seien es die Shopping Arkaden und die historische Innenstadt mit zahlreichen Geschäften und Läden, das Freizeitbad Bahia mit Sprungturm, Rutschen und einer großen Saunalandschaft oder der Aa-See, der zum Verweilen, Entspannen oder Sport treiben einlädt. Innerhalb von Bocholt sind die Strecken kurz und die Ziele mit dem Fahrrad, dem Auto oder den öffentlichen Verkehrsmitteln schnell und gut zu erreichen.\nZudem ist Bocholt nahe der niederländischen Grenze, sodass man in kürzester Zeit im sympathischen Nachbarland ist, das weitere Freizeit- und Einkaufsmöglichkeiten bietet.\n\nDie Dortmunder Straße befindet sich östlich vom Stadtkern in der Nähe des Friedhofs und besticht durch seine zentrale Lage. Innerhalb weniger Fahrminuten ist man auf der B67 oder B473, aber auch innerhalb Bocholt ist man schnell in der Innenstadt, an der Westfälischen Hochschule oder am Aa-See.\nSupermärkte wie Edeka und Penny sind fußläufig erreichbar und die Clemens-August-Schule (Grundschule), der St. Paul Kindergarten, die Israhel-van-Meckenem-Realschule und das Euregio Gymnasium sind jeweils nur wenige Straßen entfernt.\n\n# Sonstiges\nSie wünschen einen Besichtigungstermin? Wir freuen uns auf Sie!\n\nWir von der LEG sind Ihre kompetenten Vermieter mit vielen Jahrzehnten Erfahrung in der Wohnungswirtschaft.\n\nGerne beraten wir Sie bei der Kaution als Ratenzahlung. Zudem können Sie über plusForta eine Kautionsbürgschaft hinterlegen lassen. Sprechen Sie uns einfach an!\n\nDieses Angebot ist unverbindlich. Irrtum vorbehalten. Der Grundriss ist nicht maßstabsgetreu.\n\nDie in den Nebenkosten enthaltenen TV-Gebühren in Höhe von derzeit 12,50 EUR dienen ausschließlich der transparenten Kostendarstellung.\nDiese stellen weder Kaltmiete noch umlagefähige Betriebskosten im klassischen Sinne dar, sondern eine zusätzliche vertragliche Leistung des Vermieters, die im Rahmen des Mietvertrages geregelt wird.\nAusführliche Informationen finden Sie auf www.leg-wohnen.de.Dort stehen Ihnen außerdem die Produktinformationsblätter sowie die Vertragszusammenfassungen zu den jeweiligen Angeboten und Leistungen zur Verfügung.\n\n# Energie\n- Energieausweis: Energiebedarfsausweis\n- Endenergiebedarf: 279 kWh/(m²*a)\n- Energieeffizienzklasse: H\n- Ausstellungsdatum: 21.10.2022\n- Baujahr (gemäß Energieausweis): 1952\n- Heizungsart: Etagenheizung\n- Wesentliche Energieträger: Gas\n\nAnbieter-Objekt-ID: 2289-595-M",
       "OfertyPracy": [],
       "PierwszyRaz": "2026-12-21T14:25:15.441021+00:00"
-    },
-    {
-      "Portal": "Kleinanzeigen",
-      "Tytuł": "Charmante Altbauwohnung in Wesel",
-      "Cena (€)": 540.0,
-      "Pokoje": 2.0,
-      "Powierzchnia (m²)": 65.0,
-      "Lokalizacja": "46483 Wesel",
-      "Odległość (km)": 30.0,
-      "Czas dojazdu (min)": 32,
-      "Odległość od 's-Heerenberg (km)": null,
-      "Łazienka": "?",
-      "Kuchnia": "?",
-      "Link": "https://www.kleinanzeigen.de/s-anzeige/charmante-altbauwohnung-in-wesel/3602349535-203-1867",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d05a2c3a-9023-4c2c-8c4a-6bf1ccb8a2fa?rule=$_2.AUTO",
-      "Zdjęcia": [
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d05a2c3a-9023-4c2c-8c4a-6bf1ccb8a2fa?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf66ed95-b3d1-4a2c-824d-8b5c811fb486?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6b/6b5610a9-7897-49ae-95ef-deab41118740?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/90342f4f-fd01-40e6-aeae-6858aa335b87?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f7/f76bba68-90b0-447e-9fba-47b702ee3918?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdc96c09-57a4-494e-bd02-fe6dd1ad4caa?rule=$_59.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5ecded73-cac3-4421-a714-d1133aaa75fb?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ed/ed823a40-4cfa-4b29-9ced-3dad1aca0cb3?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e01ecf45-de89-4c92-bf1e-aaa4c5594042?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b9/b9a5f79f-f7b0-4a08-adef-7b50fbe87476?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfb439d3-348b-480d-b094-cb1fcb254add?rule=$_0.AUTO",
-        "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/ea1c5e61-b831-4cb0-89ea-1ea64f1948cc?rule=$_0.AUTO"
-      ],
-      "Czynsz z mediami (€)": 540.0,
-      "Opis": "Einbauküche • Altbau\n\nIch unterstütze meinen Vermieter bei der Suche nach einem Nachmieter für meine schöne, ca. 65 m² große Altbauwohnung in zentraler Lage von Wesel.\n\nDie Wohnung verbindet den besonderen Charme eines Altbaus mit einer ruhigen und grünen Umgebung. Besonders schön sind die hohen Decken und der warme Holzfußboden, die den Räumen eine gemütliche und großzügige Atmosphäre verleihen.\n\nDie Wohnung liegt in einer ruhigen Seitenstraße. Direkt vor der Haustür befindet sich ein Wald, der zu Spaziergängen und Erholung im Grünen einlädt.\n\nZur Wohnung:\n\n* Ca. 65 m² Wohnfläche\n* Schöner Altbau mit hohen Decken\n* Charakteristischer Holzfußboden\n* Helle und gemütliche Wohnräume\n* Badezimmer mit Dusche und Fenster\n* Ruhige Lage in einer Seitenstraße\n* Wald direkt vor der Tür\n* Zentrale Lage in Wesel\n\nMietkosten:\n\n* Aktuelle Warmmiete inklusive Nebenkosten: 540 €\n\nGewünschte Übernahme:\n\nDie Übernahme der vorhandenen Küche sowie eines Holzschranks ist gewünscht. Details und Preis können gerne persönlich besprochen werden.\n\nVerfügbarkeit:\n\nRegulär ab dem 01.02.2027, nach Absprache eventuell auch schon ab dem 15.01.2027.\n\nIch unterstütze lediglich meinen Vermieter bei der Suche nach einem passenden Nachmieter. Die weitere Abstimmung und Vermietung erfolgt direkt über den Vermieter.\n\nBei Interesse freue ich mich über eine Nachricht mit einer kurzen Vorstellung!",
-      "OfertyPracy": [],
-      "PierwszyRaz": "2026-12-18T17:28:28.111767+00:00"
     },
     {
       "Portal": "Kleinanzeigen",
@@ -2240,7 +2273,7 @@
       "Łazienka": "?",
       "Kuchnia": "?",
       "Link": "https://www.kleinanzeigen.de/s-anzeige/gut-geschnittene-2-zimmer-erdgeschosswohnung-zum-wohlfuehlen/3610547000-203-1850",
-      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5439b1e-d767-4ed8-8b57-d26594815b56?rule=$_2.AUTO",
+      "Zdjęcie": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/1454af4b-ca07-4c39-9b2c-178eeedf1fa6?rule=$_2.AUTO",
       "Zdjęcia": [
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92079031-53f0-4ed0-a299-0ab7469f79c2?rule=$_59.AUTO",
         "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/160c91dd-a90d-4301-b507-e82314dff50c?rule=$_59.AUTO",
